@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Tax Tech Cookbook — 20 Card &amp; Border-Radius Variants (V02 Navy Hero Split)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Roboto:ital,wght@0,400;0,500;1,400&family=Roboto+Mono:wght@400;500&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0..1,0&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f172a;
+    --navy-2: #16243d;
+    --teal: #155e75;
+    --aqua: #34d5d0;
+    --aqua-soft: #d2f4f2;
+    --rose: #ff7eb6;
+    --rose-ink: #b82568;
+    --blush: #ffe4ef;
+    --blush-ink: #6b123b;
+    --paper: #f8fafc;
+    --slate-1: #f1f5f9;
+    --slate-2: #e2e8f0;
+    --slate-3: #cbd5e1;
+    --ink: #0f172a;
+    --ink-2: #334155;
+    --ink-muted: #64748b;
+    --font-display: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "Roboto Mono", ui-monospace, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-body);
+    background: var(--paper);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  body.canvas-mist {
+    background:
+      radial-gradient(circle at 88% 8%, rgba(210, 244, 242, 0.58) 0%, transparent 42%),
+      radial-gradient(circle at 10% 34%, rgba(255, 228, 239, 0.45) 0%, transparent 40%),
+      radial-gradient(circle at 86% 72%, rgba(210, 244, 242, 0.48) 0%, transparent 42%),
+      #eef3f8;
+  }
+
+  .material-symbols-rounded {
+    font-family: "Material Symbols Rounded";
+    font-weight: normal;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1;
+    display: inline-block;
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+  .ms-fill { font-variation-settings: 'FILL' 1; }
+
+  /* Sticky Top Bar — Zero crowding across 1024px / 1280px / 1440px */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(15, 23, 42, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(52, 213, 208, 0.24);
+    color: #f8fafc;
+  }
+  .topbar-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+  }
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    background: var(--aqua);
+    color: var(--navy);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    letter-spacing: -0.02em;
+  }
+  .brand-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.15;
+  }
+  .brand-sub {
+    font-size: 11.5px;
+    color: #94a3b8;
+    line-height: 1.2;
+  }
+
+  .controls-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .seg {
+    display: inline-flex;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 6px;
+    padding: 2px;
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    color: #cbd5e1;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 140ms ease, color 140ms ease;
+  }
+  .seg button.active {
+    background: var(--aqua);
+    color: var(--navy);
+    font-weight: 600;
+  }
+  .action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 150ms ease, border-color 150ms ease;
+  }
+  .action-btn:hover {
+    background: rgba(52, 213, 208, 0.16);
+    border-color: rgba(52, 213, 208, 0.45);
+  }
+  .action-btn.primary {
+    background: var(--rose);
+    color: var(--navy);
+    border-color: var(--rose);
+    font-weight: 600;
+  }
+  .action-btn.primary:hover {
+    background: #ff94c3;
+  }
+
+  /* Filter Sub-bar */
+  .filterbar {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--slate-2);
+    position: sticky;
+    top: 59px;
+    z-index: 40;
+  }
+  .filterbar-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 9px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .filter-chips {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--slate-3);
+    background: #ffffff;
+    color: var(--ink-2);
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 140ms ease;
+  }
+  .chip:hover { border-color: var(--teal); color: var(--navy); }
+  .chip.active {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+  }
+  .chip.active .chip-dot { background: var(--aqua); }
+  .chip-shortlist.active {
+    background: var(--blush);
+    color: var(--blush-ink);
+    border-color: var(--rose-ink);
+  }
+  .count-note {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--ink-muted);
+  }
+
+  /* Main Container */
+  .wrap {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 24px 24px 72px 24px;
+  }
+  .intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+    border-bottom: 1.5px solid var(--navy);
+    flex-wrap: wrap;
+  }
+  .intro h1 {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--navy);
+    line-height: 1.15;
+    margin-bottom: 6px;
+  }
+  .intro p {
+    font-size: 13.5px;
+    color: var(--ink-2);
+    max-width: 720px;
+    line-height: 1.5;
+  }
+  .palette-key {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-muted);
+  }
+  .sw {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .sw i {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    border: 1px solid rgba(15, 23, 42, 0.16);
+  }
+
+  /* Variant Section Wrapper */
+  .variant-section {
+    margin-bottom: 34px;
+    scroll-margin-top: 128px;
+  }
+  .variant-section.hidden { display: none; }
+
+  .variant-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 11px;
+    flex-wrap: nowrap;
+  }
+  .variant-head-left {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    flex-wrap: wrap;
+    flex: 1;
+    min-width: 0;
+  }
+  .v-code {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 500;
+    background: var(--navy);
+    color: var(--aqua);
+    padding: 3px 8px;
+    border-radius: 3px;
+  }
+  .v-name {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: -0.015em;
+  }
+  .v-radius {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--teal);
+    background: var(--aqua-soft);
+    padding: 2px 7px;
+    border-radius: 3px;
+  }
+  .v-desc {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+  }
+
+  .star-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--slate-3);
+    background: #ffffff;
+    color: var(--ink-2);
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 11px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 140ms ease;
+    flex-shrink: 0;
+  }
+  .star-btn:hover { border-color: var(--navy); color: var(--navy); }
+  .star-btn.starred {
+    background: var(--navy);
+    color: var(--rose);
+    border-color: var(--navy);
+  }
+
+  /* Mini-Spread Preview Stage */
+  .stage {
+    padding: 20px 22px;
+    background: var(--paper);
+    border: 1px solid var(--slate-2);
+    transition: background 200ms ease;
+  }
+  body.canvas-mist .stage {
+    background:
+      radial-gradient(circle at 90% 12%, rgba(210, 244, 242, 0.56) 0%, transparent 45%),
+      radial-gradient(circle at 12% 88%, rgba(255, 228, 239, 0.50) 0%, transparent 45%),
+      #edf2f7;
+  }
+  .stage.stage-mist-force {
+    background:
+      radial-gradient(circle at 86% 14%, rgba(52, 213, 208, 0.24) 0%, transparent 44%),
+      radial-gradient(circle at 14% 86%, rgba(255, 126, 182, 0.22) 0%, transparent 44%),
+      #e8eff6 !important;
+  }
+  .stage.stage-white-force {
+    background: #ffffff !important;
+  }
+  .stage.stage-daylight-force {
+    background: #eef2f7 !important;
+  }
+
+  /* Shared 3-Card Row + Typography (ZERO nested insert boxes!) */
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+  }
+  @media (max-width: 920px) {
+    .grid-3 { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+    position: relative;
+  }
+  .c-top {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .c-hdr {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .c-num {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    flex-shrink: 0;
+  }
+  .c-meta {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+  .c-title {
+    font-family: var(--font-display);
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.22;
+    letter-spacing: -0.015em;
+    color: var(--navy);
+  }
+  .c-body {
+    font-size: 12.2px;
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+  .c-move {
+    border-top: 1px solid rgba(15, 23, 42, 0.10);
+    padding-top: 8px;
+    font-size: 11.8px;
+    line-height: 1.46;
+    color: var(--ink-2);
+  }
+  .c-move strong {
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--navy);
+  }
+  .c-foot {
+    border-top: 1px solid rgba(15, 23, 42, 0.09);
+    padding-top: 7px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+  }
+  .c-stack {
+    font-family: var(--font-mono);
+    color: var(--ink-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .c-pairs {
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--teal);
+    white-space: nowrap;
+  }
+
+  /* Semantic accents for 01 / 02 / 03 */
+  .card[data-role="anchor"] .c-num { color: var(--navy); }
+  .card[data-role="teal"] .c-num { color: var(--teal); }
+  .card[data-role="rose"] .c-num { color: var(--rose-ink); }
+  .card[data-role="rose"] .c-move strong { color: var(--rose-ink); }
+  .card[data-role="rose"] .c-pairs { color: var(--rose-ink); }
+  .card[data-role="teal"] .c-move strong { color: var(--teal); }
+
+  /* Reusable Dark Navy Anchor text safety */
+  .is-navy {
+    background: var(--navy) !important;
+    color: #e2e8f0 !important;
+  }
+  .is-navy .c-num { color: var(--aqua) !important; }
+  .is-navy .c-meta { color: #94a3b8 !important; }
+  .is-navy .c-title { color: #ffffff !important; }
+  .is-navy .c-body { color: #cbd5e1 !important; }
+  .is-navy .c-move { border-top-color: rgba(255, 255, 255, 0.14) !important; color: #e2e8f0 !important; }
+  .is-navy .c-move strong { color: var(--aqua) !important; }
+  .is-navy .c-foot { border-top-color: rgba(255, 255, 255, 0.12) !important; }
+  .is-navy .c-stack { color: #94a3b8 !important; }
+  .is-navy .c-pairs { color: var(--rose) !important; }
+
+  /* ==========================================================================
+     THE 20 DISTINCT CARD & BORDER-RADIUS VARIANTS (C01 – C20)
+     ========================================================================== */
+
+  /* C01 · Pure Swiss Grid (0px) */
+  .v-c01 .grid-3 { gap: 0; border: 1px solid var(--navy); }
+  .v-c01 .card {
+    border-radius: 0;
+    background: #ffffff;
+    padding: 16px 17px;
+    border-right: 1px solid var(--navy);
+  }
+  .v-c01 .card:last-child { border-right: none; }
+
+  /* C02 · Open Editorial Rules (0px · No Boxes) */
+  .v-c02 .grid-3 { gap: 0; }
+  .v-c02 .card {
+    border-radius: 0;
+    background: transparent;
+    padding: 14px 18px 8px 18px;
+    border-right: 1px solid rgba(15, 23, 42, 0.13);
+    border-top: 2.5px solid var(--navy);
+  }
+  .v-c02 .card:first-child { padding-left: 2px; }
+  .v-c02 .card:last-child { border-right: none; padding-right: 2px; }
+  .v-c02 .card[data-role="teal"] { border-top-color: var(--teal); }
+  .v-c02 .card[data-role="rose"] { border-top-color: var(--rose-ink); }
+  .v-c02 .c-num { font-size: 19px; line-height: 1; }
+
+  /* C03 · Micro-Crisp Architectural (2px) */
+  .v-c03 .card {
+    border-radius: 2px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    border-top: 3px solid var(--navy);
+    padding: 15px 16px;
+  }
+  .v-c03 .card[data-role="teal"] { border-top-color: var(--teal); }
+  .v-c03 .card[data-role="rose"] { border-top-color: var(--rose-ink); }
+
+  /* C04 · Precision Tech Hairline (4px) */
+  .v-c04 .card {
+    border-radius: 4px;
+    background: #ffffff;
+    border: 1px solid var(--slate-3);
+    overflow: hidden;
+    gap: 0;
+  }
+  .v-c04 .c-top { gap: 0; }
+  .v-c04 .c-hdr {
+    background: var(--slate-1);
+    border-bottom: 1px solid var(--slate-2);
+    padding: 8px 15px;
+    margin-bottom: 11px;
+  }
+  .v-c04 .card[data-role="anchor"] .c-hdr {
+    background: var(--navy);
+    border-bottom-color: var(--navy);
+  }
+  .v-c04 .card[data-role="anchor"] .c-hdr .c-num { color: var(--aqua); }
+  .v-c04 .card[data-role="anchor"] .c-hdr .c-meta { color: #cbd5e1; }
+  .v-c04 .c-title, .v-c04 .c-body, .v-c04 .c-move { padding-left: 15px; padding-right: 15px; }
+  .v-c04 .c-title { margin-bottom: 7px; }
+  .v-c04 .c-body { margin-bottom: 10px; }
+  .v-c04 .c-move { margin: 0 15px 11px 15px; padding: 8px 0 0 0; }
+  .v-c04 .c-foot {
+    background: #fafcfe;
+    border-top: 1px solid var(--slate-2);
+    padding: 7px 15px;
+  }
+
+  /* C05 · Flat Tonal M3 Slab (6px · Zero Border) */
+  .v-c05 .card {
+    border-radius: 6px;
+    border: none;
+    padding: 16px 17px;
+  }
+  .v-c05 .card[data-role="teal"] { background: #e3f5f4; }
+  .v-c05 .card[data-role="rose"] { background: #fceaf2; }
+
+  /* C06 · Printed Ledger Index Card (4px) */
+  .v-c06 .card {
+    border-radius: 4px;
+    background: #ffffff;
+    border: 1px solid #d8e1ec;
+    border-top: 2.5px solid var(--navy);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+    padding: 15px 16px 12px 16px;
+  }
+  .v-c06 .card[data-role="teal"] { border-top-color: var(--teal); }
+  .v-c06 .card[data-role="rose"] { border-top-color: var(--rose-ink); }
+  .v-c06 .c-foot {
+    border-top: 3px double rgba(15, 23, 42, 0.18);
+    padding-top: 8px;
+  }
+
+  /* C07 · Open Left-Spine Monograph (0px) */
+  .v-c07 .card {
+    border-radius: 0;
+    border: none;
+    border-left: 3.5px solid var(--navy);
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.055) 0%, rgba(15, 23, 42, 0.01) 65%, transparent 100%);
+    padding: 12px 12px 12px 16px;
+  }
+  .v-c07 .card[data-role="teal"] {
+    border-left-color: var(--teal);
+    background: linear-gradient(90deg, rgba(21, 94, 117, 0.09) 0%, rgba(210, 244, 242, 0.04) 68%, transparent 100%);
+  }
+  .v-c07 .card[data-role="rose"] {
+    border-left-color: var(--rose-ink);
+    background: linear-gradient(90deg, rgba(184, 37, 104, 0.08) 0%, rgba(255, 228, 239, 0.04) 68%, transparent 100%);
+  }
+
+  /* C08 · Blueprint Corner-Brackets (0px) */
+  .v-c08 .card {
+    border-radius: 0;
+    border: none;
+    padding: 16px 17px;
+    background-color: rgba(255, 255, 255, 0.65);
+    --brk: var(--navy);
+    background-image:
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk)),
+      linear-gradient(var(--brk), var(--brk));
+    background-repeat: no-repeat;
+    background-size: 11px 1.5px, 1.5px 11px, 11px 1.5px, 1.5px 11px, 11px 1.5px, 1.5px 11px, 11px 1.5px, 1.5px 11px;
+    background-position: 0 0, 0 0, 100% 0, 100% 0, 0 100%, 0 100%, 100% 100%, 100% 100%;
+  }
+  .v-c08 .card[data-role="teal"] { --brk: var(--teal); }
+  .v-c08 .card[data-role="rose"] { --brk: var(--rose-ink); }
+
+  /* C09 · Architectural Chamfer Cut (0px · 45° Bevel) */
+  .v-c09 .chamfer-shell {
+    background: var(--navy);
+    padding: 1.25px;
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+    display: flex;
+  }
+  .v-c09 .chamfer-shell[data-role="teal"] { background: var(--teal); }
+  .v-c09 .chamfer-shell[data-role="rose"] { background: var(--rose-ink); }
+  .v-c09 .card {
+    flex: 1;
+    border-radius: 0;
+    background: #ffffff;
+    padding: 15px 16px;
+    clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 0 100%);
+  }
+
+  /* C10 · Legal Dossier Folder Tab (3px) */
+  .v-c10 .folder-wrap {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .v-c10 .folder-tab {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--navy);
+    color: #ffffff;
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 12px 4px 10px;
+    border-radius: 3px 3px 0 0;
+    border: 1px solid var(--navy);
+    border-bottom: none;
+    position: relative;
+    z-index: 2;
+  }
+  .v-c10 .folder-tab span { color: var(--aqua); font-family: var(--font-mono); }
+  .v-c10 .folder-wrap[data-role="teal"] .folder-tab {
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+  .v-c10 .folder-wrap[data-role="teal"] .folder-tab span { color: var(--aqua-soft); }
+  .v-c10 .folder-wrap[data-role="rose"] .folder-tab {
+    background: var(--blush);
+    color: var(--blush-ink);
+    border-color: rgba(184, 37, 104, 0.35);
+  }
+  .v-c10 .folder-wrap[data-role="rose"] .folder-tab span { color: var(--rose-ink); }
+  .v-c10 .card {
+    flex: 1;
+    border-radius: 0 3px 3px 3px;
+    background: #ffffff;
+    border: 1px solid var(--navy);
+    padding: 14px 16px;
+  }
+  .v-c10 .folder-wrap[data-role="teal"] .card { border-color: rgba(21, 94, 117, 0.45); }
+  .v-c10 .folder-wrap[data-role="rose"] .card { border-color: rgba(184, 37, 104, 0.35); }
+
+  /* C11 · Modernist Offset Print Shadow (2px) */
+  .v-c11 .card {
+    border-radius: 2px;
+    background: #ffffff;
+    border: 1.25px solid var(--navy);
+    padding: 15px 16px;
+    box-shadow: 4px 4px 0 var(--slate-3);
+  }
+  .v-c11 .card.is-navy { box-shadow: 4px 4px 0 var(--aqua); }
+  .v-c11 .card[data-role="teal"] { box-shadow: 4px 4px 0 var(--aqua-soft); }
+  .v-c11 .card[data-role="rose"] { box-shadow: 4px 4px 0 var(--rose); }
+
+  /* C12 · Tight Frosted Glass (6px) */
+  .v-c12 .card {
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.74);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.90);
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 10px 24px -12px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+    padding: 15px 16px;
+  }
+  .v-c12 .card[data-role="anchor"] {
+    background: rgba(15, 23, 42, 0.88) !important;
+    border-color: rgba(52, 213, 208, 0.28);
+  }
+
+  /* C13 · Sharp Architectural Glass Pane (0px) */
+  .v-c13 .card {
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.70);
+    backdrop-filter: blur(16px) saturate(145%);
+    -webkit-backdrop-filter: blur(16px) saturate(145%);
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 12px 28px -16px rgba(15, 23, 42, 0.18);
+    padding: 15px 16px;
+  }
+  .v-c13 .card[data-role="anchor"] {
+    background: rgba(15, 23, 42, 0.86) !important;
+    border-color: rgba(52, 213, 208, 0.32);
+  }
+
+  /* C14 · Double-Rule Bookplate (0px) */
+  .v-c14 .card {
+    border-radius: 0;
+    background: #ffffff;
+    border: 1px solid var(--navy);
+    padding: 3px;
+    display: flex;
+  }
+  .v-c14 .card[data-role="teal"] { border-color: var(--teal); }
+  .v-c14 .card[data-role="rose"] { border-color: var(--rose-ink); }
+  .v-c14 .bookplate-in {
+    flex: 1;
+    border: 1px solid rgba(15, 23, 42, 0.26);
+    padding: 13px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .v-c14 .card[data-role="teal"] .bookplate-in { border-color: rgba(21, 94, 117, 0.30); }
+  .v-c14 .card[data-role="rose"] .bookplate-in { border-color: rgba(184, 37, 104, 0.30); }
+
+  /* C15 · Split-Tone Dark Cap (4px) */
+  .v-c15 .card {
+    border-radius: 4px;
+    background: #ffffff;
+    border: 1px solid var(--slate-3);
+    overflow: hidden;
+    gap: 0;
+  }
+  .v-c15 .dark-cap {
+    background: var(--navy);
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .v-c15 .dark-cap-left {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    min-width: 0;
+  }
+  .v-c15 .dark-cap .c-num { color: var(--aqua); font-size: 12.5px; }
+  .v-c15 .card[data-role="rose"] .dark-cap .c-num { color: var(--rose); }
+  .v-c15 .dark-cap .c-title { color: #ffffff; font-size: 14px; }
+  .v-c15 .dark-cap .c-meta { color: #94a3b8; font-size: 10.5px; }
+  .v-c15 .cap-body {
+    flex: 1;
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  /* C16 · Pure Daylight Paper Sheet (8px · Zero Border) */
+  .v-c16 .card {
+    border-radius: 8px;
+    background: #ffffff;
+    border: none;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 20px -8px rgba(15, 23, 42, 0.10);
+    padding: 16px 17px;
+  }
+  .v-c16 .card.is-navy {
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.16), 0 12px 26px -10px rgba(15, 23, 42, 0.34);
+  }
+
+  /* C17 · Asymmetric Architectural Cut (0px 12px 0px 12px) */
+  .v-c17 .card {
+    border-radius: 0 12px 0 12px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    padding: 16px 17px;
+  }
+  .v-c17 .card[data-role="teal"] {
+    background: linear-gradient(160deg, rgba(210, 244, 242, 0.44) 0%, #ffffff 68%);
+    border-color: rgba(21, 94, 117, 0.24);
+  }
+  .v-c17 .card[data-role="rose"] {
+    background: linear-gradient(160deg, rgba(255, 228, 239, 0.46) 0%, #ffffff 68%);
+    border-color: rgba(184, 37, 104, 0.24);
+  }
+
+  /* C18 · Broadsheet Newspaper Column (0px) */
+  .v-c18 .grid-3 { gap: 24px; }
+  .v-c18 .card {
+    border-radius: 0;
+    background: transparent;
+    border: none;
+    border-top: 4px solid var(--navy);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.22);
+    padding: 12px 0 10px 0;
+  }
+  .v-c18 .card[data-role="teal"] { border-top-color: var(--teal); }
+  .v-c18 .card[data-role="rose"] { border-top-color: var(--rose-ink); }
+  .v-c18 .c-num {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 0.92;
+    letter-spacing: -0.04em;
+  }
+  .v-c18 .c-foot { border-top: none; padding-top: 2px; }
+
+  /* C19 · Material 3 Outlined Tight (8px) */
+  .v-c19 .card {
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid var(--slate-3);
+    padding: 15px 16px;
+    transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+  }
+  .v-c19 .card:hover {
+    border-color: var(--teal);
+    box-shadow: 0 4px 14px -6px rgba(21, 94, 117, 0.18);
+    transform: translateY(-1px);
+  }
+  .v-c19 .card[data-role="rose"]:hover {
+    border-color: var(--rose-ink);
+    box-shadow: 0 4px 14px -6px rgba(184, 37, 104, 0.18);
+  }
+
+  /* C20 · Braun / Dieter Rams Number Slab (0px) */
+  .v-c20 .card {
+    border-radius: 0;
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 0;
+    border: none;
+    background: var(--slate-1);
+    align-items: stretch;
+  }
+  .v-c20 .rams-slab {
+    background: var(--navy);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0 12px 0;
+  }
+  .v-c20 .card[data-role="teal"] .rams-slab { background: var(--teal); }
+  .v-c20 .card[data-role="rose"] .rams-slab { background: var(--navy); border-right: 3px solid var(--rose); }
+  .v-c20 .rams-num {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--aqua);
+    letter-spacing: -0.02em;
+  }
+  .v-c20 .card[data-role="teal"] .rams-num { color: #ffffff; }
+  .v-c20 .card[data-role="rose"] .rams-num { color: var(--rose); }
+  .v-c20 .rams-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--aqua);
+  }
+  .v-c20 .card[data-role="rose"] .rams-dot { background: var(--rose); }
+  .v-c20 .rams-body {
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  /* Snackbar */
+  .snackbar {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translate(-50%, 16px);
+    background: var(--navy);
+    color: #ffffff;
+    border: 1px solid rgba(52, 213, 208, 0.35);
+    font-family: var(--font-display);
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 6px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.28);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 180ms ease, transform 200ms cubic-bezier(0.2, 0, 0, 1);
+    z-index: 100;
+  }
+  .snackbar.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">20</div>
+        <div>
+          <div class="brand-title">Card &amp; Border-Radius Lab — The Tax Tech Cookbook</div>
+          <div class="brand-sub">David O'Meara · V02 Navy Hero Split · 20 non-AI card &amp; geometry systems (zero nested inserts)</div>
+        </div>
+      </div>
+
+      <div class="controls-right">
+        <div class="seg" role="group" aria-label="Canvas background">
+          <button type="button" class="active" data-canvas="paper">Clean paper</button>
+          <button type="button" data-canvas="mist">Soft mist</button>
+        </div>
+        <button type="button" class="action-btn primary" id="btnCopyShortlist">
+          <span class="material-symbols-rounded" style="font-size:16px;">content_copy</span>
+          <span id="copyShortlistLbl">Copy shortlist</span>
+        </button>
+        <a class="action-btn" href="./">
+          <span class="material-symbols-rounded" style="font-size:16px;">arrow_back</span>
+          <span>Cookbook</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="filterbar" aria-label="Filter variants">
+    <div class="filterbar-inner">
+      <div class="filter-chips" id="filterChips">
+        <button type="button" class="chip active" data-filter="all">All 20</button>
+        <button type="button" class="chip" data-filter="0px">0px Sharp</button>
+        <button type="button" class="chip" data-filter="2-4px">2–4px Crisp</button>
+        <button type="button" class="chip" data-filter="6-8px">6–8px Tight</button>
+        <button type="button" class="chip" data-filter="special">Special Geometry</button>
+        <button type="button" class="chip" data-filter="unboxed">Unboxed</button>
+        <button type="button" class="chip chip-shortlist" data-filter="shortlist" id="chipShortlist">
+          <span class="material-symbols-rounded" style="font-size:15px;">star</span>
+          <span id="shortlistChipLbl">Shortlist (0)</span>
+        </button>
+      </div>
+      <div class="count-note" id="countNote">Showing 20 of 20 variants</div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <h1>Pick your card silhouette &amp; corner radius</h1>
+        <p>Every variant renders the exact same three Irish tax cards — primary anchor, standard Teal playbook, and Rose LPP/audit risk — with zero nested insert boxes. Star your favourites and click <strong>Copy shortlist</strong> when ready.</p>
+      </div>
+      <div class="palette-key">
+        <span class="sw"><i style="background:#0f172a;"></i>#0f172a</span>
+        <span class="sw"><i style="background:#155e75;"></i>#155e75</span>
+        <span class="sw"><i style="background:#34d5d0;"></i>#34d5d0</span>
+        <span class="sw"><i style="background:#ff7eb6;"></i>#ff7eb6</span>
+        <span class="sw"><i style="background:#ffe4ef;"></i>#ffe4ef</span>
+      </div>
+    </section>
+
+    <div id="gallery"></div>
+  </main>
+
+  <div class="snackbar" id="snackbar" role="status" aria-live="polite"></div>
+
+<script>
+const SAMPLE_CARDS = [
+  {
+    num: "01",
+    role: "anchor",
+    tab: "01 · Vault Grid",
+    meta: "Harvey Vault · Legora",
+    title: "Bulk tabular review grids",
+    body: "Ingests 50–1,000+ contracts into a live matrix pinned to each source clause. Bulk-check TCA 1997 s.130 interest, s.247 relief, s.172B/D DWT, or VATCA 2010 s.97 Option to Tax across 40+ group agreements.",
+    move: "Drop 20 intercompany loans into Vault Review Tables (or PyMuPDF → Excel HYPERLINK grid) to replace manual PDF skimming.",
+    stack: "Harvey Vault · PyMuPDF",
+    pairs: "Pairs · 02 + 12"
+  },
+  {
+    num: "02",
+    role: "teal",
+    tab: "02 · RAG Playbook",
+    meta: "Spellbook · CoCounsel",
+    title: "3-tier RAG playbooks",
+    body: "Encodes preferred, senior fallback, and walk-away positions into Word redlines. Pre-encode Irish Buyer/Seller Tax Deed positions: 5-year s.959AA claim window, Revenue dispute conduct & SDCA s.79/80 indemnities.",
+    move: "Store approved fallback clauses in SharePoint + Word Quick Parts so managers finish first-pass Tax Deed reviews in 45 mins.",
+    stack: "Harvey Workflows · SharePoint",
+    pairs: "Pairs · M2 + 13"
+  },
+  {
+    num: "03",
+    role: "rose",
+    tab: "03 · LPP & Scrub",
+    meta: "Relativity · Purview",
+    title: "LPP logs & forensic PDF scrub",
+    body: "Enforce Irish LPP on Revenue TCA 1997 s.900 / s.902 notices (Smurfit Paribas Bank Ltd v AAB Export Finance Ltd [1990] 1 IR 469): non-lawyer compliance work is producible; protect solicitor/counsel advice & Part 40A TAC litigation files.",
+    move: "Pair Bates slip-sheets with PyMuPDF apply_redactions() + doc.scrub() so zero PPSNs or hidden comments ever leak.",
+    stack: "Purview · PyMuPDF scrub()",
+    pairs: "Pairs · M1 Airlock"
+  }
+];
+
+const VARIANTS = [
+  { id: "C01", name: "Pure Swiss Grid", radius: "0px", tags: ["0px"], navyFirst: true, desc: "Razor-sharp 0px corners, collapsed 1px #0f172a ink gridlines, flat pure white/navy contrast, zero shadow." },
+  { id: "C02", name: "Open Editorial Rules", radius: "0px · No boxes", tags: ["0px", "unboxed"], navyFirst: false, desc: "Completely unboxed columns separated only by delicate 1px rules + 2.5px Navy/Teal/Rose top rule (Stripe Press / Monocle)." },
+  { id: "C03", name: "Micro-Crisp Architectural", radius: "2px", tags: ["2-4px"], navyFirst: false, desc: "Tight 2px corners, faint 1px hairline border, crisp 3px Navy/Teal/Rose top accent stroke, flat pure white surface." },
+  { id: "C04", name: "Precision Tech Hairline", radius: "4px", tags: ["2-4px"], navyFirst: false, desc: "Crisp 4px corners, 1px #cbd5e1 outline, quiet #f1f5f9 / Navy top header strip, monospace metadata footer (Linear / GitHub Docs)." },
+  { id: "C05", name: "Flat Tonal M3 Slab", radius: "6px · Zero border", tags: ["6-8px"], navyFirst: true, stageClass: "stage-white-force", desc: "Tight 6px corners, zero outline border, pure Material 3 flat tonal stepping (#0f172a / #e3f5f4 / #fceaf2) on crisp white." },
+  { id: "C06", name: "Printed Ledger Index Card", radius: "4px", tags: ["2-4px"], navyFirst: false, desc: "Physical index-card craft — 4px corners, bold 2.5px top ledger rule, subtle paper shadow, double-ruled footer." },
+  { id: "C07", name: "Open Left-Spine Monograph", radius: "0px · Unboxed", tags: ["0px", "unboxed"], navyFirst: false, desc: "Zero box enclosure — only a bold 3.5px left vertical spine with a whisper-light directional wash fading open on top/right/bottom." },
+  { id: "C08", name: "Blueprint Corner-Brackets", radius: "0px · Special", tags: ["0px", "special", "unboxed"], navyFirst: false, desc: "Frameless 0px technical plate with delicate 11px Navy/Teal/Rose L-shaped corner registration brackets at all 4 corners." },
+  { id: "C09", name: "Architectural Chamfer Cut", radius: "0px · 45° bevel", tags: ["0px", "special"], navyFirst: true, layout: "chamfer", desc: "Sharp 14px 45° diagonal top-right chamfer with crisp 1.25px mitered border — zero curves, bespoke industrial silhouette." },
+  { id: "C10", name: "Legal Dossier Folder Tab", radius: "3px · Special", tags: ["2-4px", "special"], navyFirst: false, layout: "folder", desc: "Physical tax dossier folder — protruding top-left numbered tab joined seamlessly into a sharp 3px flat document card." },
+  { id: "C11", name: "Modernist Offset Print Shadow", radius: "2px", tags: ["2-4px"], navyFirst: true, desc: "2px sharp corners, 1.25px #0f172a ink border + solid 4px 4px 0 offset tonal print shadow (Aqua / Slate / Rose)." },
+  { id: "C12", name: "Tight Frosted Glass", radius: "6px", tags: ["6-8px"], navyFirst: true, stageClass: "stage-mist-force", desc: "Refined 6px corners (never blobby), 1px specular white rim + backdrop-filter blur(14px) frosted surface over subtle Aqua/Blush mist." },
+  { id: "C13", name: "Sharp Architectural Glass Pane", radius: "0px", tags: ["0px"], navyFirst: true, stageClass: "stage-mist-force", desc: "Razor-sharp 0px frosted glass partition (rgba white 70% + blur 16px + crisp hairline specular rim) over atmospheric mist." },
+  { id: "C14", name: "Double-Rule Bookplate", radius: "0px · Special", tags: ["0px", "special"], navyFirst: false, layout: "bookplate", desc: "Luxury editorial double-rule frame (1px outer border + 3px gap + 1px inner hairline) on crisp archival white." },
+  { id: "C15", name: "Split-Tone Dark Cap", radius: "4px · Special", tags: ["2-4px", "special"], navyFirst: false, layout: "darkcap", desc: "Tight 4px corners with a compact solid Midnight Navy header bar (Aqua/Rose numeral + crisp white title) fused to a flat white body." },
+  { id: "C16", name: "Pure Daylight Paper Sheet", radius: "8px · Zero border", tags: ["6-8px"], navyFirst: true, stageClass: "stage-daylight-force", desc: "Refined 8px corners, zero border stroke, pure soft physical daylight paper shadow resting on cool #eef2f7 canvas." },
+  { id: "C17", name: "Asymmetric Architectural Cut", radius: "0px 12px 0px 12px", tags: ["special"], navyFirst: false, desc: "Sculptural alternating sharp 0px top-left/bottom-right + soft 12px opposing corners with calm tonal wash and fine hairline." },
+  { id: "C18", name: "Broadsheet Newspaper Column", radius: "0px · Unboxed", tags: ["0px", "unboxed"], navyFirst: false, desc: "Zero box — heavy 4px top masthead rule, oversized 30px DM Sans numeral, thin bottom rule, generous open paper (Economist / FT)." },
+  { id: "C19", name: "Material 3 Outlined Tight", radius: "8px", tags: ["6-8px"], navyFirst: false, desc: "Authentic M3 Outlined Card tightened from 16px+ down to crisp 8px, 1px #cbd5e1 hairline, crisp Teal/Rose hover border." },
+  { id: "C20", name: "Braun / Dieter Rams Number Slab", radius: "0px · Special", tags: ["0px", "special"], navyFirst: false, layout: "rams", desc: "Sharp 0px horizontal split where a solid 42px vertical Midnight Navy/Teal numeral block anchors a flat borderless slate content block." }
+];
+
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+function renderStandardCardInner(c) {
+  return `
+    <div class="c-top">
+      <div class="c-hdr">
+        <span class="c-num">${esc(c.num)}</span>
+        <span class="c-meta">${esc(c.meta)}</span>
+      </div>
+      <div class="c-title">${esc(c.title)}</div>
+      <div class="c-body">${esc(c.body)}</div>
+      <div class="c-move"><strong>Monday move —</strong> ${esc(c.move)}</div>
+    </div>
+    <div class="c-foot">
+      <span class="c-stack">${esc(c.stack)}</span>
+      <span class="c-pairs">${esc(c.pairs)}</span>
+    </div>
+  `;
+}
+
+function renderVariantCards(v) {
+  return SAMPLE_CARDS.map((c, idx) => {
+    const navyCls = (v.navyFirst && idx === 0) ? " is-navy" : "";
+    if (v.layout === "chamfer") {
+      return `
+        <div class="chamfer-shell" data-role="${c.role}">
+          <article class="card${navyCls}" data-role="${c.role}">${renderStandardCardInner(c)}</article>
+        </div>`;
+    }
+    if (v.layout === "folder") {
+      return `
+        <div class="folder-wrap" data-role="${c.role}">
+          <div class="folder-tab"><span>${esc(c.num)}</span>${esc(c.tab.replace(/^\d+\s*·\s*/, ""))}</div>
+          <article class="card" data-role="${c.role}">
+            <div class="c-top">
+              <div class="c-hdr">
+                <div class="c-title">${esc(c.title)}</div>
+                <span class="c-meta">${esc(c.meta)}</span>
+              </div>
+              <div class="c-body">${esc(c.body)}</div>
+              <div class="c-move"><strong>Monday move —</strong> ${esc(c.move)}</div>
+            </div>
+            <div class="c-foot">
+              <span class="c-stack">${esc(c.stack)}</span>
+              <span class="c-pairs">${esc(c.pairs)}</span>
+            </div>
+          </article>
+        </div>`;
+    }
+    if (v.layout === "bookplate") {
+      return `
+        <article class="card" data-role="${c.role}">
+          <div class="bookplate-in">${renderStandardCardInner(c)}</div>
+        </article>`;
+    }
+    if (v.layout === "darkcap") {
+      return `
+        <article class="card" data-role="${c.role}">
+          <div class="dark-cap">
+            <div class="dark-cap-left">
+              <span class="c-num">${esc(c.num)}</span>
+              <div class="c-title">${esc(c.title)}</div>
+            </div>
+            <span class="c-meta">${esc(c.meta)}</span>
+          </div>
+          <div class="cap-body">
+            <div class="c-top">
+              <div class="c-body">${esc(c.body)}</div>
+              <div class="c-move"><strong>Monday move —</strong> ${esc(c.move)}</div>
+            </div>
+            <div class="c-foot">
+              <span class="c-stack">${esc(c.stack)}</span>
+              <span class="c-pairs">${esc(c.pairs)}</span>
+            </div>
+          </div>
+        </article>`;
+    }
+    if (v.layout === "rams") {
+      return `
+        <article class="card" data-role="${c.role}">
+          <div class="rams-slab">
+            <span class="rams-num">${esc(c.num)}</span>
+            <span class="rams-dot"></span>
+          </div>
+          <div class="rams-body">
+            <div class="c-top">
+              <div class="c-hdr">
+                <div class="c-title">${esc(c.title)}</div>
+                <span class="c-meta">${esc(c.meta)}</span>
+              </div>
+              <div class="c-body">${esc(c.body)}</div>
+              <div class="c-move"><strong>Monday move —</strong> ${esc(c.move)}</div>
+            </div>
+            <div class="c-foot">
+              <span class="c-stack">${esc(c.stack)}</span>
+              <span class="c-pairs">${esc(c.pairs)}</span>
+            </div>
+          </div>
+        </article>`;
+    }
+    return `<article class="card${navyCls}" data-role="${c.role}">${renderStandardCardInner(c)}</article>`;
+  }).join("");
+}
+
+const shortlist = new Set(JSON.parse(localStorage.getItem("ttc_variant_shortlist") || "[]"));
+let activeFilter = "all";
+
+const gallery = document.getElementById("gallery");
+gallery.innerHTML = VARIANTS.map(v => `
+  <section class="variant-section v-${v.id.toLowerCase()}" id="${v.id}" data-id="${v.id}" data-tags="${v.tags.join(",")}">
+    <div class="variant-head">
+      <div class="variant-head-left">
+        <span class="v-code">${v.id}</span>
+        <h2 class="v-name">${esc(v.name)}</h2>
+        <span class="v-radius">${esc(v.radius)}</span>
+        <span class="v-desc">${esc(v.desc)}</span>
+      </div>
+      <button type="button" class="star-btn${shortlist.has(v.id) ? " starred" : ""}" data-star="${v.id}">
+        <span class="material-symbols-rounded${shortlist.has(v.id) ? " ms-fill" : ""}" style="font-size:15px;">star</span>
+        <span>${shortlist.has(v.id) ? "Shortlisted" : "Shortlist"}</span>
+      </button>
+    </div>
+    <div class="stage${v.stageClass ? " " + v.stageClass : ""}">
+      <div class="grid-3">${renderVariantCards(v)}</div>
+    </div>
+  </section>
+`).join("");
+
+const snackbar = document.getElementById("snackbar");
+let snackT = null;
+function toast(msg) {
+  snackbar.textContent = msg;
+  snackbar.classList.add("show");
+  clearTimeout(snackT);
+  snackT = setTimeout(() => snackbar.classList.remove("show"), 2200);
+}
+
+function updateUI() {
+  let shown = 0;
+  document.querySelectorAll(".variant-section").forEach(sec => {
+    const id = sec.dataset.id;
+    const tags = sec.dataset.tags.split(",");
+    const ok = activeFilter === "all" || (activeFilter === "shortlist" ? shortlist.has(id) : tags.includes(activeFilter));
+    sec.classList.toggle("hidden", !ok);
+    if (ok) shown++;
+  });
+  document.getElementById("shortlistChipLbl").textContent = `Shortlist (${shortlist.size})`;
+  document.getElementById("copyShortlistLbl").textContent = shortlist.size ? `Copy shortlist (${shortlist.size})` : "Copy shortlist";
+  document.getElementById("countNote").textContent = `Showing ${shown} of ${VARIANTS.length} variants`;
+}
+
+document.querySelectorAll("[data-star]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.star;
+    if (shortlist.has(id)) shortlist.delete(id);
+    else shortlist.add(id);
+    localStorage.setItem("ttc_variant_shortlist", JSON.stringify([...shortlist]));
+    const on = shortlist.has(id);
+    btn.classList.toggle("starred", on);
+    btn.querySelector(".material-symbols-rounded").classList.toggle("ms-fill", on);
+    btn.querySelector("span:last-child").textContent = on ? "Shortlisted" : "Shortlist";
+    toast(on ? `Added ${id} to shortlist` : `Removed ${id} from shortlist`);
+    updateUI();
+  });
+});
+
+document.querySelectorAll("#filterChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => {
+    activeFilter = ch.dataset.filter;
+    document.querySelectorAll("#filterChips .chip").forEach(x => x.classList.toggle("active", x === ch));
+    updateUI();
+  });
+});
+
+document.querySelectorAll("[data-canvas]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-canvas]").forEach(x => x.classList.toggle("active", x === btn));
+    document.body.classList.toggle("canvas-mist", btn.dataset.canvas === "mist");
+  });
+});
+
+document.getElementById("btnCopyShortlist").addEventListener("click", () => {
+  const picks = VARIANTS.filter(v => shortlist.has(v.id)).map(v => `${v.id} (${v.name} · ${v.radius})`);
+  const txt = picks.length ? `Shortlisted Tax Tech Cookbook card styles: ${picks.join(", ")}` : "No variants shortlisted yet — click Shortlist on your favourites first.";
+  if (picks.length && navigator.clipboard) {
+    navigator.clipboard.writeText(txt).then(() => toast("Copied shortlist to clipboard!")).catch(() => toast(txt));
+  } else {
+    toast(txt);
+  }
+});
+
+updateUI();
+if (location.hash) {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: "instant", block: "start" }));
+}
+</script>
+</body>
+</html>
