@@ -47,7 +47,7 @@ Technical recipes use concrete statutory examples—including Revenue Commission
 - **Material Design 3 Chrome:** Adaptive Navigation Drawer / 80px Navigation Rail, docked Monday Desk quick-launch dialog, and full-window responsive layout (`1024px`, `1280px`, `1440px+`).
 - **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 70 spreads.
 - **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 70*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
-- **Animated Material Design 3 Graphics:** All 82 inline SVG diagrams, charts, swimlanes, and the Cover Hero System Map feature smooth M3 motion—flowing connectors, live data packets, staggered reveals, and a top-bar **Motion** toggle (`M`) with automatic `prefers-reduced-motion` and print-safe freeze support.
+- **Animated Material Design 3 Motion & Transitions:** Directional Shared-Axis page turns, sliding view-mode pill, Grid wave cascade, spring dialogs/popovers, tactile ink ripples, and 82 animated inline SVG diagrams & Cover Hero motion—with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
 - **Click-to-Copy Snippets:** Click any prompt, formula, Power Query snippet, or code block to copy directly to your clipboard.
 - **Direct PDF Download:** One-click access to the verified 70-page A4 landscape PDF from the Top App Bar.
 

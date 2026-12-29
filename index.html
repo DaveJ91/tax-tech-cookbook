@@ -939,7 +939,7 @@
   .m3w-search-clear:hover { background: var(--m3-surface-container-high); }
   .m3w-search-clear.visible { display: inline-flex; }
 
-  /* M3 Search Menu Popover (with keyboard highlight support) */
+  /* M3 Search Menu Popover (spring reveal + keyboard highlight) */
   .m3w-search-menu {
     position: absolute;
     top: 50px;
@@ -950,14 +950,25 @@
     border-radius: 16px;
     box-shadow: var(--m3-elev-3);
     padding: 6px;
-    display: none;
+    display: flex;
     flex-direction: column;
     gap: 2px;
     max-height: 360px;
     overflow-y: auto;
     z-index: 60;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px) scale(0.97);
+    transform-origin: top center;
+    transition: opacity 200ms ease, transform 250ms cubic-bezier(0.2, 0, 0, 1), visibility 200ms ease;
   }
-  .m3w-search-menu.open { display: flex; }
+  .m3w-search-menu.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+  }
   .m3w-search-hit {
     display: flex;
     align-items: center;
@@ -970,19 +981,40 @@
     cursor: pointer;
     color: var(--m3-on-surface);
     font-family: var(--m3-font-body);
+    transition: background 160ms ease, color 160ms ease, transform 140ms ease;
   }
-  .m3w-search-hit:hover, .m3w-search-hit.kbd-active { background: var(--m3-secondary-container); color: var(--m3-on-secondary-container); }
+  .m3w-search-hit:hover, .m3w-search-hit.kbd-active { background: var(--m3-secondary-container); color: var(--m3-on-secondary-container); transform: translateX(2px); }
 
-  /* OFFICIAL M3 SEGMENTED BUTTON (outlined pill + dividers + check) */
+  /* OFFICIAL M3 SEGMENTED BUTTON (sliding highlight pill + dividers + check pop) */
+  @keyframes m3CheckPop {
+    0% { transform: scale(0.35); opacity: 0; }
+    65% { transform: scale(1.18); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+  }
   .m3w-segmented {
+    position: relative;
     display: inline-flex;
     border: 1px solid var(--m3-outline);
     border-radius: 999px;
     overflow: hidden;
     flex-shrink: 0;
     height: 36px;
+    background: transparent;
+  }
+  .m3w-seg-pill {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    background: var(--m3-secondary-container);
+    z-index: 0;
+    pointer-events: none;
+    transition: transform 280ms cubic-bezier(0.2, 0, 0, 1), width 280ms cubic-bezier(0.2, 0, 0, 1), background-color 260ms ease;
   }
   .m3w-seg-btn {
+    position: relative;
+    z-index: 1;
     height: 100%;
     padding: 0 14px;
     border: none;
@@ -996,17 +1028,21 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    transition: background 0.14s ease;
+    overflow: hidden;
+    transition: background-color 160ms ease, color 200ms ease;
   }
   .m3w-seg-btn:last-child { border-right: none; }
   .m3w-seg-btn .seg-check { display: none; font-size: 16px; }
-  .m3w-seg-btn:hover { background: var(--m3-surface-container-low); }
+  .m3w-seg-btn:hover:not(.active) { background: rgba(15, 23, 42, 0.05); }
   .m3w-seg-btn.active {
-    background: var(--m3-secondary-container);
+    background: transparent;
     color: var(--m3-on-secondary-container);
     font-weight: 600;
   }
-  .m3w-seg-btn.active .seg-check { display: inline-block; }
+  .m3w-seg-btn.active .seg-check {
+    display: inline-block;
+    animation: m3CheckPop 240ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
 
   .m3w-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; position: relative; }
 
@@ -1049,7 +1085,7 @@
     .m3w-pdf-btn { width: 36px; padding: 0; justify-content: center; }
   }
 
-  /* M3 PALETTE POPOVER MENU */
+  /* M3 PALETTE POPOVER MENU (spring dropdown) */
   .m3w-theme-menu {
     position: absolute;
     top: 48px;
@@ -1060,12 +1096,23 @@
     border-radius: 16px;
     box-shadow: var(--m3-elev-3);
     padding: 6px;
-    display: none;
+    display: flex;
     flex-direction: column;
     gap: 2px;
     z-index: 70;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px) scale(0.96);
+    transform-origin: top right;
+    transition: opacity 200ms ease, transform 240ms cubic-bezier(0.2, 0, 0, 1), visibility 200ms ease;
   }
-  .m3w-theme-menu.open { display: flex; }
+  .m3w-theme-menu.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+  }
   .m3w-theme-menu-hdr {
     font-family: var(--m3-font-display);
     font-size: 12px;
@@ -1133,21 +1180,42 @@
     overflow: hidden;
   }
 
-  /* OFFICIAL M3 NAVIGATION RAIL (80px — collapsed state or narrow laptop auto-rail) */
+  /* OFFICIAL M3 NAVIGATION RAIL (80px — smooth spring collapse/expand with Drawer) */
   .m3w-rail {
-    width: 80px;
-    flex: 0 0 80px;
+    width: 0;
+    flex: 0 0 auto;
+    opacity: 0;
     background: var(--m3-surface);
-    border-right: 1px solid var(--m3-outline-variant);
-    display: none;
+    border-right: 0 solid var(--m3-outline-variant);
+    display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 10px 6px;
+    padding: 10px 0;
     gap: 4px;
-    overflow-y: auto;
+    overflow: hidden;
+    pointer-events: none;
+    transition:
+      width 280ms cubic-bezier(0.2, 0, 0, 1),
+      opacity 220ms ease,
+      padding 280ms cubic-bezier(0.2, 0, 0, 1),
+      background-color 320ms ease,
+      border-color 240ms ease;
   }
-  .m3w-body.rail-mode .m3w-rail { display: flex; }
-  .m3w-body.rail-mode .m3w-drawer { display: none; }
+  .m3w-body.rail-mode .m3w-rail {
+    width: 80px;
+    opacity: 1;
+    padding: 10px 6px;
+    border-right-width: 1px;
+    overflow-y: auto;
+    pointer-events: auto;
+  }
+  .m3w-body.rail-mode .m3w-drawer {
+    width: 0;
+    flex-basis: 0;
+    opacity: 0;
+    border-right-width: 0;
+    pointer-events: none;
+  }
 
   .m3w-rail-fab {
     width: 56px;
@@ -1197,15 +1265,22 @@
     color: var(--m3-on-secondary-container);
   }
 
-  /* OFFICIAL M3 NAVIGATION DRAWER (292px) with Gmail-style Extended FAB + Filter Chips! */
+  /* OFFICIAL M3 NAVIGATION DRAWER (292px) with smooth collapse + Gmail-style Extended FAB */
   .m3w-drawer {
     width: 292px;
     flex: 0 0 292px;
+    opacity: 1;
     background: var(--m3-surface);
     border-right: 1px solid var(--m3-outline-variant);
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    transition:
+      width 280ms cubic-bezier(0.2, 0, 0, 1),
+      flex-basis 280ms cubic-bezier(0.2, 0, 0, 1),
+      opacity 220ms ease,
+      background-color 320ms ease,
+      border-color 240ms ease;
   }
   .m3w-drawer-top {
     padding: 12px 12px 10px 12px;
@@ -1271,7 +1346,10 @@
     border-color: transparent;
     font-weight: 600;
   }
-  .m3w-chip.active .chip-check { display: inline-block; }
+  .m3w-chip.active .chip-check {
+    display: inline-block;
+    animation: m3CheckPop 240ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
 
   .m3w-drawer-head {
     display: flex;
@@ -1356,6 +1434,8 @@
   .m3w-group.closed .m3w-group-items { display: none; }
 
   .m3w-nav-item {
+    position: relative;
+    overflow: hidden;
     display: flex;
     align-items: center;
     gap: 9px;
@@ -1371,14 +1451,19 @@
     font-size: 12.8px;
     font-weight: 400;
     cursor: pointer;
-    transition: background 0.13s ease, color 0.13s ease;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms cubic-bezier(0.2, 0, 0, 1);
   }
-  .m3w-nav-item:hover { background: var(--m3-surface-container-low); color: var(--m3-on-surface); }
+  .m3w-nav-item:hover { background: var(--m3-surface-container-low); color: var(--m3-on-surface); transform: translateX(3px); }
   .m3w-nav-item.active {
     background: var(--m3-secondary-container);
     color: var(--m3-on-secondary-container);
     font-weight: 600;
   }
+  @keyframes m3NavFade {
+    from { opacity: 0.45; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .m3w-nav-fade { animation: m3NavFade 240ms cubic-bezier(0.2, 0, 0, 1) both; }
   .m3w-nav-code {
     flex: 0 0 36px;
     text-align: center;
@@ -1428,23 +1513,63 @@
   }
   .m3w-stage-card {
     position: relative;
+    z-index: 4;
     border-radius: 22px;
     overflow: hidden;
     box-shadow: var(--m3-elev-3);
     background: #f8fafd;
     border: 1px solid rgba(11, 87, 208, 0.12);
     transform-origin: center center;
+    will-change: transform, opacity;
+  }
+  .m3w-stage-ghost {
+    position: absolute;
+    z-index: 5;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: var(--m3-elev-3);
+    background: #f8fafd;
+    border: 1px solid rgba(11, 87, 208, 0.12);
+    pointer-events: none;
+    display: none;
+    will-change: transform, opacity;
   }
   .m3w-scale-box {
     transform-origin: top left;
     width: 1122.52px;
     height: 793.7px;
   }
-  @keyframes m3FadeIn {
-    from { opacity: 0.35; transform: translateY(4px); }
-    to { opacity: 1; transform: translateY(0); }
+  /* M3 Directional Shared-Axis Page-Turn Transitions */
+  @keyframes m3EnterFwd {
+    from { opacity: 0; transform: translate3d(38px, 0, 0) scale(0.988); }
+    to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
   }
-  .m3w-stage-animate { animation: m3FadeIn 0.15s cubic-bezier(0.2, 0, 0, 1); }
+  @keyframes m3EnterBack {
+    from { opacity: 0; transform: translate3d(-38px, 0, 0) scale(0.988); }
+    to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+  @keyframes m3EnterZoom {
+    from { opacity: 0; transform: scale(0.945); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes m3ExitFwd {
+    from { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    to { opacity: 0; transform: translate3d(-28px, 0, 0) scale(0.985); }
+  }
+  @keyframes m3ExitBack {
+    from { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    to { opacity: 0; transform: translate3d(28px, 0, 0) scale(0.985); }
+  }
+  @keyframes m3ViewEnter {
+    from { opacity: 0; transform: translateY(10px) scale(0.992); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .m3w-stage-enter-fwd { animation: m3EnterFwd 380ms cubic-bezier(0.2, 0, 0, 1) both; }
+  .m3w-stage-enter-back { animation: m3EnterBack 380ms cubic-bezier(0.2, 0, 0, 1) both; }
+  .m3w-stage-enter-zoom { animation: m3EnterZoom 340ms cubic-bezier(0.2, 0, 0, 1) both; }
+  .m3w-ghost-exit-fwd { display: block !important; animation: m3ExitFwd 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards; }
+  .m3w-ghost-exit-back { display: block !important; animation: m3ExitBack 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards; }
+  .m3w-view-enter { animation: m3ViewEnter 300ms cubic-bezier(0.2, 0, 0, 1) both; }
 
   /* M3 Tonal Navigation FABs */
   .m3w-fab {
@@ -1495,11 +1620,31 @@
     overflow: hidden;
   }
   .m3w-scrub-fill {
+    position: relative;
     height: 100%;
     border-radius: 999px;
     background: linear-gradient(90deg, #0f172a 0%, #155e75 65%, #34d5d0 100%);
     width: 0%;
-    transition: width 0.2s cubic-bezier(0.2, 0, 0, 1);
+    overflow: hidden;
+    transition: width 420ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  @keyframes m3SheenSweep {
+    0% { transform: translateX(-100%); opacity: 0; }
+    35% { opacity: 0.85; }
+    100% { transform: translateX(140%); opacity: 0; }
+  }
+  .m3w-scrub-fill::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 45%;
+    background: linear-gradient(90deg, transparent, rgba(52, 213, 208, 0.85), rgba(255, 255, 255, 0.75), transparent);
+    transform: translateX(-100%);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .m3w-scrub-fill.sheen::after {
+    animation: m3SheenSweep 520ms cubic-bezier(0.2, 0, 0, 1) forwards;
   }
   .m3w-bottom-row {
     display: flex;
@@ -1550,6 +1695,8 @@
     flex-shrink: 0;
   }
   .m3w-counter-btn {
+    position: relative;
+    overflow: hidden;
     height: 36px;
     padding: 0 11px;
     border-radius: 999px;
@@ -1561,9 +1708,19 @@
     font-weight: 600;
     cursor: pointer;
     min-width: 72px;
-    transition: border-color 0.14s ease, background 0.14s ease;
+    transition: border-color 160ms ease, background-color 160ms ease, transform 140ms ease;
   }
   .m3w-counter-btn:hover { border-color: var(--m3-primary); background: var(--m3-surface-container-low); }
+  @keyframes m3CounterTickFwd {
+    0% { opacity: 0.35; transform: translateY(5px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes m3CounterTickBack {
+    0% { opacity: 0.35; transform: translateY(-5px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .m3w-counter-tick-fwd { animation: m3CounterTickFwd 220ms cubic-bezier(0.2, 0, 0, 1) both; }
+  .m3w-counter-tick-back { animation: m3CounterTickBack 220ms cubic-bezier(0.2, 0, 0, 1) both; }
 
   /* SCROLL MODE */
   .m3w-scroll-view {
@@ -1588,6 +1745,13 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    opacity: 0.68;
+    transform: translateY(20px);
+    transition: opacity 420ms cubic-bezier(0.2, 0, 0, 1), transform 420ms cubic-bezier(0.2, 0, 0, 1), box-shadow 220ms ease;
+  }
+  .m3w-scroll-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
   }
   .m3w-scroll-card-head {
     width: 100%;
@@ -1619,6 +1783,10 @@
     align-items: start;
   }
   .m3w-grid-view.active { display: grid; }
+  @keyframes m3GridWave {
+    from { opacity: 0; transform: translateY(16px) scale(0.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
   .m3w-grid-card {
     background: var(--m3-surface-lowest);
     border: 1px solid var(--m3-outline-variant);
@@ -1628,12 +1796,13 @@
     cursor: pointer;
     display: flex;
     flex-direction: column;
-    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    animation: m3GridWave 360ms cubic-bezier(0.2, 0, 0, 1) var(--m3-grid-delay, 0ms) both;
+    transition: transform 220ms cubic-bezier(0.2, 0, 0, 1), box-shadow 220ms ease, border-color 180ms ease;
   }
   .m3w-grid-card:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--m3-elev-2);
-    border-color: var(--m3-primary);
+    transform: translateY(-4px) scale(1.015);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14), 0 0 0 1.5px rgba(52, 213, 208, 0.55);
+    border-color: #155e75;
   }
   .m3w-grid-card.active { border: 2px solid var(--m3-primary); }
   .m3w-grid-thumb {
@@ -1696,40 +1865,49 @@
   .m3w-empty h3 { font-family: var(--m3-font-display); margin: 0 0 8px 0; font-size: 18px; }
   .m3w-empty p { margin: 0 0 16px 0; font-size: 13px; color: var(--m3-on-surface-variant); }
 
-  /* OFFICIAL M3 SNACKBAR */
+  /* OFFICIAL M3 SNACKBAR (spring-in + Aqua accent) */
   .m3w-snackbar {
     position: fixed;
     left: 50%;
     bottom: 24px;
-    transform: translate(-50%, 80px);
-    background: #303030;
-    color: #f2f2f2;
-    padding: 12px 18px;
-    border-radius: 8px;
-    font-family: var(--m3-font-body);
-    font-size: 13.5px;
+    transform: translate(-50%, 24px) scale(0.94);
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    padding: 11px 18px;
+    border-radius: 12px;
+    font-family: var(--m3-font-display);
+    font-size: 13.2px;
     font-weight: 500;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.34);
     opacity: 0;
     pointer-events: none;
-    transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), opacity 0.2s ease;
+    transition: transform 260ms cubic-bezier(0.2, 0, 0, 1), opacity 200ms ease;
     z-index: 100;
   }
-  .m3w-snackbar.show { transform: translate(-50%, 0); opacity: 1; }
+  .m3w-snackbar.show { transform: translate(-50%, 0) scale(1); opacity: 1; }
 
-  /* OFFICIAL M3 DIALOG (2-Column Zero-Scroll Quick Launch & Shortcuts) */
+  /* OFFICIAL M3 DIALOG (spring backdrop + modal reveal + staggered Quick Launch cards) */
   .m3w-modal-backdrop {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.44);
-    backdrop-filter: blur(2px);
-    display: none;
+    background: rgba(15, 23, 42, 0.44);
+    backdrop-filter: blur(4px);
+    display: flex;
     align-items: center;
     justify-content: center;
     z-index: 120;
     padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 220ms ease, visibility 220ms ease;
   }
-  .m3w-modal-backdrop.open { display: flex; }
+  .m3w-modal-backdrop.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
   .m3w-modal {
     background: var(--m3-surface-container-low);
     color: var(--m3-on-surface);
@@ -1738,6 +1916,20 @@
     max-width: 480px;
     width: 100%;
     box-shadow: var(--m3-elev-3);
+    opacity: 0;
+    transform: scale(0.94) translateY(14px);
+    transition: transform 300ms cubic-bezier(0.2, 0, 0, 1), opacity 220ms ease, background-color 300ms ease;
+  }
+  .m3w-modal-backdrop.open .m3w-modal {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  @keyframes m3QlPop {
+    from { opacity: 0; transform: translateY(10px) scale(0.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .m3w-modal-backdrop.open .m3w-ql-item {
+    animation: m3QlPop 280ms cubic-bezier(0.2, 0, 0, 1) var(--m3-ql-delay, 0ms) both;
   }
   .m3w-modal.wide { max-width: 720px; }
   .m3w-modal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
@@ -1948,42 +2140,86 @@
       m3ClockPulse 6.5s ease-in-out var(--m3-pulse-delay, 0.8s) infinite;
   }
 
+  /* Smooth Palette Theme Cross-Fade + Tactile M3 Ink Ripple + Copy Aqua Flash */
+  body, .m3w-topbar, .m3w-main, .m3w-bottom-bar, .m3w-search, .m3w-theme-menu, .m3w-search-menu {
+    transition: background-color 320ms ease, color 240ms ease, border-color 240ms ease;
+  }
+  .m3w-icon-btn, .m3w-tonal-btn, .m3w-chip, .m3w-drawer-fab, .m3w-rail-fab, .m3w-ql-item, .m3w-pdf-btn {
+    position: relative;
+    overflow: hidden;
+  }
+  .m3w-fab {
+    overflow: hidden;
+  }
+  @keyframes m3RippleExpand {
+    from { transform: translate(-50%, -50%) scale(0); opacity: 0.30; }
+    to { transform: translate(-50%, -50%) scale(2.5); opacity: 0; }
+  }
+  .m3w-ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: currentColor;
+    pointer-events: none;
+    animation: m3RippleExpand 480ms cubic-bezier(0.2, 0, 0, 1) forwards;
+  }
+  @keyframes m3CopiedFlash {
+    0% { box-shadow: 0 0 0 0 rgba(52, 213, 208, 0.72); }
+    45% { box-shadow: 0 0 0 5px rgba(52, 213, 208, 0.38); }
+    100% { box-shadow: 0 0 0 0 rgba(52, 213, 208, 0); }
+  }
+  .m3-copied-flash {
+    animation: m3CopiedFlash 520ms cubic-bezier(0.2, 0, 0, 1) both !important;
+  }
+  .m3-chrome-cascade {
+    animation: m3NodeEnter 320ms cubic-bezier(0.2, 0, 0, 1) var(--m3-delay, 0ms) both;
+  }
+
   /* Pause toggle & prefers-reduced-motion */
-  body.m3-motion-paused .page *,
-  body.m3-motion-paused .page *::before,
-  body.m3-motion-paused .page *::after {
+  body.m3-motion-paused *,
+  body.m3-motion-paused *::before,
+  body.m3-motion-paused *::after {
     animation-play-state: paused !important;
     transition: none !important;
   }
-  body.m3-motion-paused .m3-anim-packet { display: none !important; }
+  body.m3-motion-paused .m3-anim-packet,
+  body.m3-motion-paused .m3w-stage-ghost,
+  body.m3-motion-paused .m3w-ripple { display: none !important; }
   body.m3-motion-paused .m3-anim-enter,
   body.m3-motion-paused .m3-anim-bar,
   body.m3-motion-paused .m3-anim-stage-pulse,
   body.m3-motion-paused .m3-card-enter,
+  body.m3-motion-paused .m3-chrome-cascade,
   body.m3-motion-paused .m3-clock-tile,
-  body.m3-motion-paused .m3-cover .cov-stage-row {
+  body.m3-motion-paused .m3-cover .cov-stage-row,
+  body.m3-motion-paused .m3w-grid-card,
+  body.m3-motion-paused .m3w-scroll-card,
+  body.m3-motion-paused .m3w-stage-card {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;
   }
   @media (prefers-reduced-motion: reduce) {
-    .page *, .page *::before, .page *::after {
+    *, *::before, *::after {
       animation: none !important;
       transition: none !important;
+    }
+    .page *, .m3w-scroll-card, .m3w-grid-card, .m3w-stage-card {
       opacity: 1 !important;
       transform: none !important;
     }
-    .m3-anim-packet { display: none !important; }
+    .m3-anim-packet, .m3w-stage-ghost, .m3w-ripple { display: none !important; }
   }
   @media print {
-    .page *, .page *::before, .page *::after {
+    *, *::before, *::after {
       animation: none !important;
       transition: none !important;
+    }
+    .page *, .page *::before, .page *::after {
       opacity: 1 !important;
       transform: none !important;
       filter: none !important;
     }
-    .m3-anim-packet { display: none !important; }
+    .m3-anim-packet, .m3w-stage-ghost, .m3w-ripple { display: none !important; }
   }
 
 </style>
@@ -2019,8 +2255,9 @@
       <div id="searchMenu" class="m3w-search-menu" role="listbox"></div>
     </div>
 
-    <!-- Official M3 Segmented Button -->
+    <!-- Official M3 Segmented Button with Smooth Sliding Pill -->
     <div class="m3w-segmented" id="viewSwitcher" role="group" aria-label="View mode">
+      <span class="m3w-seg-pill" id="segPill" aria-hidden="true"></span>
       <button class="m3w-seg-btn active" data-view="reader"><span class="material-symbols-rounded seg-check">check</span>Reader</button>
       <button class="m3w-seg-btn" data-view="scroll"><span class="material-symbols-rounded seg-check">check</span>Scroll</button>
       <button class="m3w-seg-btn" data-view="grid"><span class="material-symbols-rounded seg-check">check</span>Grid</button>
@@ -2121,6 +2358,7 @@
             <span class="material-symbols-rounded">chevron_left</span>
           </button>
 
+          <div class="m3w-stage-ghost" id="stageGhost" aria-hidden="true"></div>
           <div class="m3w-stage-card" id="stageCard">
             <div class="m3w-scale-box" id="stageMount"></div>
           </div>
@@ -11049,6 +11287,8 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     track: 'ALL',
     query: '',
     currentNum: 1,
+    lastRenderedNum: null,
+    fromGrid: false,
     filtered: [...PAGES],
     bookmarks: new Set(JSON.parse(localStorage.getItem('ttc_m3_bookmarks') || '[]')),
     themeIdx: Math.max(0, THEMES.indexOf(localStorage.getItem('ttc_m3_theme_v3') || 'navy')),
@@ -11451,6 +11691,14 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
       pageEl.querySelectorAll('svg').forEach(svg => enhanceSingleSvg(svg, lightweight));
       if (lightweight) return;
 
+      // Subtle top-bar / hero / deck chrome cascade as incoming spread settles
+      const topBar = pageEl.querySelector(':scope > .top-bar');
+      const hero = pageEl.querySelector(':scope > .hero');
+      const deck = pageEl.querySelector('.hero .deck');
+      if (topBar) { topBar.classList.add('m3-chrome-cascade'); topBar.style.setProperty('--m3-delay', '0ms'); }
+      if (hero) { hero.classList.add('m3-chrome-cascade'); hero.style.setProperty('--m3-delay', '45ms'); }
+      if (deck) { deck.classList.add('m3-chrome-cascade'); deck.style.setProperty('--m3-delay', '80ms'); }
+
       // Subtle sequential live-clock pulse on L3 bottom Irish statutory clock tiles (run before style mutations!)
       const clockTiles = pageEl.querySelectorAll('div[style*="182235"], div[style*="24, 34, 53"]');
       clockTiles.forEach((tile, idx) => {
@@ -11469,7 +11717,7 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
       }
       animCards.slice(0, 12).forEach((el, idx) => {
         el.classList.add('m3-card-enter');
-        el.style.setProperty('--m3-delay', `${idx * 35}ms`);
+        el.style.setProperty('--m3-delay', `${95 + idx * 42}ms`);
       });
     });
     syncSvgPlayState(rootEl);
@@ -11479,18 +11727,27 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
   function observeScrollMotion(scrollContainer) {
     if (scrollAnimObserver) scrollAnimObserver.disconnect();
     if (typeof IntersectionObserver === 'undefined') {
+      scrollContainer.querySelectorAll('.m3w-scroll-card').forEach(c => c.classList.add('is-visible'));
       enhanceSpreadMotion(scrollContainer);
       return;
     }
     scrollAnimObserver = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
           enhanceSpreadMotion(entry.target);
           scrollAnimObserver.unobserve(entry.target);
         }
       });
-    }, { root: scrollContainer, rootMargin: '120px 0px', threshold: 0.08 });
-    scrollContainer.querySelectorAll('.m3w-scroll-card').forEach(card => scrollAnimObserver.observe(card));
+    }, { root: scrollContainer, rootMargin: '120px 0px', threshold: 0.06 });
+    scrollContainer.querySelectorAll('.m3w-scroll-card').forEach((card, i) => {
+      if (i === 0) {
+        card.classList.add('is-visible');
+        enhanceSpreadMotion(card);
+      } else {
+        scrollAnimObserver.observe(card);
+      }
+    });
   }
 
   function wireSpreadInteractions(rootEl, opts = {}) {
@@ -11500,8 +11757,13 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
         e.stopPropagation();
         const txt = (el.dataset.copy || el.innerText || '').trim();
         if (!txt) return;
-        try { await navigator.clipboard.writeText(txt); toast('Copied snippet to clipboard'); }
-        catch { toast('Snippet selected'); }
+        const flashTarget = el.closest('.copy-snippet, .code-block') || el;
+        flashTarget.classList.remove('m3-copied-flash');
+        void flashTarget.offsetWidth;
+        flashTarget.classList.add('m3-copied-flash');
+        setTimeout(() => flashTarget.classList.remove('m3-copied-flash'), 560);
+        try { await navigator.clipboard.writeText(txt); toast('✓ Copied snippet to clipboard'); }
+        catch { toast('✓ Snippet selected'); }
       });
     });
     const coverStageTargets = [3, 7, 9, 17, 41, 51];
@@ -11532,9 +11794,21 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     mount.style.transform = `scale(${scale})`;
   }
 
+  let ghostTimer = null;
+  function clearStageGhost() {
+    if (ghostTimer) { clearTimeout(ghostTimer); ghostTimer = null; }
+    const ghost = $('stageGhost');
+    if (ghost) {
+      ghost.classList.remove('m3w-ghost-exit-fwd', 'm3w-ghost-exit-back');
+      ghost.style.display = 'none';
+      ghost.innerHTML = '';
+    }
+  }
+
   function renderReader() {
     const reader = $('readerView');
     if (state.filtered.length === 0) {
+      clearStageGhost();
       $('stageCard').style.display = 'none';
       $('btnPrev').disabled = true;
       $('btnNext').disabled = true;
@@ -11559,22 +11833,67 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
 
     const idx = Math.max(0, state.filtered.findIndex(p => p.num === state.currentNum));
     const page = state.filtered[idx];
+    const prevNum = state.lastRenderedNum;
+    const dir = (prevNum !== null && prevNum !== page.num) ? (page.num > prevNum ? 1 : -1) : 0;
+    const fromGrid = state.fromGrid;
+    state.fromGrid = false;
     state.currentNum = page.num;
 
-    const mount = $('stageMount');
-    mount.innerHTML = pageHtmlMap.get(page.num) || '';
     const card = $('stageCard');
-    card.classList.remove('m3w-stage-animate');
+    const mount = $('stageMount');
+    const ghost = $('stageGhost');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const doTransition = state.motionOn && !reduceMotion;
+
+    // Cancel any prior in-flight outgoing ghost immediately (handles rapid key spamming cleanly!)
+    clearStageGhost();
+
+    if (doTransition && dir !== 0 && !fromGrid && mount.innerHTML && card.offsetWidth > 0) {
+      ghost.style.width = card.style.width;
+      ghost.style.height = card.style.height;
+      ghost.style.left = card.offsetLeft + 'px';
+      ghost.style.top = card.offsetTop + 'px';
+      const cloneBox = document.createElement('div');
+      cloneBox.className = 'm3w-scale-box';
+      cloneBox.style.transform = mount.style.transform;
+      cloneBox.innerHTML = mount.innerHTML;
+      ghost.appendChild(cloneBox);
+      void ghost.offsetWidth;
+      ghost.classList.add(dir > 0 ? 'm3w-ghost-exit-fwd' : 'm3w-ghost-exit-back');
+      ghostTimer = setTimeout(clearStageGhost, 240);
+    }
+
+    mount.innerHTML = pageHtmlMap.get(page.num) || '';
+    card.classList.remove('m3w-stage-enter-fwd', 'm3w-stage-enter-back', 'm3w-stage-enter-zoom');
     void card.offsetWidth;
-    card.classList.add('m3w-stage-animate');
+    if (doTransition) {
+      if (fromGrid) card.classList.add('m3w-stage-enter-zoom');
+      else if (dir > 0) card.classList.add('m3w-stage-enter-fwd');
+      else if (dir < 0) card.classList.add('m3w-stage-enter-back');
+    }
+    state.lastRenderedNum = page.num;
     wireSpreadInteractions(mount);
     scaleReaderStage();
 
     $('crumbCode').textContent = page.code;
     $('crumbTitle').textContent = page.title;
     $('crumbSec').textContent = '· ' + page.sectionLabel;
-    $('btnJumpPage').textContent = `${String(idx + 1).padStart(2, '0')} / ${String(state.filtered.length).padStart(2, '0')}`;
-    $('scrubFill').style.width = (((idx + 1) / state.filtered.length) * 100) + '%';
+
+    const jumpBtn = $('btnJumpPage');
+    jumpBtn.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(state.filtered.length).padStart(2, '0')}`;
+    if (doTransition && dir !== 0) {
+      jumpBtn.classList.remove('m3w-counter-tick-fwd', 'm3w-counter-tick-back');
+      void jumpBtn.offsetWidth;
+      jumpBtn.classList.add(dir > 0 ? 'm3w-counter-tick-fwd' : 'm3w-counter-tick-back');
+    }
+
+    const fill = $('scrubFill');
+    fill.style.width = (((idx + 1) / state.filtered.length) * 100) + '%';
+    if (doTransition && dir !== 0) {
+      fill.classList.remove('sheen');
+      void fill.offsetWidth;
+      fill.classList.add('sheen');
+    }
     $('btnPrev').disabled = idx <= 0;
     $('btnNext').disabled = idx >= state.filtered.length - 1;
 
@@ -11584,6 +11903,7 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     $('starLbl').textContent = starred ? 'Saved' : 'Save';
     $('btnStar').classList.toggle('tonal-active', starred);
     renderRail();
+    syncActiveNavItem();
 
     if (location.hash !== '#' + page.slug) {
       history.replaceState(null, '', '#' + page.slug);
@@ -11636,10 +11956,11 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
       gv.querySelector('#gvReset').onclick = resetFilters;
       return;
     }
-    gv.innerHTML = state.filtered.map(p => {
+    gv.innerHTML = state.filtered.map((p, idx) => {
       const saved = state.bookmarks.has(p.num);
+      const delayMs = Math.min(idx, 18) * 28;
       return `
-      <div class="m3w-grid-card ${p.num === state.currentNum ? 'active' : ''}" data-grid-num="${p.num}">
+      <div class="m3w-grid-card ${p.num === state.currentNum ? 'active' : ''}" data-grid-num="${p.num}" style="--m3-grid-delay:${delayMs}ms;">
         <div class="m3w-grid-thumb" data-thumb-num="${p.num}">
           <div class="m3w-scale-box">${pageHtmlMap.get(p.num)}</div>
         </div>
@@ -11657,6 +11978,7 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     gv.querySelectorAll('.m3w-grid-card').forEach(card => {
       card.onclick = () => {
         state.currentNum = Number(card.dataset.gridNum);
+        state.fromGrid = true;
         setView('reader');
       };
     });
@@ -11686,18 +12008,51 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     });
   }
 
+  function syncActiveNavItem() {
+    const container = $('navTree');
+    if (!container) return;
+    let activeEl = null;
+    container.querySelectorAll('.m3w-nav-item').forEach(btn => {
+      const isAct = Number(btn.dataset.go) === state.currentNum;
+      btn.classList.toggle('active', isAct);
+      if (isAct) activeEl = btn;
+    });
+    if (activeEl) activeEl.scrollIntoView({ block: 'nearest' });
+  }
+
+  function positionSegPill() {
+    const switcher = $('viewSwitcher');
+    const pill = $('segPill');
+    const activeBtn = switcher?.querySelector('.m3w-seg-btn.active');
+    if (!pill || !activeBtn) return;
+    pill.style.width = activeBtn.offsetWidth + 'px';
+    pill.style.transform = `translateX(${activeBtn.offsetLeft}px)`;
+  }
+
   function renderActiveView() {
-    $('readerView').style.display = state.view === 'reader' ? 'flex' : 'none';
-    $('scrollView').classList.toggle('active', state.view === 'scroll');
-    $('gridView').classList.toggle('active', state.view === 'grid');
+    const rv = $('readerView');
+    const sv = $('scrollView');
+    const gv = $('gridView');
+    rv.style.display = state.view === 'reader' ? 'flex' : 'none';
+    sv.classList.toggle('active', state.view === 'scroll');
+    gv.classList.toggle('active', state.view === 'grid');
+    const target = state.view === 'reader' ? rv : (state.view === 'scroll' ? sv : gv);
+    if (state.motionOn) {
+      target.classList.remove('m3w-view-enter');
+      void target.offsetWidth;
+      target.classList.add('m3w-view-enter');
+    }
     if (state.view === 'reader') renderReader();
     else if (state.view === 'scroll') renderScrollView();
     else renderGridView();
+    positionSegPill();
+    requestAnimationFrame(positionSegPill);
   }
 
   function setView(view) {
     state.view = view;
     $('viewSwitcher').querySelectorAll('.m3w-seg-btn').forEach(b => b.classList.toggle('active', b.dataset.view === view));
+    positionSegPill();
     renderActiveView();
   }
 
@@ -11745,9 +12100,9 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     setTimeout(() => { pr.innerHTML = ''; }, 1000);
   }
 
-  // Build 2-column 8-card Monday Desk Quick Launch Dialog
-  $('quickList').innerHTML = QUICK_JUMPS.map(q => `
-    <button class="m3w-ql-item" data-ql="${q.num}">
+  // Build 2-column 8-card Monday Desk Quick Launch Dialog (with staggered spring delays)
+  $('quickList').innerHTML = QUICK_JUMPS.map((q, idx) => `
+    <button class="m3w-ql-item" data-ql="${q.num}" style="--m3-ql-delay:${idx * 34}ms;">
       <div class="m3w-ql-icon"><span class="material-symbols-rounded">${q.icon}</span></div>
       <div style="min-width:0;flex:1;">
         <div style="font-family:var(--m3-font-display);font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${q.code} · ${q.title}</div>
@@ -11763,10 +12118,28 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
     };
   });
 
+  // Tactile Material Design 3 Ink Ripple on interactive controls
+  document.addEventListener('pointerdown', e => {
+    if (!state.motionOn || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const target = e.target.closest('.m3w-icon-btn, .m3w-tonal-btn, .m3w-chip, .m3w-seg-btn, .m3w-nav-item, .m3w-drawer-fab, .m3w-rail-fab, .m3w-fab, .m3w-ql-item, .m3w-pdf-btn, .m3w-counter-btn');
+    if (!target || target.disabled) return;
+    const rect = target.getBoundingClientRect();
+    const size = Math.max(rect.width, rect.height, 28);
+    const rip = document.createElement('span');
+    rip.className = 'm3w-ripple';
+    rip.style.width = size + 'px';
+    rip.style.height = size + 'px';
+    rip.style.left = (e.clientX - rect.left) + 'px';
+    rip.style.top = (e.clientY - rect.top) + 'px';
+    target.appendChild(rip);
+    setTimeout(() => rip.remove(), 500);
+  });
+
   function setRailMode(flag) {
     state.railMode = flag;
     $('appBody').classList.toggle('rail-mode', state.railMode);
-    setTimeout(() => { scaleReaderStage(); scaleGridThumbs(); }, 40);
+    setTimeout(() => { scaleReaderStage(); scaleGridThumbs(); positionSegPill(); }, 60);
+    setTimeout(() => { scaleReaderStage(); scaleGridThumbs(); positionSegPill(); }, 310);
   }
   setRailMode(state.railMode);
 
@@ -11919,11 +12292,19 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
   const ro = new ResizeObserver(() => {
     scaleReaderStage();
     scaleGridThumbs();
+    positionSegPill();
     if (state.view === 'scroll') renderScrollView();
   });
   ro.observe($('stageArea'));
   ro.observe($('gridView'));
-  window.addEventListener('resize', () => { scaleReaderStage(); scaleGridThumbs(); });
+  ro.observe($('viewSwitcher'));
+  window.addEventListener('resize', () => { scaleReaderStage(); scaleGridThumbs(); positionSegPill(); });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => {
+      positionSegPill();
+      requestAnimationFrame(positionSegPill);
+    });
+  }
 
   // URL params (?view=grid&theme=terracotta&track=ADVISER&q=vat&rail=1&quick=1&palette=1) + hash routing
   function applyQueryParams() {
@@ -11970,6 +12351,8 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
 
   syncTrackButtons();
   recomputeFilter();
+  requestAnimationFrame(positionSegPill);
+  setTimeout(positionSegPill, 180);
 })();
 </script>
 </body>
