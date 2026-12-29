@@ -18,7 +18,7 @@
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Practitioner Field Guide, v4.5) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v4.6) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
 
 Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** tonal Bento & refined glassmorphism visual system (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush on crisp `#f8fafc` slate-white spreads), every spread fits cleanly on a single A4 landscape page—equally readable in the browser, in print, or pinned beside a desk monitor.
 
@@ -44,7 +44,7 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ## Interactive Web App Features
 
-- **Material Design 3 Tonal Bento & Glassmorphism:** Frosted translucent chrome (Top App Bar, adaptive Navigation Drawer / 80px Rail, floating Bottom Control Dock), asymmetric Tonal Bento spread layouts, and a frosted Bento Monday Desk quick-launch dialog across `1024px`, `1280px`, and `1440px+`.
+- **Material Design 3 Multi-Archetype Tonal Bento & Glassmorphism:** Every spread is individually art-directed across 4 editorial header silhouettes, asymmetric Bento grids & flipped splits, 4 card micro-styles, and 5 subtle canvas moods (zero consecutive repeats), framed inside frosted translucent chrome (`1024px`, `1280px`, `1440px+`).
 - **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 71 spreads.
 - **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 71*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
 - **Animated Material Design 3 Motion & Transitions:** Directional Shared-Axis page turns, sliding view-mode pill, Grid wave cascade, spring dialogs/popovers, tactile ink ripples, and 83 animated inline SVG diagrams & Cover Hero motion—with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.

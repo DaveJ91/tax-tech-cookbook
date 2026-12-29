@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Appendix H — Legal Tech Cross-Over, Micro-Tricks & Why Python (Spreads L1, L2, L3, PY · Pages 68–71)
-The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · Tonal Bento Glass Edition (v4.5)
+The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · Multi-Archetype Bento Glass Edition (v4.6)
 
 Author: David O'Meara — Tax Tech Solution Designer
 Palette:
