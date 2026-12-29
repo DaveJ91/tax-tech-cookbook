@@ -86,7 +86,7 @@ def _spread_l1(total_pages: int = 70) -> str:
             "title": "LPP logs & forensic PDF scrub",
             "origin": "Relativity · Purview",
             "legal": "Withholds privileged files behind Bates placeholder slip-sheets, outputs metadata-only Privilege Logs, and scrubs hidden layers before production.",
-            "irish": "Enforce Irish LPP boundaries on Revenue s.900 / s.908A notices: non-lawyer compliance work is producible (Prudential); strictly protect solicitor/counsel advice & Part 40A TAC litigation files.",
+            "irish": "Enforce Irish LPP on Revenue s.900 / s.908A notices (Smurfit Paribas Bank Ltd v AAB Export Finance Ltd [1990] 1 IR 469): non-lawyer compliance work is producible; protect solicitor/counsel advice & Part 40A TAC litigation files.",
             "move": "Pair Bates slip-sheets with PyMuPDF apply_redactions() + doc.scrub() so zero PPSNs or hidden comments ever leak.",
             "stack": "Purview · PyMuPDF scrub()",
             "pairs": "M1 Airlock",
