@@ -883,7 +883,7 @@ h1 {
 <tr style="border-bottom:0.75px solid #d2e7ec;">
 <td style="padding:6px 6px 6px 0;vertical-align:top;"><span class="track tr-rev" style="margin:0;">Reviewer</span></td>
 <td style="padding:6px 6px 6px 0;vertical-align:top;font-weight:500;color:#0f172a;">pp. 04, 27–28, 36–38<br/><span style="font-size:7.4px;color:#475569;font-weight:400;">M2 · F1–F2 · A1–A3</span></td>
-<td style="padding:6px 0;vertical-align:top;color:#0f172a;">Apply the <strong>90-Second Sign-Off Gate</strong> (M2) to catch UK terms, math drift &amp; low-conf flags; pick 1 team pilot.</td>
+<td style="padding:6px 0;vertical-align:top;color:#0f172a;">Apply the <strong>90-Second Sign-Off Gate</strong> (M2) to catch non-Irish jurisdiction drift, math drift &amp; low-conf flags; pick 1 team pilot.</td>
 </tr>
 <tr>
 <td style="padding:6px 6px 6px 0;vertical-align:top;"><span class="track tr-bld" style="margin:0;">Builder</span></td>
@@ -946,8 +946,8 @@ h1 {
 <!-- Zero-Python Fallback strip inside Amber -->
 <rect fill="#ffffff" height="40" rx="10" stroke="#d2e7ec" width="304" x="18" y="178"></rect>
 <text fill="#0f172a" font-size="7.6" font-weight="500" x="26" y="193">Two ways to scrub on Monday (pick one):</text>
-<text fill="#155e75" font-size="7.3" font-weight="500" x="26" y="205">A · local_ui.py Tab 1 (1-click auto scrub + UK-term scan)</text>
-<text fill="#475569" font-size="7.3" x="26" y="214">B · Zero-Python Fallback: Word/Excel Ctrl+H Replace + manual UK scan</text>
+<text fill="#155e75" font-size="7.3" font-weight="500" x="26" y="205">A · local_ui.py Tab 1 (1-click auto scrub + Irish statute gate)</text>
+<text fill="#475569" font-size="7.3" x="26" y="214">B · Zero-Python Fallback: Word/Excel Ctrl+H Replace + manual Irish check</text>
 <!-- GREEN ZONE -->
 <rect fill="#edf9f8" height="69" rx="12" stroke="#155e75" stroke-width="1.5" width="324" x="8" y="238"></rect>
 <rect fill="#155e75" height="16" rx="8" width="102" x="18" y="246"></rect>
@@ -960,7 +960,7 @@ h1 {
 </div>
 <div class="col-after">
 <div class="sec-head"><span class="sec-label teal">✓ 60-second PII airlock &amp; mandatory guardrails</span><span class="sec-metric teal">Works with or without Python</span></div>
-<div class="sec-sub">Tokenise 5 client identifiers before prompting, then re-hydrate and run the UK-term check before saving or sending.</div>
+<div class="sec-sub">Tokenise 5 client identifiers before prompting, then re-hydrate and run the Irish statute check before saving or sending.</div>
 <div class="ui-stage">
 <div class="ui-win">
 <div class="ui-chrome">
@@ -1001,15 +1001,15 @@ h1 {
         </div>
 </div>
 <div class="pins" style="grid-template-columns:1fr 1fr;gap:8px 14px;">
-<div class="pin-item"><div class="pin-n">01</div><div><strong>Lock Jurisdiction to Ireland</strong><span>End every prompt with: <em>"Apply Irish law only (TCA 1997, VATCA 2010, Revenue TDMs). Never quote UK HMRC rules."</em></span></div></div>
+<div class="pin-item"><div class="pin-n">01</div><div><strong>Lock Jurisdiction to Ireland</strong><span>End every prompt with: <em>"Apply Irish tax law strictly (TCA 1997, VATCA 2010, SDCA 1999, Revenue TDMs). Reject any foreign-jurisdiction statutes or forms."</em></span></div></div>
 <div class="pin-item"><div class="pin-n">02</div><div><strong>Zero AI Arithmetic</strong><span>Let Harvey / Enterprise AI classify lines and draft emails; compute every total, % cap, and tie-out in Excel or Relate.</span></div></div>
 <div class="pin-item"><div class="pin-n">03</div><div><strong>Force Null &amp; Abstention</strong><span>Instruct the model: <em>"If a date or scan is unclear, output UNKNOWN — never guess or fill gaps."</em></span></div></div>
-<div class="pin-item"><div class="pin-n">04</div><div><strong>Scan Output for UK Drift</strong><span>Re-hydrate tokens locally, then search for <code>HMRC, UTR, P60, 20% VAT, Self-Assessment</code> before review.</span></div></div>
+<div class="pin-item"><div class="pin-n">04</div><div><strong>Verify Irish Terminology &amp; Rates</strong><span>Re-hydrate tokens locally, then confirm valid Irish forms (<code>EDS, PPSN, ROS, Form 11, CT1</code>), TCA/VATCA cites &amp; Irish VAT rates (<code>23%/13.5%/9%/0%</code>).</span></div></div>
 </div>
 </div>
 </div>
 <div class="bottom">
-<div class="b-col"><h4>Desktop Launch (No Install)</h4><p>Run <code>python3 -m tax_starter.local_ui</code> → open <strong>Tab 1: Safe AI Airlock</strong> for 1-click scrub, re-hydrate &amp; UK-leak scan.</p></div>
+<div class="b-col"><h4>Desktop Launch (No Install)</h4><p>Run <code>python3 -m tax_starter.local_ui</code> → open <strong>Tab 1: Safe AI Airlock</strong> for 1-click scrub, re-hydrate &amp; Irish jurisdiction gate.</p></div>
 <div class="b-col"><h4>Locked-Down Laptop?</h4><p>Use the <strong>Zero-Python Fallback</strong>: copy email into a blank doc, <code>Ctrl+H</code> 5 identifiers, paste to Enterprise AI, restore locally.</p></div>
 <div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"Did raw PPSNs enter any external prompt?"</em> Show the tokenised prompt log (<code>CLIENT_001</code>, <code>PPSN_001</code>) and firm-tenant seal.</p></div>
 <div class="b-col tech"><h4>Linked Architecture</h4><p>See F2 (p. 28) for API Airlock · C1 (p. 34) for scrubbed Harvey prompts · irish_validators.py</p></div>
@@ -1039,7 +1039,7 @@ h1 {
 <text fill="#9d1c58" font-size="8.2" font-weight="500" letter-spacing="0.2" x="26" y="34">Trap 1 · The blind rubber-stamp</text>
 <rect fill="#fff2f7" height="44" rx="10" width="268" x="26" y="44"></rect>
 <text fill="#0f172a" font-size="8.5" font-style="italic" x="36" y="61">"Draft memo looks polished &amp; confident — Approved!"</text>
-<text fill="#9d1c58" font-size="8.1" font-weight="500" x="36" y="77">✕ Hides "20% VAT", HMRC quote &amp; €4,800 sum slip</text>
+<text fill="#9d1c58" font-size="8.1" font-weight="500" x="36" y="77">✕ Hides wrong VAT rate, foreign cite &amp; €4,800 sum slip</text>
 <text fill="#475569" font-size="7.8" x="26" y="105">Polished LLM prose masks silent statutory &amp; math errors.</text>
 <text fill="#64748b" font-size="9.5" font-weight="500" letter-spacing="2" text-anchor="middle" x="160" y="136">— OR —</text>
 <!-- Trap 2 -->
@@ -1071,9 +1071,9 @@ h1 {
 </div>
 <div class="ui-row miss" style="grid-template-columns:62px 1.15fr 1.35fr 76px;">
 <span class="mono" style="font-weight:500;">0:00–0:20</span>
-<span><strong>1. UK-Term Scan</strong></span>
-<span>Search draft for <code>HMRC, UTR, P60, 20% VAT, Self-Assessment</code>. Any hit = UK law bleed.</span>
-<span><span class="tag t-miss">0 Hits Req</span></span>
+<span><strong>1. Irish Law Gate</strong></span>
+<span>Confirm valid <code>TCA 1997 / VATCA 2010 / TDM</code> cites, <code>EDS/PPSN/ROS</code> terms &amp; <code>23%/13.5%/9%/0%</code> rates. Any foreign drift = reject.</span>
+<span><span class="tag t-miss">100% IE Req</span></span>
 </div>
 <div class="ui-row ok-tint" style="grid-template-columns:62px 1.15fr 1.35fr 76px;">
 <span class="mono" style="font-weight:500;">0:20–0:40</span>
@@ -1097,7 +1097,7 @@ h1 {
 <div class="sub-grid" style="grid-template-columns:1.15fr 0.85fr;">
 <div class="cardlet" style="border-left:2.5px solid #b82568;">
 <div class="cardlet-hdr" style="color:#9d1c58;"><span>Instant reject triggers (return to senior)</span><span>Zero tolerance</span></div>
-            • Unverified statutory section or UK HMRC term<br/>
+            • Unverified statutory section or non-Irish tax term<br/>
             • Letter total differs from final Relate / ROS XML<br/>
             • Missing certificate/invoice on a claimed relief
           </div>
@@ -1108,17 +1108,17 @@ h1 {
 </div>
 </div>
 <div class="pins">
-<div class="pin-item"><div class="pin-n">01</div><div><strong>Never read unpinned prose</strong><span>Require seniors to hand over 3 PDF page pins and a UK-scan pass before you open the file.</span></div></div>
+<div class="pin-item"><div class="pin-n">01</div><div><strong>Never read unpinned prose</strong><span>Require seniors to hand over 3 PDF page pins and an Irish-statute gate pass before you open the file.</span></div></div>
 <div class="pin-item"><div class="pin-n">02</div><div><strong>Separate AI from totals</strong><span>If an AI summary quotes a euro balance, verify it equals the locked ROS XML or Excel tie-out.</span></div></div>
 <div class="pin-item"><div class="pin-n">03</div><div><strong>Log overrides weekly</strong><span>If you fix &gt;10% of AI classifications, tune the prompt or Golden Pack before expanding use.</span></div></div>
 </div>
 </div>
 </div>
 <div class="bottom">
-<div class="b-col"><h4>Where to Use This</h4><p>Every Form 11, CT1, VAT3/RTD, and Revenue Aspect Query review pack containing AI-assisted triage or drafts.</p></div>
+<div class="b-col"><h4>Where to Use This</h4><p>Every Form 11, CT1, VAT3/RTD, and Revenue Level 2 Risk Review review pack containing AI-assisted triage or drafts.</p></div>
 <div class="b-col"><h4>Snap Together With</h4><p><strong>M1 Safe AI Airlock</strong> (p. 03) + <strong>12 Evidence Binding</strong> (p. 18) + <strong>13 Decision Inbox</strong> (p. 19).</p></div>
 <div class="b-col partner"><h4>The Senior's Responsibility</h4><p>AI drafts and flags; the preparer owns the 3-figure source verification and PPSN/CRO accuracy before partner review.</p></div>
-<div class="b-col tech"><h4>Workbench Gate Support</h4><p>local_ui.py Tabs 1, 3, 4 &amp; 6 automatically flag UK terms, low conf &lt;0.90 &amp; gross breaks.</p></div>
+<div class="b-col tech"><h4>Workbench Gate Support</h4><p>local_ui.py Tabs 1, 3, 4 &amp; 6 automatically flag non-Irish terms, low conf &lt;0.90 &amp; gross breaks.</p></div>
 </div>
 </div>
 <div class="page">
@@ -1150,14 +1150,14 @@ h1 {
           • Sage / Xero / AIB CSV (<code>DD/MM/YYYY</code>)<br/>
           • GL VAT Control summary<br/>
           • Rates: <code>23% · 13.5% · 9% · 4.8% · 0%</code><br/>
-<span style="color:#9d1c58;font-weight:500;">Watch:</span> <code>9% → 13.5%</code> hospitality split effective <code>2023-09-01</code>.
+<span style="color:#9d1c58;font-weight:500;">Watch:</span> <code>9% → 13.5%</code> hospitality split (<code>01/09/2023</code>) &amp; catering 9% return (<code>01/07/2026</code>; hotels stay 13.5%).
         </div>
 </div>
 <div class="ui-win" style="padding:6px 8.5px;border-color:#155e75;">
 <div style="font-size:7px;font-weight:500;color:#155e75;letter-spacing:0.01em;margin-bottom:2.5px;">2 · POWER QUERY + SCRUBBED HARVEY / LOCAL_UI</div>
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
-          • Power Query: Locale <strong>English (Ireland)</strong> so <code>04/05</code> stays 4 May.<br/>
-          • Filter <em>only</em> Entertainment, Hotel, Motor &amp; Subsistence; scrub PII (<strong>M1</strong>) &amp; run Prompt 01 (p. 34): <code>s.60(2)(a)(i)</code> food/drink/accomm (check conference carve-out w/ <code>s.60(1)</code>), <code>(iii)</code> entertainment, <code>(iv)/(b)</code> motor 20% partial recovery (Cat A/B/C CO2&lt;156g/km, ≥60% biz).
+          • Power Query: Locale <strong>en-IE (Ireland)</strong> so <code>04/05</code> stays 4 May.<br/>
+          • Filter <em>only</em> Entertainment, Hotel, Motor &amp; Subsistence; scrub PII (<strong>M1</strong>) &amp; run Prompt 01 (p. 34): <code>s.60(2)(a)(i)</code> food/drink/accomm (check conference carve-out w/ <code>s.60(1)</code>), <code>(iii)</code> entertainment, <code>s.59(2)(d)/s.60(2)(a)(iv)</code> motor 20% partial recovery (Cat A/B WLTP CO2&lt;140g/km post-2021, ≥60% biz ≥2 yrs).
         </div>
 </div>
 <div class="ui-win" style="padding:6px 8.5px;">
@@ -1195,8 +1195,8 @@ h1 {
 </div>
 <div class="ui-row ok-tint" style="grid-template-columns:1.25fr 1.15fr 1.05fr 0.85fr;padding:3.8px 10px;font-size:7.8px;">
 <span><strong>EV Company Car Lease (€600 VAT)</strong></span>
-<span><span class="cite">s.60(2)(a)(iv)</span> / <span class="cite">s.60(2)(b)</span></span>
-<span style="color:#155e75;font-weight:500;">Claim 20% (€120) if Cat A/B/C &amp; ≥60% biz</span>
+<span><span class="cite">s.59(2)(d)</span> / <span class="cite">s.60(2)(a)(iv)</span></span>
+<span style="color:#155e75;font-weight:500;">Claim 20% (€120) if Cat A/B (&lt;140g/km WLTP) &amp; ≥60% biz ≥2 yrs</span>
 <span><span class="tag t-ok">20% Partial ✓</span></span>
 </div>
 </div>
@@ -1208,7 +1208,7 @@ h1 {
 <span style="font-family:'DM Sans','Roboto',sans-serif;font-size:12.5px;font-weight:500;color:#b82568;margin-right:7px;">Desk recipe b</span>
 <strong style="font-size:11.3px;color:#0f172a;">Form 11 Prior-Year Diff Chase, Case V Triage &amp; Zero-Bleed Pack</strong>
 </div>
-<div><span class="tag t-miss">EDS (Never P60)</span> <span class="tag t-miss">PPSN Mod-23 Gate</span> <span class="tag" style="background:#e2eff2;color:#0f172a;">Zero code · 25 mins</span></div>
+<div><span class="tag t-miss">Revenue EDS</span> <span class="tag t-miss">PPSN Mod-23 Gate</span> <span class="tag" style="background:#e2eff2;color:#0f172a;">Zero code · 25 mins</span></div>
 </div>
 <div style="display:grid;grid-template-columns:0.95fr 1.28fr 0.92fr 0.95fr;gap:8px;">
 <div class="ui-win" style="padding:6px 8.5px;">
@@ -1240,7 +1240,7 @@ h1 {
 <div style="font-size:7px;font-weight:500;color:#9d1c58;letter-spacing:0.01em;margin-bottom:2.5px;">4 · Zero-bleed gate (M2)</div>
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
           ✓ Verify <code>PPSN</code> Mod-23 &amp; whole-euro ROS match.<br/>
-          ✓ Scan cover letter: <code>0</code> foreign PPSNs, <code>0</code> <code>P60/UTR/HMRC</code>.<br/>
+          ✓ Scan cover letter: <code>0</code> foreign PPSNs, <code>0</code> non-Irish tax terms.<br/>
 <span style="color:#9d1c58;font-weight:500;">Escalate:</span> Capital vs repair &gt;€1k or missing AVC cert to Partner.
         </div>
 </div>
@@ -1253,7 +1253,7 @@ h1 {
 <div class="cardlet" style="border-left:2.5px solid #b82568;padding:6px 9px;font-size:7.8px;line-height:1.38;">
 <div class="cardlet-hdr" style="color:#9d1c58;margin-bottom:2px;"><span>Pre-send cover letter gate</span><span>4 checks</span></div>
         ✓ Balance matches ROS XML (€39,400)  ·  ✓ PPSN Mod-23 valid<br/>
-        ✓ <code>0</code> unfilled <code>{{tokens}}</code>  ·  ✓ <code>0</code> <code>P60/HMRC/UTR</code> leaks
+        ✓ <code>0</code> unfilled <code>{{tokens}}</code>  ·  ✓ <code>0</code> foreign-term leaks
       </div>
 </div>
 </div>
@@ -1282,7 +1282,7 @@ h1 {
 <span style="font-family:'DM Sans','Roboto',sans-serif;font-size:12.5px;font-weight:500;color:#155e75;margin-right:7px;">Desk recipe c</span>
 <strong style="font-size:11.3px;color:#0f172a;">Form CT1 Case I Add-Backs, Close Company &amp; s.766C R&amp;D Checks</strong>
 </div>
-<div><span class="tag t-ok">s.840(2) Add-Backs</span> <span class="tag t-ok">s.430 / s.411 / s.766C</span> <span class="tag" style="background:#e2eff2;color:#0f172a;">Zero code · 25 mins</span></div>
+<div><span class="tag t-ok">s.840(2) Add-Backs</span> <span class="tag t-ok">s.430/440 · s.411 · s.766C</span> <span class="tag" style="background:#e2eff2;color:#0f172a;">Zero code · 25 mins</span></div>
 </div>
 <div style="display:grid;grid-template-columns:0.95fr 1.28fr 0.92fr 0.95fr;gap:8px;">
 <div class="ui-win" style="padding:6px 8.5px;">
@@ -1299,7 +1299,7 @@ h1 {
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
           • Pre-filter entertainment (<code>s.840(2)</code>), legal/capital &amp; motor lines; triage scrubbed descriptions in Harvey (zero math!).<br/>
           • Check <code>12.5%</code> 8-yr Wear &amp; Tear cap (<strong>hard-stop Year 9!</strong>).<br/>
-          • Verify <code>s.430</code> Close Co (≤5 participators &gt;50%, 18-mo cutoff), <code>s.411</code> 75% group (<code>MIN(vote,div,windup)</code>) &amp; <code>s.626B</code> (≥5%, ≥12m).
+          • Verify <code>s.430</code> Close Co (≤5 participators or directors) &amp; <code>s.440/441</code> 18-mo cutoff, <code>s.411</code> 75% group (<code>MIN(vote,div,windup)</code>) &amp; <code>s.626B</code> (≥5%, ≥12m).
         </div>
 </div>
 <div class="ui-win" style="padding:6px 8.5px;">
@@ -1307,7 +1307,7 @@ h1 {
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
           • Key <code>12.5%</code> trading / <code>25%</code> passive by <strong>23rd of Month 9</strong>.<br/>
           • If PY CT <code>&gt;€200k</code>, diary 2-instalment large-co prelim (Mo 6 &amp; Mo 11).<br/>
-          • Check <code>s.766C</code> R&amp;D (<code>30%</code>, <code>50/30/20%</code>, €75k Yr-1 threshold, <strong>12-mo hard cliff</strong>).
+          • Check <code>s.766C</code> R&amp;D (<code>30%→35%</code> from YE 31/12/26, <code>50/30/20%</code>, €75k→€87.5k Yr-1 cap, <strong>12-mo hard cliff</strong>).
         </div>
 </div>
 <div class="ui-win" style="padding:6px 8.5px;background:#fff2f7;border-color:#ff7eb6;">
@@ -1331,7 +1331,7 @@ h1 {
 </div>
 <div class="ui-row warn" style="grid-template-columns:1.1fr 0.9fr 1.25fr 0.85fr;padding:3.8px 10px;font-size:7.8px;">
 <span><strong>Close Co 18-Mo Dividend Cutoff</strong></span>
-<span><span class="cite">TCA 1997 s.430</span></span>
+<span><span class="cite">TCA 1997 s.440/441</span></span>
 <span style="color:#9a5b04;font-weight:500;">3 participators = 78% · Passive dist due 30 Jun</span>
 <span><span class="tag t-warn">Alert Fired</span></span>
 </div>
@@ -1343,12 +1343,12 @@ h1 {
 </div>
 </div>
 </div>
-<!-- DESK RECIPE D: REVENUE RISK REVIEW / ASPECT QUERY -->
+<!-- DESK RECIPE D: REVENUE LEVEL 2 RISK REVIEW -->
 <div style="border-top:2.5px solid #0f172a;padding-top:6px;flex:1;display:flex;flex-direction:column;gap:6px;min-height:0;">
 <div style="display:flex;justify-content:space-between;align-items:baseline;">
 <div>
 <span style="font-family:'DM Sans','Roboto',sans-serif;font-size:12.5px;font-weight:500;color:#0f172a;margin-right:7px;">Desk recipe d</span>
-<strong style="font-size:11.3px;color:#0f172a;">37-File Revenue Level 2 Risk Review / Aspect Query Triage</strong>
+<strong style="font-size:11.3px;color:#0f172a;">37-File Revenue Level 2 Risk Review Triage</strong>
 </div>
 <div><span class="tag t-ink">s.959Z · s.108 · s.900</span> <span class="tag t-ok">TDM-Pinned Reply</span> <span class="tag" style="background:#e2eff2;color:#0f172a;">Zero code · 30 mins</span></div>
 </div>
@@ -1356,7 +1356,7 @@ h1 {
 <div class="ui-win" style="padding:6px 8.5px;">
 <div style="font-size:7px;font-weight:500;color:#475569;letter-spacing:0.01em;margin-bottom:2.5px;">1 · Irish inputs</div>
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
-          • Revenue Level 2 Risk Review / Aspect Query (<code>s.959Z</code> TCA 1997 / <code>s.108</code> VATCA 2010, or formal <code>s.900</code> notice)<br/>
+          • Revenue Level 2 Risk Review (<code>s.959Z</code> TCA 1997 / <code>s.108</code> VATCA 2010, or formal <code>s.900</code> notice)<br/>
           • 37 mixed PDFs, scans &amp; <code>.msg</code> threads<br/>
           • 21-day Revenue reply clock.
         </div>
@@ -1372,7 +1372,7 @@ h1 {
 <div class="ui-win" style="padding:6px 8.5px;">
 <div style="font-size:7px;font-weight:500;color:#0f172a;letter-spacing:0.01em;margin-bottom:2.5px;">3 · ROS myenquiries pack</div>
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
-          • Draft structured Revenue reply mapped point-by-point to the Aspect Query questions.<br/>
+          • Draft structured Revenue reply mapped point-by-point to the Level 2 Risk Review questions.<br/>
           • Pin every factual claim to clean <code>YYYY-MM-DD</code> filenames &amp; dated Revenue TDMs.
         </div>
 </div>
@@ -1380,7 +1380,7 @@ h1 {
 <div style="font-size:7px;font-weight:500;color:#9d1c58;letter-spacing:0.01em;margin-bottom:2.5px;">4 · Review gate (M2)</div>
 <div style="font-size:7.8px;line-height:1.38;color:#0f172a;">
           ✓ Verify all dates (<code>DD/MM/YYYY</code>) &amp; 3 source PDFs.<br/>
-          ✓ Check <code>0</code> UK terms &amp; quarantine blurry scans.<br/>
+          ✓ Check <code>0</code> non-Irish terms &amp; quarantine blurry scans.<br/>
 <span style="color:#9d1c58;font-weight:500;">Escalate:</span> Any voluntary / qualifying disclosure question straight to Partner.
         </div>
 </div>
@@ -1388,7 +1388,7 @@ h1 {
 <div style="display:grid;grid-template-columns:1.25fr 0.75fr;gap:8px;margin-top:auto;">
 <div class="cardlet" style="border-left:2.5px solid #0f172a;padding:6px 9px;font-size:7.8px;line-height:1.38;">
 <div class="cardlet-hdr" style="color:#0f172a;margin-bottom:2px;"><span>Output preview · Chronology + gap tracker (from 37 mystery files)</span><span>90 seconds</span></div>
-<code>2024-03-22_VAT3_P1.pdf</code> (T1/T2 matched) → <strong style="color:#9d1c58;">GAP: 2024-Q2 VAT3 + AIB Stmt missing</strong> → <code>2025-02-10_Rev_s108_Query.pdf</code> (21d clock · reply pinned to <strong style="color:#1e40af;font-family:'Roboto Mono',monospace;font-size:7.6px;white-space:nowrap;">TDM VAT-04-04</strong>).
+<code>2024-03-22_VAT3_P1.pdf</code> (T1/T2 matched) → <strong style="color:#9d1c58;">GAP: 2024-Q2 VAT3 + AIB Stmt missing</strong> → <code>2025-02-10_Rev_s108_Query.pdf</code> (21d clock · reply pinned to <strong style="color:#1e40af;font-family:'Roboto Mono',monospace;font-size:7.6px;white-space:nowrap;">Revenue VAT TDM: General Limits on Deductibility</strong>).
       </div>
 <div class="cardlet" style="border-left:2.5px solid #155e75;padding:6px 9px;font-size:7.8px;line-height:1.38;">
 <div class="cardlet-hdr" style="color:#155e75;margin-bottom:2px;"><span>Quarantine &amp; escalation</span><span>Abstain rule</span></div>
@@ -1398,7 +1398,7 @@ h1 {
 </div>
 <div style="margin-top:8px;padding-top:6px;border-top:1px solid #d2e7ec;display:flex;justify-content:space-between;font-size:8.1px;color:#475569;">
 <span><strong style="color:#0f172a;">Try CT1 Pools &amp; Irish RAG live:</strong> Launch <code>python3 -m tax_starter.local_ui</code> → <strong>Tab 5 (R3 CT1 Engine)</strong> &amp; <strong>Tab 6 (R4 Grounded Irish RAG)</strong>.</span>
-<span style="font-family:'Roboto Mono',monospace;font-size:7.4px;color:#155e75;font-weight:500;">Intervention ready · Zero UK drift</span>
+<span style="font-family:'Roboto Mono',monospace;font-size:7.4px;color:#155e75;font-weight:500;">Intervention ready · 100% Irish law</span>
 </div>
 </div>
 <div class="page">
@@ -1528,7 +1528,7 @@ h1 {
 <div class="kicker">Stage 01–02 · Intake &amp; Ingestion</div>
 <h1>Document Triage, Metadata &amp; Chronology</h1>
 </div>
-<p class="deck">Drop a messy 37-file client dump in one end and get back structured metadata on every file, a plain-English inventory, clean filenames, and a date-ordered timeline with gaps flagged.</p>
+<p class="deck">Drop a messy 37-file client dump in one end and get back structured metadata on every file, a plain-language inventory, clean filenames, and a date-ordered timeline with gaps flagged.</p>
 </div>
 <div class="split">
 <div class="col-before">
@@ -1579,7 +1579,7 @@ h1 {
 <div class="ui-stage">
 <div class="ui-win">
 <div class="ui-chrome">
-<div><span class="dots"><i></i><i></i><i></i></span><span class="ui-title">Document Triage &amp; Chronology — Revenue Aspect Query (Acme IE Ltd)</span></div>
+<div><span class="dots"><i></i><i></i><i></i></span><span class="ui-title">Document Triage &amp; Chronology — Revenue Level 2 Risk Review (Acme IE Ltd)</span></div>
 <span class="tag t-ok">37 Files → 32 Indexed · 3 Dupes · 2 Gaps</span>
 </div>
 <div class="ui-row hdr" style="grid-template-columns:72px 78px 1.25fr 1.15fr 66px;">
@@ -1609,7 +1609,7 @@ h1 {
 <div class="ui-row warn" style="grid-template-columns:72px 78px 1.25fr 1.15fr 66px;">
 <span class="mono" style="font-weight:500;color:#9a5b04;">2025-02-10</span>
 <span><span class="tag t-warn">Rev · s.900</span></span>
-<span><strong>Revenue Aspect Query (s.900)</strong><br/><span style="font-size:7.6px;color:#9a5b04;">Extracted from fwd_fw_rev.msg · 21d reply</span></span>
+<span><strong>Revenue Level 2 Risk Review (s.900)</strong><br/><span style="font-size:7.6px;color:#9a5b04;">Extracted from fwd_fw_rev.msg · 21d reply</span></span>
 <span><span class="cite">2025-02-10_RevQ.pdf</span></span>
 <span><span class="tag t-warn">Key Doc</span></span>
 </div>
@@ -1628,7 +1628,7 @@ h1 {
 </div>
 </div>
 <div class="bottom">
-<div class="b-col"><h4>Where to Use This</h4><p>Revenue Audits &amp; Aspect Queries, messy Form 11 / CT1 client dumps, Irish VAT refund substantiation packs, and tax due diligence data rooms.</p></div>
+<div class="b-col"><h4>Where to Use This</h4><p>Revenue Level 2 Risk Reviews &amp; Audits, messy Form 11 / CT1 client dumps, Irish VAT refund substantiation packs, and tax due diligence data rooms.</p></div>
 <div class="b-col"><h4>Snap Together With</h4><p><strong>01 Chase &amp; Intake</strong> (feed gaps into 1 ask) + <strong>03 Canonical Model</strong> + <strong>12 Evidence Binding</strong>.</p></div>
 <div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"Could AI misdate a scanned letter or drop an attachment?"</em> Extract both document date and tax period, quarantine undated/blurry files for a quick human check, and never delete the original dump.</p></div>
 <div class="b-col tech"><h4>For the Tech Team</h4><p>PDF/OCR + .msg/.zip unpacker · LLM doc classifier &amp; date extractor · SHA-256 deduplicator · chronological timeline &amp; gap detector</p></div>
@@ -1744,7 +1744,7 @@ h1 {
 <div class="b-col"><h4>Snap Together With</h4><p><strong>06 Det vs Prob Split</strong> (AI maps messy PDFs into the canonical table) + <strong>12 Evidence Binding</strong> (links raw rows to PDFs).</p></div>
 <div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"How do we know a weird broker line wasn't silently ignored?"</em> Quarantine every unmapped code visibly and archive the immutable raw file beside the clean table.</p></div>
 <div class="b-col tech"><h4>For the Tech Team</h4><p>Typed schemas (Pydantic / JSON Schema / dbt) · thin source adapters · strict validators · raw archive</p></div>
-<div class="desk-hook"><strong>Today Without Custom Software</strong><span>Use Excel Power Query (Locale: English Ireland, dayfirst) once per client ERP export so monthly AIB, Sage, and Xero CSVs refresh into one identical VAT3 / Case V tab.</span></div>
+<div class="desk-hook"><strong>Today Without Custom Software</strong><span>Use Excel Power Query (Locale: en-IE Ireland, dayfirst) once per client ERP export so monthly AIB, Sage, and Xero CSVs refresh into one identical VAT3 / Case V tab.</span></div>
 </div>
 </div>
 <div class="page">
@@ -1843,7 +1843,7 @@ h1 {
 <span class="mono">CT1-2024</span>
 <span class="mono" style="font-weight:500;">CT1-2025</span>
 <span><span class="tag t-blue">2 Clauses Changed</span></span>
-<span>New s.766 R&amp;D credit &amp; surcharge box</span>
+<span>New s.766C R&amp;D credit &amp; surcharge box</span>
 </div>
 </div>
 <div class="cardlet" style="border-left:2.5px solid #b45309;">
@@ -2031,7 +2031,7 @@ h1 {
               • Extract line items from messy PDFs &amp; scans<br/>
               • Propose tax class from strict enum + cite page<br/>
               • Summarise legislative or prior-year diffs<br/>
-              • Draft plain-English client queries &amp; memos
+              • Draft plain-language client queries &amp; memos
             </div>
 <div style="background:#faf9f7;border:0.75px solid #d6e8ec;border-radius:14px;padding:6px 8px;font-family:'Roboto Mono',monospace;font-size:7.6px;color:#1e293b;">
               {"item": "CLIENT_HOSPITALITY",<br/>
@@ -2143,9 +2143,9 @@ h1 {
 <span><span class="cite">IE-2023.2</span></span>
 </div>
 <div class="ui-row warn" style="grid-template-columns:1.28fr 84px 84px 92px 80px;">
-<span><strong>Hospitality VAT Rate (Sep–Dec)</strong><br/><span style="font-size:7.8px;color:#9a5b04;">Auto-switched on 01 Sep 2023</span></span>
+<span><strong>Hospitality VAT Rate (Sep–Dec)</strong><br/><span style="font-size:7.8px;color:#9a5b04;">Auto-switched 01/09/2023 (catering → 9% on 01/07/2026)</span></span>
 <span class="mono">2023-09-01</span>
-<span class="mono">2025-12-31</span>
+<span class="mono">2026-06-30</span>
 <span style="font-weight:500;color:#9a5b04;">13.5%</span>
 <span><span class="cite">IE-2023.3</span></span>
 </div>
@@ -2227,7 +2227,7 @@ h1 {
 <text fill="#9d1c58" font-size="8.5" font-weight="500" x="32" y="150">Silent multi-year leaks</text>
 <text fill="#0f172a" font-size="8.6" x="32" y="169">• Over-claimed 12.5% Wear &amp; Tear past Year 8 cap</text>
 <text fill="#0f172a" font-size="8.6" x="32" y="185">• Dropped €8,400 brought-forward Case V loss</text>
-<text fill="#0f172a" font-size="8.6" x="32" y="201">• Missed final 20% Yr 3 s.766 R&amp;D instalment</text>
+<text fill="#0f172a" font-size="8.6" x="32" y="201">• Missed final 20% Yr 3 s.766C R&amp;D instalment</text>
 <rect fill="#ffe4ef" height="68" rx="12" stroke="#b82568" stroke-width="1.4" width="284" x="18" y="234"></rect>
 <text fill="#9d1c58" font-size="10.2" font-weight="500" text-anchor="middle" x="160" y="256">Copy-Pasted Schedules Leak Cash &amp; Risk</text>
 <text fill="#475569" font-size="8.7" text-anchor="middle" x="160" y="274">Clients overpay tax when losses get dropped — or face</text>
@@ -2367,12 +2367,12 @@ h1 {
 <span style="color:#155e75;">✓ Eligible (50%+ financial, economic &amp; org links)</span>
 </div>
 <div style="padding:5.5px 8px;background:#fffbf0;border-left:2.5px solid #b45309;border-radius:0 4px 4px 0;">
-<strong>Close Company Control (s.430 TCA)</strong><br/>
+<strong>Close Company Control (s.430 / s.440 TCA)</strong><br/>
 <span style="color:#9a5b04;">⚠ YES — 3 participators hold 78% → Surcharge watch</span>
 </div>
 <div style="padding:5.5px 8px;background:#edf9f8;border-left:2.5px solid #155e75;border-radius:0 4px 4px 0;">
 <strong>s.626B Participation Exemption</strong><br/>
-<span style="color:#155e75;">✓ Sub B qualifies (80% &gt; 5% · held 18m &gt; 12m)</span>
+<span style="color:#155e75;">✓ Sub B qualifies (80% ≥ 5% · 18m ≥ 12m · IE trading, non-land)</span>
 </div>
 </div>
 </div>
@@ -2451,7 +2451,7 @@ h1 {
 </div>
 <div style="border:1.25px solid #155e75;background:#edf9f8;border-radius:16px;padding:7px 9px;">
 <div style="display:flex;justify-content:space-between;font-size:9px;font-weight:500;"><span>Defer Equity Sale to 02 Jan</span><span style="color:#155e75;">€12,000 Gain [ON]</span></div>
-<div style="font-size:7.8px;color:#155e75;margin-top:2px;">Uses fresh 2026 €1,270 CGT exemption + 12-mo deferral</div>
+<div style="font-size:7.8px;color:#155e75;margin-top:2px;">Shifts payment from 31 Jan 2026 to 15 Dec 2026 + uses 2026 €1,270 CGT exemption</div>
 </div>
 <div style="border:0.75px solid #d6e8ec;background:#faf9f7;border-radius:16px;padding:6px 9px;opacity:0.65;">
 <div style="display:flex;justify-content:space-between;font-size:8.8px;font-weight:600;"><span>Split-Year Residency Election</span><span>[OFF]</span></div>
@@ -2471,7 +2471,7 @@ h1 {
 </div>
 <div style="font-size:8.6px;line-height:1.48;color:#1e293b;border-top:0.75px solid #d6e8ec;padding-top:6px;">
               • Pension AVC relief (40%): <strong style="color:#155e75;">-€6,000</strong><br/>
-              • CGT deferred to Dec 2026: <strong style="color:#155e75;">-€3,960</strong><br/>
+              • 2025 CGT deferred to 15 Dec 2026 (2026 net €3,541): <strong style="color:#155e75;">-€3,960</strong><br/>
 <div style="margin-top:4px;font-weight:500;color:#155e75;">Total 2025 Cash Saved: €9,960</div>
 </div>
 </div>
@@ -2507,12 +2507,12 @@ h1 {
 <div class="kicker">Stage 03–04 · Technical Tax Research</div>
 <h1>Citation-Grounded Tax Research (RAG)</h1>
 </div>
-<p class="deck">Answer technical Irish VAT, Income Tax, and CT questions strictly from versioned Irish legislation, Revenue TDMs, and firm memos — with exact section citations and zero UK-law hallucinations.</p>
+<p class="deck">Answer technical Irish VAT, Income Tax, and CT questions strictly from versioned Irish legislation, Revenue TDMs, and firm memos — with exact section citations and zero foreign-law hallucinations.</p>
 </div>
 <div class="split">
 <div class="col-before">
-<div class="sec-head"><span class="sec-label red">✕ Today — 14 TABS OR UK-LAW AI</span><span class="sec-metric red">3 hrs / wrong law</span></div>
-<div class="sec-sub">Manual hunting across Revenue.ie takes hours; generic AI invents citations or quotes UK HMRC rules.</div>
+<div class="sec-head"><span class="sec-label red">✕ Today — 14 tabs or ungrounded AI</span><span class="sec-metric red">3 hrs / wrong law</span></div>
+<div class="sec-sub">Manual hunting across Revenue.ie takes hours; generic AI invents citations or quotes foreign tax rules.</div>
 <div class="svg-stage">
 <svg fill="none" viewbox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#ffffff" height="106" rx="12" stroke="#64748b" stroke-width="1.2" width="288" x="16" y="16"></rect>
@@ -2526,11 +2526,11 @@ h1 {
 <rect fill="#ffe4ef" height="146" rx="6" stroke="#b82568" stroke-width="1.5" width="288" x="16" y="156"></rect>
 <text fill="#9d1c58" font-size="8.2" font-weight="500" letter-spacing="0.2" x="30" y="176">Option b · Generic AI chatbot</text>
 <rect fill="#ffffff" height="58" rx="10" stroke="#b82568" width="260" x="30" y="186"></rect>
-<text fill="#0f172a" font-size="8.5" font-style="italic" x="42" y="204">"Yes, under HMRC VAT Notice 700/65 you can</text>
+<text fill="#0f172a" font-size="8.5" font-style="italic" x="42" y="204">"Yes, under generic VAT Guidance Note 700 you can</text>
 <text fill="#0f172a" font-size="8.5" font-style="italic" x="42" y="218">reclaim input VAT on business entertaining…"</text>
-<text fill="#9d1c58" font-size="8" font-weight="500" x="42" y="234">✕ wrong jurisdiction (UK law) · No TDM cite!</text>
+<text fill="#9d1c58" font-size="8" font-weight="500" x="42" y="234">✕ wrong jurisdiction · No VATCA / TDM cite!</text>
 <text fill="#9d1c58" font-size="9.6" font-weight="500" text-anchor="middle" x="160" y="266">Plausible, Uncited &amp; Legally Dangerous</text>
-<text fill="#475569" font-size="8.6" text-anchor="middle" x="160" y="284">Generic AI blends UK HMRC rules with outdated</text>
+<text fill="#475569" font-size="8.6" text-anchor="middle" x="160" y="284">Generic AI blends foreign tax rules with outdated</text>
 <text fill="#475569" font-size="8.6" text-anchor="middle" x="160" y="296">Irish Finance Acts without warning the adviser.</text>
 </svg></div>
 </div>
@@ -2541,7 +2541,7 @@ h1 {
 <div class="ui-win">
 <div class="ui-chrome">
 <div><span class="dots"><i></i><i></i><i></i></span><span class="ui-title">Irish Tax Technical Research — Grounded Corpus Only</span><span class="ui-meta"> · Law as of Dec 2025</span></div>
-<span class="tag t-ok">UK / Generic Web Blocked ✓</span>
+<span class="tag t-ok">Open Web / Foreign Law Blocked ✓</span>
 </div>
 <div style="padding:9px 11px;border-bottom:0.75px solid #d6e8ec;background:#faf9f7;font-size:9px;">
 <strong style="color:#64748b;font-size:7.6px;letter-spacing:0.01em;">Adviser question</strong><br/>
@@ -2549,7 +2549,7 @@ h1 {
 </div>
 <div style="padding:9px 11px;font-size:8.8px;line-height:1.48;color:#0f172a;">
 <div style="margin-bottom:6px;">
-<strong style="color:#9d1c58;">1. Irish VAT Recovery — Blocked:</strong> Input VAT on food, drink, and entertainment for clients is statutorily non-deductible under <span class="cite">VATCA 2010 s.60(2)(a)(i)</span>. Revenue confirms no recovery applies even where hospitality is wholly for business promotion <span class="cite">TDM VAT-04-04 §3.1</span> (narrow exception only for qualifying conferences <span class="cite">s.60(2)(a)(i)</span> / <span class="cite">s.60(1)</span>).
+<strong style="color:#9d1c58;">1. Irish VAT Recovery — Blocked:</strong> Input VAT on food, drink, and entertainment for clients is statutorily non-deductible under <span class="cite">VATCA 2010 s.60(2)(a)(i) &amp; (iii)</span>. Revenue confirms no recovery applies even where hospitality is wholly for business promotion <span class="cite">Revenue VAT TDM: General Limits on Deductibility</span> (narrow exception only for qualifying conferences <span class="cite">s.60(2)(a)(i)</span> / <span class="cite">s.60(1)</span>).
           </div>
 <div>
 <strong style="color:#9d1c58;">2. Irish Corporation Tax (CT1) — Add-Back Required:</strong> Business entertainment is specifically disallowed in computing Case I trading profits under <span class="cite">TCA 1997 s.840(2)</span>; add back the full VAT-inclusive €10,332 on the CT1 computation <span class="cite">Firm Memo #CT-2024-11</span>.
@@ -2567,15 +2567,15 @@ h1 {
           If no authoritative Irish source matches the query, the tool refuses to speculate and flags a technical escalation.
         </div>
 </div></div>
-<div class="pins"><div class="pin-item"><div class="pin-n">01</div><div><strong>Locked Irish primary corpus</strong><span>Retrieves strictly from TCA 1997, VATCA 2010, Revenue TDMs, TAC cases, and approved firm precedents.</span></div></div><div class="pin-item"><div class="pin-n">02</div><div><strong>Every claim carries a pin</strong><span>Each sentence links directly to the exact statutory subsection or TDM paragraph so managers verify in seconds.</span></div></div><div class="pin-item"><div class="pin-n">03</div><div><strong>Abstain over hallucinate</strong><span>Configured to say 'No direct Irish authority found' rather than blending UK HMRC rules or guessing.</span></div></div></div>
+<div class="pins"><div class="pin-item"><div class="pin-n">01</div><div><strong>Locked Irish primary corpus</strong><span>Retrieves strictly from TCA 1997, VATCA 2010, Revenue TDMs, TAC cases, and approved firm precedents.</span></div></div><div class="pin-item"><div class="pin-n">02</div><div><strong>Every claim carries a pin</strong><span>Each sentence links directly to the exact statutory subsection or TDM paragraph so managers verify in seconds.</span></div></div><div class="pin-item"><div class="pin-n">03</div><div><strong>Abstain over hallucinate</strong><span>Configured to say 'No direct Irish authority found' rather than blending foreign tax rules or guessing.</span></div></div></div>
 </div>
 </div>
 <div class="bottom">
 <div class="b-col"><h4>Where to Use This</h4><p>Day-to-day Irish VAT recovery queries (s.60), CT1 relief checks (s.615/s.626B/s.840), Form 11 residency/domicile memos, and Revenue TDM lookups.</p></div>
 <div class="b-col"><h4>Snap Together With</h4><p><strong>07 Effective-Date</strong> (filter corpus by target tax year) + <strong>12 Evidence Binding</strong> (pin citations straight into client memos).</p></div>
-<div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"How do I know it didn't pull an outdated 2019 TDM or UK HMRC guidance?"</em> Lock the index strictly to dated Irish primary sources, show the TDM revision date beside every citation, and block open-web guessing.</p></div>
+<div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"How do I know it didn't pull an outdated 2019 TDM or foreign-jurisdiction guidance?"</em> Lock the index strictly to dated Irish primary sources, show the TDM revision date beside every citation, and block open-web guessing.</p></div>
 <div class="b-col tech"><h4>For the Tech Team</h4><p>Hybrid vector + BM25 search over chunked TCA/VATCA/TDMs · metadata filters (tax_head, year) · strict citation-required LLM synthesis</p></div>
-<div class="desk-hook"><strong>Today Without Custom Software</strong><span>Upload the Revenue TDM PDF directly into Harvey / Enterprise AI using Prompt 04 (p. 34) — or query local_ui.py Tab 6 — and force verbatim section pins with zero UK HMRC drift.</span></div>
+<div class="desk-hook"><strong>Today Without Custom Software</strong><span>Upload the Revenue TDM PDF directly into Harvey / Enterprise AI using Prompt 04 (p. 34) — or query local_ui.py Tab 6 — and force verbatim section pins with zero foreign-law drift.</span></div>
 </div>
 </div>
 <div class="page">
@@ -2589,7 +2589,7 @@ h1 {
 <div class="kicker">Stage 04 · Auditability</div>
 <h1>Evidence Binding (Lineage by Default)</h1>
 </div>
-<p class="deck">Answer "Where did this €42,800 dividend come from?" in one click — whether a partner asks today or Revenue opens an aspect query two years later.</p>
+<p class="deck">Answer "Where did this €42,800 dividend come from?" in one click — whether a partner asks today or Revenue opens a Level 2 Risk Review two years later.</p>
 </div>
 <div class="split">
 <div class="col-before">
@@ -2624,7 +2624,7 @@ h1 {
 <text fill="#64748b" font-size="7.8" text-anchor="middle" x="259" y="200">Unlabelled 28p</text>
 <text fill="#64748b" font-size="7.8" text-anchor="middle" x="259" y="210">broker bundle</text>
 <rect fill="#ffe4ef" height="66" rx="12" stroke="#b82568" stroke-width="1.3" width="284" x="18" y="236"></rect>
-<text fill="#9d1c58" font-size="10.2" font-weight="500" text-anchor="middle" x="160" y="257">2 Years Later: Revenue Aspect Query</text>
+<text fill="#9d1c58" font-size="10.2" font-weight="500" text-anchor="middle" x="160" y="257">2 Years Later: Revenue Level 2 Risk Review</text>
 <text fill="#475569" font-size="8.8" text-anchor="middle" x="160" y="275">Original senior left the firm · Team spends 3 hours</text>
 <text fill="#475569" font-size="8.8" text-anchor="middle" x="160" y="289">reconstructing a trail that should exist in 1 click.</text>
 </svg></div>
@@ -2642,9 +2642,9 @@ h1 {
 <span>Return Schedule Line</span><span>Figure</span><span>Bound Evidence Link</span><span>Hash Integrity</span>
 </div>
 <div class="ui-row" style="grid-template-columns:1.28fr 74px 1.2fr 84px;">
-<span>UK Dividend Income (Gross)</span>
+<span>EU Equity Dividends (Gross)</span>
 <span class="mono" style="font-weight:500;">€6,120</span>
-<span><span class="cite">Computershare_25.pdf · p.1</span></span>
+<span><span class="cite">Euroclear_25.pdf · p.1</span></span>
 <span class="mono" style="font-size:7.8px;color:#155e75;">✓ 4a1b…d09</span>
 </div>
 <div class="ui-row warn" style="grid-template-columns:1.28fr 74px 1.2fr 84px;">
@@ -2861,7 +2861,7 @@ h1 {
 <div class="ui-row" style="grid-template-columns:1.28fr 1.12fr 80px 80px 76px;">
 <span><strong>M. Murphy (Form 11 Pay &amp; File)</strong><br/><span style="font-size:7.8px;color:#64748b;">ROS extended deadline + 2026 Prelim IT</span></span>
 <div><div style="display:flex;justify-content:space-between;font-size:8px;color:#155e75;font-weight:500;"><span>Signed &amp; Ready</span><span>100%</span></div><div class="meter"><div class="meter-fill" style="width:100%;background:#155e75;"></div></div></div>
-<span class="mono" style="font-size:8.2px;">19 Nov 2026</span>
+<span class="mono" style="font-size:8.2px;">Mid-Nov 2026</span>
 <span>A. Byrne</span>
 <span><span class="tag t-ok">On Track</span></span>
 </div>
@@ -2921,7 +2921,7 @@ h1 {
 </svg></div>
 </div>
 <div class="col-after">
-<div class="sec-head"><span class="sec-label teal">✓ With Pattern 15 — LOCAL ROS PRE-FLIGHT COMPILER + PLAIN-ENGLISH FIXES</span><span class="sec-metric teal">Passes ROS first time</span></div>
+<div class="sec-head"><span class="sec-label teal">✓ With Pattern 15 — Local ROS pre-flight compiler + plain-language fixes</span><span class="sec-metric teal">Passes ROS first time</span></div>
 <div class="sec-sub">Compile from canonical tables, run Revenue XSD + business rules locally, and translate cryptic XPath errors into clear fields.</div>
 <div class="ui-stage">
 <div class="ui-win">
@@ -2947,7 +2947,7 @@ h1 {
 <div style="font-size:7.6px;font-weight:500;letter-spacing:0.1em;color:#9d1c58;margin-bottom:5px;">Human-readable error translator (no cryptic xpath)</div>
 <div style="background:#fff2f7;border-left:2.5px solid #b82568;padding:7px 9px;border-radius:0 4px 4px 0;font-size:8.8px;line-height:1.45;">
 <div style="color:#64748b;font-family:'Roboto Mono',monospace;font-size:7.4px;margin-bottom:3px;">Raw ROS Error: [CT1-SCH-042] /FormCt1/CompanyDetails/CloseCompanySurcharge/@surchargeAmt</div>
-<strong style="color:#9d1c58;">Plain-English Fix:</strong> Row 18 (<em>Acme Holdings IE Ltd</em>): Close company = Yes, but the undistributed investment income surcharge box is blank (ROS requires <code>€0</code> or the surcharge figure).<br/>
+<strong style="color:#9d1c58;">Plain-Language Fix:</strong> Row 18 (<em>Acme Holdings IE Ltd</em>): Close company = Yes, but the undistributed investment income surcharge box is blank (ROS requires <code>€0</code> or the surcharge figure).<br/>
 <span style="color:#1e293b;">Action: Fix in <strong>Canonical CT1 Table Row #18</strong> and click <strong>Recompile ROS XML</strong>.</span>
 </div>
 </div>
@@ -3060,7 +3060,7 @@ h1 {
 <div class="b-col"><h4>Snap Together With</h4><p><strong>15 Schema Compiler</strong> (pull exact ROS totals into the payment letter) + <strong>17 Translators</strong> (embed 60-sec executive summary).</p></div>
 <div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"Could a missing field send out a letter with '{{balance}}' printed on it?"</em> Never — strict template validation fails hard and holds that single client pack until every required field is populated.</p></div>
 <div class="b-col tech"><h4>For the Tech Team</h4><p>Strict Jinja2 / docxtpl / Typst templates · locked calc JSON binding · post-render token &amp; PII bleed validator · PDF bookmarker</p></div>
-<div class="desk-hook"><strong>Today Without Custom Software</strong><span>Use Word Mail Merge locked to 1 clean CSV row per client + mandatory Ctrl+F scan for {{, foreign PPSNs, and UK terms (HMRC/P60) before saving any client PDF.</span></div>
+<div class="desk-hook"><strong>Today Without Custom Software</strong><span>Use Word Mail Merge locked to 1 clean CSV row per client + mandatory Ctrl+F scan for {{, foreign PPSNs, and non-Irish tax terms before saving any client PDF.</span></div>
 </div>
 </div>
 <div class="page">
@@ -3074,7 +3074,7 @@ h1 {
 <div class="kicker">Stage 05 · Storytelling &amp; Adoption</div>
 <h1>Translators &amp; Explainers</h1>
 </div>
-<p class="deck">Ship the plain-English explanation alongside the numbers — turning dense workpapers and 40-page Revenue manuals into 60-second client memos and team clinics.</p>
+<p class="deck">Ship the plain-language explanation alongside the numbers — turning dense workpapers and 40-page Revenue manuals into 60-second client memos and team clinics.</p>
 </div>
 <div class="split">
 <div class="col-before">
@@ -3106,7 +3106,7 @@ h1 {
 </div>
 <div class="col-after">
 <div class="sec-head"><span class="sec-label teal">✓ With Pattern 17 — PROGRAMMATICALLY BOUND 60-SECOND SUMMARY</span><span class="sec-metric teal">Obvious in 60 seconds</span></div>
-<div class="sec-sub">Every figure in the plain-English memo pulls directly from the locked calc so prose and return never contradict.</div>
+<div class="sec-sub">Every figure in the plain-language memo pulls directly from the locked calc so prose and return never contradict.</div>
 <div class="ui-stage">
 <div class="ui-win">
 <div class="ui-chrome">
@@ -3115,12 +3115,12 @@ h1 {
 </div>
 <div style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:10px;padding:9px 11px;">
 <div>
-<div style="font-size:7.6px;font-weight:500;letter-spacing:0.01em;color:#155e75;margin-bottom:4px;">Plain-english summary (bound to locked numbers)</div>
+<div style="font-size:7.6px;font-weight:500;letter-spacing:0.01em;color:#155e75;margin-bottom:4px;">Plain-language summary (bound to locked numbers)</div>
 <p style="font-size:8.9px;line-height:1.48;color:#0f172a;margin-bottom:6px;">
               Your total 2025 tax liability is <span class="cite">€39,400</span> — down <strong style="color:#155e75;">€4,100</strong> vs 2024. Two things drove the change:
             </p>
 <div style="font-size:8.5px;line-height:1.45;color:#1e293b;">
-              • <strong>Higher US dividends</strong> (<span class="cite">+€18,200</span>) added €4,920 net tax after 15% US treaty credit (<span class="cite">Degiro p.4</span>).<br/>
+              • <strong>Higher US dividends</strong> (<span class="cite">+€18,200</span>) added €4,550 net Income Tax (25% after 15% US treaty credit) (<span class="cite">Degiro p.4</span>).<br/>
               • <strong>Your €15k Pension AVC</strong> (<span class="cite">-€6,000</span>) plus standard band increase cut overall cash tax below last year.
             </div>
 </div>
@@ -3139,9 +3139,9 @@ h1 {
 <svg fill="none" style="flex:1;height:24px;" viewbox="0 0 430 28" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#0f172a" height="16" rx="8" width="84" x="0" y="6"></rect><text fill="#fff" font-size="7.5" font-weight="500" text-anchor="middle" x="42" y="17">2024: €43.5k</text>
 <path d="M86 14 L98 14" stroke="#64748b" stroke-width="1.2"></path>
-<rect fill="#ffe4ef" height="16" rx="8" stroke="#b82568" width="96" x="100" y="6"></rect><text fill="#9d1c58" font-size="7.5" font-weight="500" text-anchor="middle" x="148" y="17">+€4.9k US Divs</text>
+<rect fill="#ffe4ef" height="16" rx="8" stroke="#b82568" width="96" x="100" y="6"></rect><text fill="#9d1c58" font-size="7.5" font-weight="500" text-anchor="middle" x="148" y="17">+€4.55k Net IT</text>
 <path d="M198 14 L210 14" stroke="#64748b" stroke-width="1.2"></path>
-<rect fill="#d2f4f2" height="16" rx="8" stroke="#155e75" width="108" x="212" y="6"></rect><text fill="#155e75" font-size="7.5" font-weight="500" text-anchor="middle" x="266" y="17">-€9.0k AVC &amp; Bands</text>
+<rect fill="#d2f4f2" height="16" rx="8" stroke="#155e75" width="108" x="212" y="6"></rect><text fill="#155e75" font-size="7.5" font-weight="500" text-anchor="middle" x="266" y="17">-€8.65k AVC &amp; Bands</text>
 <path d="M322 14 L334 14" stroke="#64748b" stroke-width="1.2"></path>
 <rect fill="#155e75" height="16" rx="8" width="92" x="336" y="6"></rect><text fill="#fff" font-size="7.5" font-weight="500" text-anchor="middle" x="382" y="17">2025: €39.4k ✓</text>
 </svg>
@@ -3161,9 +3161,9 @@ h1 {
 </div>
 </div>
 <div class="bottom">
-<div class="b-col"><h4>Where to Use This</h4><p>Irish Form 11 &amp; CT1 client cover memos, Irish VAT treatment summaries, Revenue TDM (Tax &amp; Duty Manual) plain-English guides, and 45-min clinics.</p></div>
+<div class="b-col"><h4>Where to Use This</h4><p>Irish Form 11 &amp; CT1 client cover memos, Irish VAT treatment summaries, Revenue TDM (Tax &amp; Duty Manual) plain-language guides, and 45-min clinics.</p></div>
 <div class="b-col"><h4>Snap Together With</h4><p><strong>10 What-If Sandbox</strong> (visual cash-tax comparison) + <strong>12 Evidence Binding</strong> (every summary figure stays clickable).</p></div>
-<div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"What if plain English drops a critical legal caveat or quotes an old draft figure?"</em> Interpolate every number from the locked calculation and keep a mandatory caveat block.</p></div>
+<div class="b-col partner"><h4>What the Partner Will Ask</h4><p><em>"What if plain language drops a critical legal caveat or quotes an old draft figure?"</em> Interpolate every number from the locked calculation and keep a mandatory caveat block.</p></div>
 <div class="b-col tech"><h4>For the Tech Team</h4><p>Structured memo templates · programmatic calc interpolation · interactive visual explainers · 45-min clinic packs</p></div>
 <div class="desk-hook"><strong>Today Without Custom Software</strong><span>Paste locked ROS deltas (never raw client names) into Enterprise AI with a 3-bullet ≤120-word cap (M1/C1), verify all 3 numbers against Relate, and attach 1 waterfall chart.</span></div>
 </div>
@@ -3200,7 +3200,7 @@ h1 {
 </div>
 <div style="font-size:12px;font-weight:500;color:#0f172a;">LLM Structured Extraction + Hard Wall</div>
 <p style="font-size:9px;line-height:1.48;color:#1e293b;">Unpack <code style="font-size:7.8px;">.zip/.msg/PDF</code> (<code style="font-size:7.8px;">pymupdf</code> + OCR), hash raw bytes (<code style="font-size:7.8px;">SHA-256</code>) to dedup, and call an LLM with <strong>strict JSON Structured Outputs</strong> to tag metadata and classify spend. <strong>Hard rule:</strong> AI never does arithmetic; code halts any item with <code style="font-size:7.8px;">conf &lt; 0.90</code>.</p>
-<div style="border-top:0.75px solid #d2e7ec;padding-top:6px;font-size:8.3px;line-height:1.42;color:#475569;"><strong style="color:#b82568;">Irish Tax Payoff:</strong> Reads 37 Revenue Aspect Query scans in 90 seconds without risking a single hallucinated euro.<br/><span style="font-family:'Roboto Mono',monospace;font-size:7.4px;color:#64748b;">Core tools: PyMuPDF · OCR · Strict JSON LLM API</span></div>
+<div style="border-top:0.75px solid #d2e7ec;padding-top:6px;font-size:8.3px;line-height:1.42;color:#475569;"><strong style="color:#b82568;">Irish Tax Payoff:</strong> Reads 37 Revenue Level 2 Risk Review scans in 90 seconds without risking a single hallucinated euro.<br/><span style="font-family:'Roboto Mono',monospace;font-size:7.4px;color:#64748b;">Core tools: PyMuPDF · OCR · Strict JSON LLM API</span></div>
 </div>
 <!-- P3 -->
 <div style="border-top:2px solid #155e75;padding-top:9px;display:flex;flex-direction:column;gap:6px;">
@@ -3220,7 +3220,7 @@ h1 {
 </div>
 <div style="font-size:12px;font-weight:500;color:#0f172a;">Scoped Retrieval + Deep-Link Lineage</div>
 <p style="font-size:9px;line-height:1.48;color:#1e293b;">Index <em>only</em> versioned Irish primary law (TCA 1997, VATCA 2010, TDMs, TAC, firm memos) via hybrid BM25 + vector search with forced abstention. Persist <code style="font-size:7.8px;">(file_sha256, page_num, bbox)</code> on every extracted figure for 1-click <code style="font-size:7.8px;">pdf.js</code> highlights.</p>
-<div style="border-top:0.75px solid #d2e7ec;padding-top:6px;font-size:8.3px;line-height:1.42;color:#475569;"><strong style="color:#b82568;">Irish Tax Payoff:</strong> Zero UK HMRC confusion in memos; 2-second proof of any Form 11 or CT1 figure in an audit.<br/><span style="font-family:'Roboto Mono',monospace;font-size:7.4px;color:#64748b;">Core tools: BM25 + pgvector · pdf.js · SHA-256 pins</span></div>
+<div style="border-top:0.75px solid #d2e7ec;padding-top:6px;font-size:8.3px;line-height:1.42;color:#475569;"><strong style="color:#b82568;">Irish Tax Payoff:</strong> Zero foreign-law confusion in memos; 2-second proof of any Form 11 or CT1 figure in an audit.<br/><span style="font-family:'Roboto Mono',monospace;font-size:7.4px;color:#64748b;">Core tools: BM25 + pgvector · pdf.js · SHA-256 pins</span></div>
 </div>
 <!-- P5 -->
 <div style="border-top:2px solid #0f172a;padding-top:9px;display:flex;flex-direction:column;gap:6px;">
@@ -3272,7 +3272,7 @@ h1 {
 <div class="kicker">Concrete Build Walkthrough · ~250 Lines of Python</div>
 <h1>Anatomy of a Real Recipe: Triage + Lineage</h1>
 </div>
-<p class="deck">What Pattern 02 (Document Triage, Metadata &amp; Chronology) snapped to Pattern 12 (Evidence Binding) actually looks like on disk for an Irish Revenue Aspect Query.</p>
+<p class="deck">What Pattern 02 (Document Triage, Metadata &amp; Chronology) snapped to Pattern 12 (Evidence Binding) actually looks like on disk for an Irish Revenue Level 2 Risk Review.</p>
 </div>
 <!-- Top 5-Step Pipeline Architecture SVG -->
 <div style="background:#edf6f7;border:0.75px solid #d2e7ec;border-radius:18px;padding:10px 14px;margin-bottom:12px;">
@@ -3426,7 +3426,7 @@ h1 {
 </div>
 <div style="border-top:0.75px solid #d2e7ec;padding-top:7px;font-size:8.5px;line-height:1.45;color:#334155;">
 <div style="font-size:7.6px;font-weight:500;letter-spacing:0.01em;color:#64748b;margin-bottom:3px;">Real Irish tax example</div>
-        A 200-line Python script (or M365 Flow) that turns a messy Form 11 or VAT Aspect Query folder into a clean dated index + Excel gap list in 90 seconds.
+        A 200-line Python script (or M365 Flow) that turns a messy Form 11 or VAT Level 2 Risk Review folder into a clean dated index + Excel gap list in 90 seconds.
       </div>
 <div style="border-top:0.75px solid #d2e7ec;padding-top:7px;font-size:8.4px;line-height:1.42;color:#334155;">
 <strong>Owner &amp; Governance:</strong> Tax Tech Builder + 1 Champion Manager · local/SharePoint files · standard firm AI policy.
@@ -3608,7 +3608,7 @@ h1 {
 <div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>01.</strong> Sideways phone scan of a faded Irish VAT receipt <em>(must trigger quarantine)</em></div>
 <div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>02.</strong> One 28-page <code>Scan_004.pdf</code> mixing 14 invoices &amp; 2 credit notes</div>
 <div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>03.</strong> Sept 2023 hospitality invoice crossing <code>9% → 13.5%</code> VAT split</div>
-<div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>04.</strong> Multi-currency AIB/Revolut CSV with GBP FX &amp; negative reversals</div>
+<div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>04.</strong> Multi-currency AIB/Revolut CSV with USD/CHF FX &amp; negative reversals</div>
 <div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>05.</strong> CT1 asset entering Year 9 <em>(must trigger 12.5% W&amp;T cap stop)</em></div>
 <div style="border-left:2px solid #d2e7ec;padding-left:7px;"><strong>06.</strong> Close Company with preference shares breaking 75% s.411 group</div>
 </div>
@@ -3714,7 +3714,7 @@ h1 {
         </div>
 <div style="border-top:0.75px solid #d2e7ec;padding-top:5px;">
 <strong style="color:#0f172a;">FX Conversion Date Policy</strong><br/>
-          Lock one explicit rule for GBP/USD invoices — ECB daily rate vs. AIB settlement date.
+          Lock one explicit rule for USD/CHF invoices — ECB daily rate vs. AIB settlement date.
         </div>
 <div style="border-top:0.75px solid #d2e7ec;padding-top:5px;">
 <strong style="color:#0f172a;">Form 11 Joint Assessment</strong><br/>
@@ -3790,7 +3790,7 @@ h1 {
 <div style="font-size:7.9px;color:#475569;line-height:1.36;">Name the return, exact ugly file, statutory deadline, and hours wasted today.</div>
 <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;margin:4px 0;"><div style="border-bottom:1px dotted #d2e7ec;"></div><div style="border-bottom:1px dotted #d2e7ec;"></div><div style="border-bottom:1px dotted #d2e7ec;"></div></div>
 <div style="background:#f8fbfc;border-left:2px solid #b82568;padding:5px 7px;font-size:7.8px;line-height:1.38;color:#0f172a;">
-<em>Ex:</em> Revenue s.900 VAT Aspect Query dumps (30–50 mixed PDFs/emails); seniors burn <strong>4.5 hrs/query</strong> building manual Word chronologies.
+<em>Ex:</em> Revenue s.900 VAT Level 2 Risk Review dumps (30–50 mixed PDFs/emails); seniors burn <strong>4.5 hrs/query</strong> building manual Word chronologies.
       </div>
 </div>
 <!-- Box 2 -->
@@ -3907,7 +3907,7 @@ h1 {
 </tr>
 <tr style="border-bottom:0.75px solid #d6e8ec;">
 <td style="padding:5px 6px 5px 0;font-weight:500;">CRO # vs Tax Ref</td>
-<td style="padding:5px 6px 5px 0;font-family:'Roboto Mono',monospace;font-size:7.3px;color:#155e75;">CRO: ^\d{5,6}$<br/>CT: 7d + 1–2L</td>
+<td style="padding:5px 6px 5px 0;font-family:'Roboto Mono',monospace;font-size:7.3px;color:#155e75;">CRO: ^\d{4,6}$<br/>CT: 7d + 1–2L</td>
 <td style="padding:5px 0;color:#1e293b;"><strong>Never conflate CRO # with Revenue Tax Ref</strong> — store both as separate keys in Pattern 09 Entity Graph.</td>
 </tr>
 <tr>
@@ -3951,7 +3951,7 @@ h1 {
 <tr>
 <td style="padding:5px 6px 5px 0;font-weight:500;">R&amp;D &amp; Close Co</td>
 <td style="padding:5px 6px 5px 0;">s.766C R&amp;D: 12 mos post-AP<br/>Close Co dist: 18 mos</td>
-<td style="padding:5px 0;color:#1e293b;"><strong>Hard statutory cliff:</strong> 1 day past 12 mos kills the entire s.766C R&amp;D claim (€75k Yr-1 cap) — zero discretion.</td>
+<td style="padding:5px 0;color:#1e293b;"><strong>Hard statutory cliff:</strong> 1 day past 12 mos kills the entire s.766C R&amp;D claim (€75k→€87.5k Yr-1 cap) — zero discretion.</td>
 </tr>
 </tbody>
 </table>
@@ -3968,19 +3968,19 @@ h1 {
 <div style="font-weight:500;color:#0f172a;margin-bottom:3px;">Irish VAT Rate Tiers</div>
 <div><code>23%</code> Standard · <code>13.5%</code> Reduced</div>
 <div><code>9%</code> 2nd Reduced · <code>4.8%</code> Livestock</div>
-<div><code>0%</code> Exports / Food · Exempt (s.60)</div>
+<div><code>0%</code> Exports / Food · Exempt (Sch. 1)</div>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d6e8ec;border-radius:14px;padding:7px 9px;">
 <div style="font-weight:500;color:#0f172a;margin-bottom:3px;">Corporation Tax (CT1)</div>
 <div><code>12.5%</code> Trading · <code>25%</code> Passive</div>
-<div><code>30%</code> s.766C R&amp;D (50/30/20% 3-yr)</div>
+<div><code>30%→35%</code> s.766C R&amp;D (50/30/20% 3-yr)</div>
 <div><code>20% / 15%</code> Close Co Surcharges</div>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d6e8ec;border-radius:14px;padding:7px 9px;">
 <div style="font-weight:500;color:#0f172a;margin-bottom:3px;">Capital Allowances (Pools)</div>
 <div><code>12.5% × 8 yrs</code> Plant &amp; Machinery</div>
 <div><code>4% × 25 yrs</code> Industrial Buildings</div>
-<div><code>100% Yr 1</code> Accelerated Energy (ACA)</div>
+<div><code>100% Yr 1</code> Accelerated Energy (s.285A ACA, to 2030)</div>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d6e8ec;border-radius:14px;padding:7px 9px;">
 <div style="font-weight:500;color:#0f172a;margin-bottom:3px;">Income Tax &amp; CGT (Form 11)</div>
@@ -4010,8 +4010,8 @@ h1 {
 <p style="font-size:7.9px;line-height:1.42;color:#1e293b;">ROS Form 11 &amp; CT1 XML fields frequently require <strong>whole euro integers</strong> (not floats with cents) and reject negative values where a separate deduction tag exists. Enforce integer coercion in Pattern 15.</p>
 </div>
 <div style="background:#0f172a;border-radius:16px;padding:8px 10px;color:#e7e5e4;">
-<div style="font-size:8.3px;font-weight:500;color:#34d5d0;margin-bottom:3px;">4 · UK vs Irish terminology</div>
-<p style="font-size:7.9px;line-height:1.42;color:#d6d3cb;">Generic LLMs constantly substitute UK terms (<em>HMRC, UTR, Self-Assessment, P60, 20% VAT</em>). Hard-code an Irish glossary check flagging UK terms in prompts, memos, and client letters.</p>
+<div style="font-size:8.3px;font-weight:500;color:#34d5d0;margin-bottom:3px;">4 · Jurisdiction &amp; Irish glossary lock</div>
+<p style="font-size:7.9px;line-height:1.42;color:#d6d3cb;">Generic LLMs constantly drift into foreign tax authorities, forms, and wrong VAT rates. Hard-code an Irish glossary validator enforcing Revenue, ROS, EDS, PPSN, TCA 1997 &amp; VATCA 2010 terms and valid Irish VAT rates (23%/13.5%/9%/4.8%/0%).</p>
 </div>
 </div>
 </div>
@@ -4063,7 +4063,7 @@ h1 {
 <span style="font-family:'DM Sans','Roboto',sans-serif;font-size:13.5px;font-weight:500;color:#0f172a;">Buy core</span>
 <span style="font-size:7.2px;font-weight:500;color:#0f172a;">Tax engine / ERP</span>
 </div>
-<div style="font-size:8.4px;line-height:1.42;color:#1e293b;"><strong>Use when:</strong> Core statutory compliance forms (Relate, Alphatax, TaxCalc, ONESOURCE) or client ERP ledgers.</div>
+<div style="font-size:8.4px;line-height:1.42;color:#1e293b;"><strong>Use when:</strong> Core statutory compliance forms (Relate / BrightTax, Alphatax, CCH, ONESOURCE) or client ERP ledgers.</div>
 <div style="font-size:7.9px;color:#475569;"><strong>Strategy:</strong> Keep the vendor engine for filing; wrap <em>your</em> patterns around intake, prep, review &amp; packs.</div>
 <div style="margin-top:auto;font-size:7.8px;color:#b82568;border-top:0.75px solid #d6e8ec;padding-top:4px;"><strong>Cardinal sin:</strong> Trying to rewrite Alphatax or ROS from scratch.</div>
 </div>
@@ -4253,7 +4253,7 @@ h1 {
 <div class="kicker">Friday-Ready Build Blueprints · Irish CT1 &amp; Technical Research</div>
 <h1>Worked Recipes: CT1 Engine &amp; Irish RAG</h1>
 </div>
-<p class="deck">How to wire deterministic multi-year Irish CT1 state (capital allowances, losses, and group reliefs) and build a technical Irish tax RAG engine that never quotes UK HMRC law.</p>
+<p class="deck">How to wire deterministic multi-year Irish CT1 state (capital allowances, losses, and group reliefs) and build a technical Irish tax RAG engine that is strictly grounded in Irish primary law.</p>
 </div>
 <!-- RECIPE R3 -->
 <div style="border-top:2.5px solid #155e75;padding-top:8px;margin-bottom:13px;display:flex;flex-direction:column;gap:7px;">
@@ -4282,7 +4282,7 @@ h1 {
 </div>
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-radius:14px;padding:6px 8px;">
 <div style="font-size:7.2px;font-weight:500;color:#0f172a;">4 · Statutory tests</div>
-<div style="font-size:7.9px;line-height:1.38;color:#1e293b;margin-top:2px;">Evaluate <code>≥75%</code> s.411 CT/CGT group, <code>≥51%</code> s.15 VAT group, s.430 Close Co (&lt;=5 hold &gt;50%), &amp; <code>12-mo</code> s.626B.</div>
+<div style="font-size:7.9px;line-height:1.38;color:#1e293b;margin-top:2px;">Evaluate <code>≥75%</code> s.411/s.616 CT/CGT group, <code>≥50%</code> s.15 VAT group, s.430/440 Close Co (≤5 or directors), &amp; <code>12-mo</code> s.626B.</div>
 </div>
 <div style="background:#0f172a;border-radius:14px;padding:6px 8px;color:#e7e5e4;">
 <div style="font-size:7.2px;font-weight:500;color:#34d5d0;">5 · Auto-chart &amp; lock</div>
@@ -4324,13 +4324,13 @@ h1 {
 <div style="font-size:7.9px;line-height:1.38;color:#1e293b;margin-top:2px;">Require inline <code>[Source §]</code> on every claim; if top retrieval score &lt; threshold, return <em>"No Irish authority found."</em></div>
 </div>
 <div style="background:#0f172a;border-radius:14px;padding:6px 8px;color:#e7e5e4;">
-<div style="font-size:7.2px;font-weight:500;color:#34d5d0;">5 · UK-term blocker</div>
-<div style="font-size:7.9px;line-height:1.38;color:#d6d3cb;margin-top:2px;">Post-check flags any leaked UK jargon (<code>HMRC, UTR, P60, 20% VAT</code>) and verifies every cited section exists in context.</div>
+<div style="font-size:7.2px;font-weight:500;color:#34d5d0;">5 · Irish glossary &amp; cite gate</div>
+<div style="font-size:7.9px;line-height:1.38;color:#d6d3cb;margin-top:2px;">Post-check blocks any non-Irish tax authority, form, or rate drift and verifies every cited TCA/VATCA/TDM section exists verbatim in context.</div>
 </div>
 </div>
 <div style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:14px;background:#edf6f7;border-radius:14px;padding:7px 10px;font-size:8px;line-height:1.42;color:#1e293b;">
 <div><strong style="color:#0f172a;">Key Implementation Trick:</strong> Always run <strong>BM25 + vector hybrid</strong>. Pure vector search regularly misses exact Irish statutory citations like <code>s.840</code> or <code>s.626B</code>, whereas BM25 nails them every time.</div>
-<div><strong style="color:#155e75;">Verified Starter Output (<code>r4_irish_rag</code>):</strong> Pins <code>[VATCA 2010 s.60(2)(a)(i)]</code> + <code>[TCA 1997 s.840(2)]</code> · Abstains on crypto/non-corpus · 0 UK leaks.</div>
+<div><strong style="color:#155e75;">Verified Starter Output (<code>r4_irish_rag</code>):</strong> Pins <code>[VATCA 2010 s.60(2)(a)(i)]</code> + <code>[TCA 1997 s.840(2)]</code> · Abstains on crypto/non-corpus · 0 foreign-law leaks.</div>
 </div>
 </div>
 <div style="margin-top:auto;padding-top:7px;border-top:1px solid #d2e7ec;display:flex;justify-content:space-between;font-size:8.2px;color:#475569;">
@@ -4359,25 +4359,25 @@ h1 {
 <div style="display:flex;justify-content:space-between;font-size:7.7px;font-weight:500;color:#155e75;letter-spacing:0.05em;margin-bottom:2.5px;">
 <span>01 · Irish VAT s.60 triage (M3 / R1)</span><span>No AI math</span>
 </div>
-<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Act as an Irish Indirect Tax Senior. Classify these scrubbed <code>CLIENT_001</code> lines under <strong>VATCA 2010</strong> into: <code>RECOVERABLE</code>, <code>BLOCKED s.60(2)(a)(i)</code> (food/drink/accomm — flag qualifying conference exception), <code>BLOCKED s.60(2)(a)(iii)</code> (entertainment), <code>20% MOTOR s.60(2)(a)(iv)/(b)</code> (Cat A/B/C CO2&lt;156g/km, ≥60% biz), or <code>NEEDS_HUMAN</code>. Do NOT sum € totals. Paste: <strong>[paste scrubbed data]</strong></p>
+<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Act as an Irish Indirect Tax Senior. Classify these scrubbed <code>CLIENT_001</code> lines under <strong>VATCA 2010</strong> into: <code>RECOVERABLE</code>, <code>BLOCKED s.60(2)(a)(i)</code> (food/drink/accomm — flag qualifying conference exception), <code>BLOCKED s.60(2)(a)(iii)</code> (entertainment), <code>20% MOTOR s.59(2)(d)/s.60(2)(a)(iv)</code> (Cat A/B WLTP CO2&lt;140g/km post-2021, ≥60% biz ≥2 yrs), or <code>NEEDS_HUMAN</code>. Do NOT sum € totals. Paste: <strong>[paste scrubbed data]</strong></p>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-left:3px solid #b82568;border-radius:14px;padding:7px 9.5px;">
 <div style="display:flex;justify-content:space-between;font-size:7.7px;font-weight:500;color:#b82568;letter-spacing:0.05em;margin-bottom:2.5px;">
-<span>02 · Form 11 PY diff chase email (M3 / R2)</span><span>EDS never P60</span>
+<span>02 · Form 11 PY diff chase email (M3 / R2)</span><span>Revenue EDS</span>
 </div>
-<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Draft one polite client email for <code>CLIENT_001</code> (<code>PPSN_001</code>) from this scrubbed CY vs PY Form 11 checklist. List ONLY missing/dropped items (e.g. EDS, Case V receipts, Pension AVC cert) and ask what changed. Use Irish terminology only (never <code>P60/UTR/HMRC</code>). Keep under 130 words. Data: <strong>[paste scrubbed data]</strong></p>
+<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Draft one polite client email for <code>CLIENT_001</code> (<code>PPSN_001</code>) from this scrubbed CY vs PY Form 11 checklist. List ONLY missing/dropped items (e.g. EDS, Case V receipts, Pension AVC cert) and ask what changed. Use strictly Irish Revenue &amp; ROS terminology (EDS, PPSN, Form 11, Case V). Keep under 130 words. Data: <strong>[paste scrubbed data]</strong></p>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-left:3px solid #0f172a;border-radius:14px;padding:7px 9.5px;">
 <div style="display:flex;justify-content:space-between;font-size:7.7px;font-weight:500;color:#0f172a;letter-spacing:0.05em;margin-bottom:2.5px;">
-<span>03 · Revenue s.959Z / s.108 aspect query triage (M4 / P02)</span><span>Chronology</span>
+<span>03 · Revenue TCA s.959Z / VATCA s.108 Level 2 Risk Review triage (M4 / P02)</span><span>Chronology</span>
 </div>
-<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Turn these scrubbed file headers/excerpts from a Revenue Level 2 Risk Review / Aspect Query (<code>s.959Z</code> TCA / <code>s.108</code> VATCA or <code>s.900</code> notice) for <code>CLIENT_001</code> into: (1) a <code>Date (DD/MM/YYYY) | Doc Type | Period | Signed?</code> table, (2) missing period gaps, and (3) a 5-bullet client gap request. Mark unclear dates <code>UNKNOWN</code>. Data: <strong>[paste scrubbed data]</strong></p>
+<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Turn these scrubbed file headers/excerpts from a Revenue Level 2 Risk Review (<code>s.959Z</code> TCA / <code>s.108</code> VATCA or <code>s.900</code> notice) for <code>CLIENT_001</code> into: (1) a <code>Date (DD/MM/YYYY) | Doc Type | Period | Signed?</code> table, (2) missing period gaps, and (3) a 5-bullet client gap request. Mark unclear dates <code>UNKNOWN</code>. Data: <strong>[paste scrubbed data]</strong></p>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-left:3px solid #9a5b04;border-radius:14px;padding:7px 9.5px;">
 <div style="display:flex;justify-content:space-between;font-size:7.7px;font-weight:500;color:#9a5b04;letter-spacing:0.05em;margin-bottom:2.5px;">
 <span>04 · Irish-only TDM research lookup (P11 / R4)</span><span>Cite or abstain</span>
 </div>
-<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Answer using ONLY Irish primary tax law (TCA 1997, VATCA 2010, Revenue TDMs, TAC) and the attached PDF. Every claim MUST cite <code>[Act/TDM §]</code>. Never cite UK HMRC rules. If direct Irish authority is absent, reply verbatim: <strong>"No direct Irish authority found — Escalate to tax technical."</strong> Question: <strong>[paste scrubbed question]</strong></p>
+<p style="font-family:'Roboto Mono',monospace;font-size:7px;line-height:1.38;color:#0f172a;">Answer using ONLY Irish primary tax law (TCA 1997, VATCA 2010, Revenue TDMs, TAC) and the attached PDF. Every claim MUST cite <code>[Act/TDM §]</code>. Reject any foreign-jurisdiction rules or forms. If direct Irish authority is absent, reply verbatim: <strong>"No direct Irish authority found — Escalate to tax technical."</strong> Question: <strong>[paste scrubbed question]</strong></p>
 </div>
 </div>
 <!-- Right Column: 4 Deterministic Code & Data Contracts -->
@@ -4387,8 +4387,10 @@ h1 {
 <div style="color:#34d5d0;font-size:6.8px;letter-spacing:0.01em;margin-bottom:2.5px;">1 · DATED RULE PACK — ireland_vat_rates.yaml (PATTERN 07)</div>
 <pre style="margin:0;white-space:pre-wrap;font-family:inherit;">- code: <span style="color:#fcd34d;">HOSPITALITY_VAT</span>
   valid_from: <span style="color:#6ee7b7;">2020-11-01</span>  | valid_to: <span style="color:#6ee7b7;">2023-08-31</span>  | rate: <span style="color:#fcd34d;">0.09</span>
-- code: <span style="color:#fcd34d;">HOSPITALITY_VAT</span>
-  valid_from: <span style="color:#6ee7b7;">2023-09-01</span>  | valid_to: <span style="color:#6ee7b7;">null</span>        | rate: <span style="color:#fcd34d;">0.135</span></pre>
+- code: <span style="color:#fcd34d;">CATERING_VAT</span>
+  valid_from: <span style="color:#6ee7b7;">2023-09-01</span>  | valid_to: <span style="color:#6ee7b7;">2026-06-30</span>  | rate: <span style="color:#fcd34d;">0.135</span>
+- code: <span style="color:#fcd34d;">CATERING_VAT</span>
+  valid_from: <span style="color:#6ee7b7;">2026-07-01</span>  | valid_to: <span style="color:#6ee7b7;">null</span>        | rate: <span style="color:#fcd34d;">0.09</span></pre>
 </div>
 <div style="background:#0f172a;color:#e7e5e4;border-radius:16px;padding:7.5px 10px;font-family:'Roboto Mono',monospace;font-size:7.1px;line-height:1.4;">
 <div style="color:#34d5d0;font-size:6.8px;letter-spacing:0.01em;margin-bottom:2.5px;">2 · APPEND-ONLY TAX POOL CAP — tax_pool_ledger.sql (PATTERN 08)</div>
@@ -4409,7 +4411,9 @@ h1 {
 <div style="background:#0f172a;color:#e7e5e4;border-radius:16px;padding:7.5px 10px;font-family:'Roboto Mono',monospace;font-size:7.1px;line-height:1.4;">
 <div style="color:#34d5d0;font-size:6.8px;letter-spacing:0.01em;margin-bottom:2.5px;">4 · IRISH PPSN MOD-23 CHECKSUM — irish_validators.py (T2 / P1)</div>
 <pre style="margin:0;white-space:pre-wrap;font-family:inherit;"><span style="color:#34d5d0;">def</span> ppsn_mod23_ok(p: str) -&gt; bool:
-    d, chk, c9 = re.match(r<span style="color:#fcd34d;">"^(\d{7})([A-W])([A-Z]?)$"</span>, p.upper()).groups()
+    m = re.match(r<span style="color:#fcd34d;">"^(\d{7})([A-W])([A-W]?)$"</span>, p.upper())
+    <span style="color:#34d5d0;">if not</span> m: <span style="color:#34d5d0;">return</span> False
+    d, chk, c9 = m.groups()
     tot = sum(int(x)*w <span style="color:#34d5d0;">for</span> x, w <span style="color:#34d5d0;">in</span> zip(d, [8,7,6,5,4,3,2])) + (9*(ord(c9)-64) <span style="color:#34d5d0;">if</span> c9 <span style="color:#34d5d0;">and</span> c9!=<span style="color:#fcd34d;">"W"</span> <span style="color:#8fd34d;">else</span> 0)
     <span style="color:#34d5d0;">return</span> chk == (<span style="color:#fcd34d;">"W"</span> <span style="color:#34d5d0;">if</span> tot % 23 == 0 <span style="color:#34d5d0;">else</span> chr(64 + tot % 23))</pre>
 </div>
@@ -4539,7 +4543,7 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 2 · 2 wks</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">Multi-Entity CT1 Tax Pool &amp; Loss Ledger</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Tracks 12.5% W&amp;T caps, s.766C R&amp;D 50/30/20% instalments, and Case I/V losses across 20+ group entities with zero roll-forward leaks.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Tracks 12.5% W&amp;T caps, s.766C R&amp;D 3-yr instalments (50/30/20% or €75k/€87.5k Yr-1), and Case I/V losses across 20+ group entities.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #155e75;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> PY CT1 schedules + Fixed Asset CSV</div>
 <div style="margin-top:1.5px;"><strong style="color:#155e75;">Monday Quick-Win:</strong> Add Yr-8 cap formula or run local_ui.py Tab 5</div>
@@ -4581,11 +4585,11 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 1 · 3 days</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">Finance Act &amp; Treaty Change Diff Digest</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Diffs annual Finance Act &amp; DTA revisions against prior-year rules and generates cited, plain-English client impact briefings.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Diffs annual Finance Act &amp; DTA revisions against prior-year rules and generates cited, plain-language client impact briefings.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #155e75;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Finance Bill PDF + prior TCA text</div>
 <div style="margin-top:1.5px;"><strong style="color:#155e75;">Monday Quick-Win:</strong> Upload PDFs to Harvey w/ Prompt 04 (p. 34)</div>
-<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> Verify every TDM/TCA section pin &amp; 0 UK drift</div>
+<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> Verify every TDM/TCA section pin &amp; 0 foreign-law drift</div>
 </div>
 <div style="border-top:0.75px solid #e2eff2;padding-top:3.5px;"><span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">04 Diffing</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">11 RAG</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">17 Translators</span></div>
 </div>
@@ -4608,7 +4612,7 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 1–2 · 1 wk</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">Close Co 18-Month Surcharge Radar</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Flags s.430 Close Companies (≤5 participators &gt;50%) and fires 90/60/30-day alerts before the 18-mo dividend cutoff.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Flags s.430 Close Companies (≤5 participators or any directors) and fires 90/60/30-day alerts before the 18-mo dividend cutoff.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #b82568;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> CRO B1 list + CT1 AP end dates</div>
 <div style="margin-top:1.5px;"><strong style="color:#b82568;">Monday Quick-Win:</strong> SharePoint List + Power Automate 90d ping</div>
@@ -4636,7 +4640,7 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 2 · 2 wks</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">Pre-Sale Exit Relief Eligibility Sandbox</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Models s.626B Participation Exemption (≥5%/12m), Entrepreneur Relief (10% €1m) &amp; Retirement Relief (s.598/599) live.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Models s.626B Participation Exemption (≥5%/12m), Entrepreneur Relief (10%, €1.5m cap from 2026) &amp; Retirement Relief (s.598/599) live.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #b82568;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Cap table + acq dates + est. proceeds</div>
 <div style="margin-top:1.5px;"><strong style="color:#b82568;">Monday Quick-Win:</strong> Checklist Excel + Tab 5 s.626B date check</div>
@@ -4699,7 +4703,7 @@ h1 {
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #155e75;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> PY/CY Form 11 + EDS + letter template</div>
 <div style="margin-top:1.5px;"><strong style="color:#155e75;">Monday Quick-Win:</strong> Scrubbed Harvey Prompt 02 + local_ui Tab 4</div>
-<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> PPSN Mod-23 check, 0 P60/UK terms, ROS = letter</div>
+<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> PPSN Mod-23 check, Irish EDS/ROS terms only, ROS = letter</div>
 </div>
 <div style="border-top:0.75px solid #e2eff2;padding-top:3.5px;"><span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">01 Chase</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">04 Diffing</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">15 ROS</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">16 Packs</span></div>
 </div>
@@ -4723,7 +4727,7 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 2 · 2 wks</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">CAT Group Thresholds Lifetime Ledger</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Aggregates prior gifts &amp; inheritances since Dec 1991 against dated Group A/B/C caps and models Business/Ag Relief.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Aggregates prior gifts &amp; inheritances since 5 Dec 1991 against dated Group A/B/C caps and models Business/Ag Relief.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #155e75;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Historical IT38 log + transfer values</div>
 <div style="margin-top:1.5px;"><strong style="color:#155e75;">Monday Quick-Win:</strong> Excel cumulative Group A/B/C cap tracker</div>
@@ -4778,11 +4782,11 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 2 · 2 wks</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">Target Group Relief &amp; Clawback Graph</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Auto-draws target org chart and checks 75% s.411, s.615/s.617 de-grouping clawbacks, s.626B holds &amp; s.15 VAT groups.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Auto-draws target org chart and checks 75% s.411, s.617/s.623 de-grouping, SDCA s.79/80 clawbacks, s.626B holds &amp; s.15 VAT groups.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #0f172a;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Target CRO filings + transfer dates</div>
 <div style="margin-top:1.5px;"><strong style="color:#0f172a;">Monday Quick-Win:</strong> Excel edge table + local_ui.py Tab 5 check</div>
-<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> Partner verify s.615/s.617 2/10-yr clawbacks</div>
+<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> Partner verify SDCA s.79/80 (2-yr) &amp; s.617/s.623 (10-yr) clawbacks</div>
 </div>
 <div style="border-top:0.75px solid #e2eff2;padding-top:3.5px;"><span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">09 Entity Graph</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">12 Evidence</span></div>
 </div>
@@ -4810,7 +4814,7 @@ h1 {
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #0f172a;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Mark-up Word SPA + Irish standard deed</div>
 <div style="margin-top:1.5px;"><strong style="color:#0f172a;">Monday Quick-Win:</strong> Upload both to Harvey Vault (Irish-law prompt)</div>
-<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> 0 UK HMRC/CTA drift; Partner signs off redlines</div>
+<div style="margin-top:1.5px;"><strong style="color:#9d1c58;">Review Gate:</strong> 100% Irish statute/TDM cites; Partner signs off redlines</div>
 </div>
 <div style="border-top:0.75px solid #e2eff2;padding-top:3.5px;"><span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">04 Diffing</span> <span class="tag t-ok" style="margin-right:2px;font-size:6.8px;padding:1.5px 5px;">11 Irish RAG</span></div>
 </div>
@@ -4934,7 +4938,7 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 1 · 2 days</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">Age-Linked AVC Cap &amp; SFT Radar</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Enforces dated Irish age-band AVC % limits (€115k earnings cap) and alerts clients near the €2m+ SFT threshold.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Enforces dated Irish age-band AVC % limits (€115k earnings cap) and alerts clients near the €2.2m–€2.8m phased SFT (2026–2029).</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #b82568;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Client DOB, earnings &amp; pension values</div>
 <div style="margin-top:1.5px;"><strong style="color:#b82568;">Monday Quick-Win:</strong> Excel age-band lookup + €115k cap formula</div>
@@ -4962,7 +4966,7 @@ h1 {
 <span style="font-family:'Roboto Mono',monospace;font-size:6.5px;font-weight:500;color:#64748b;">Tier 1 · 2 days</span>
 </div>
 <div style="font-size:8.7px;font-weight:500;line-height:1.2;color:#0f172a;">60-Sec Client Wealth &amp; Top-Up Pack</div>
-<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Generates locked-figure plain-English extraction memos and zero-bleed AVC top-up letters before 31 Oct Pay &amp; File.</p>
+<p style="font-size:7.3px;line-height:1.32;color:#1e293b;">Generates locked-figure plain-language extraction memos and zero-bleed AVC top-up letters before 31 Oct (or mid-Nov ROS) Pay &amp; File.</p>
 <div style="margin-top:auto;background:#f8fbfc;border-left:2px solid #b82568;padding:4px 5.5px;font-size:6.85px;line-height:1.3;color:#334155;">
 <div><strong style="color:#0f172a;">Input:</strong> Locked sandbox JSON + firm memo template</div>
 <div style="margin-top:1.5px;"><strong style="color:#b82568;">Monday Quick-Win:</strong> Scrubbed Enterprise AI summary + Zero-Bleed scan</div>
@@ -4986,7 +4990,7 @@ h1 {
 <div class="pat-num">U1</div>
 <div>
 <div class="kicker">Zero-Code vs. Builder Stack · Honest Strengths &amp; Hard Limits</div>
-<h1>The 6 Tools in a Big 4 Tax Tech Stack</h1>
+<h1>The 6 Tools in a Modern Tax Tech Stack</h1>
 </div>
 <p class="deck">Tools 01–03 run Monday morning with zero coding; Tools 04–06 are where builders wire repeatable rules, multi-year ledgers, and thin browser UIs.</p>
 </div>
@@ -4998,7 +5002,7 @@ h1 {
 <span class="tag t-miss">Zero-code · Reading</span>
 </div>
 <div style="font-size:11.5px;font-weight:500;color:#0f172a;">Harvey &amp; Enterprise AI / Copilot</div>
-<p style="font-size:8.6px;line-height:1.45;color:#1e293b;"><strong>Sweet spot:</strong> Reading messy legal &amp; tax prose fast — SPA tax deeds in Harvey Vault, Revenue Aspect Query threads, trust deeds, and first-pass client memos.</p>
+<p style="font-size:8.6px;line-height:1.45;color:#1e293b;"><strong>Sweet spot:</strong> Reading messy legal &amp; tax prose fast — SPA tax deeds in Harvey Vault, Revenue Level 2 Risk Review threads, trust deeds, and first-pass client memos.</p>
 <div style="border-top:0.75px solid #d2e7ec;padding-top:5px;font-size:8px;line-height:1.4;color:#475569;"><strong style="color:#b82568;">Where it breaks:</strong> Never use for tax math, Wear &amp; Tear caps, VAT3 tie-outs, or 150 bulk client cover letters.</div>
 </div>
 <!-- 02 Power Automate -->
@@ -5239,7 +5243,7 @@ h1 {
 <line stroke="#0f172a" stroke-dasharray="2,2" stroke-width="1.8" x1="216" x2="216" y1="64" y2="88"></line><text fill="#b82568" font-size="6.8" font-weight="500" x="236" y="79">107%</text>
 </svg>
 </div>
-<div style="font-size:7.6px;line-height:1.38;color:#334155;"><strong>Irish Tax Fit:</strong> Rolling €42.5k/€85k VAT caps, €200k CT prelim cliff, Close Co 18-mo timer, €2m SFT cap.</div>
+<div style="font-size:7.6px;line-height:1.38;color:#334155;"><strong>Irish Tax Fit:</strong> Rolling €42.5k/€85k VAT caps, €200k CT prelim cliff, Close Co 18-mo timer, €2.2m–€2.8m SFT cap.</div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:4px;font-family:'Roboto Mono',monospace;font-size:6.9px;color:#64748b;">Build with: Power BI Bullet · Power Apps · Recharts</div>
 </div>
 <!-- VIZ 04: Multi-Year Tax Pool Burn-Down -->
@@ -5285,7 +5289,7 @@ h1 {
 <rect fill="#d2f4f2" height="20" rx="8" stroke="#155e75" width="92" x="150" y="78"></rect><text fill="#155e75" font-size="7.2" font-weight="500" text-anchor="middle" x="196" y="91">Sub D · 80% ✓</text>
 </svg>
 </div>
-<div style="font-size:7.6px;line-height:1.38;color:#334155;"><strong>Irish Tax Fit:</strong> Deals TDD group charts, 75% s.411 CT groups, s.615/s.617 clawbacks, IREF/SPV maps.</div>
+<div style="font-size:7.6px;line-height:1.38;color:#334155;"><strong>Irish Tax Fit:</strong> Deals TDD group charts, 75% s.411 CT groups, s.617/s.623 &amp; SDCA s.79/80 clawbacks, IREF/SPV maps.</div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:4px;font-family:'Roboto Mono',monospace;font-size:6.9px;color:#64748b;">Build with: NetworkX + Graphviz / Mermaid / React Flow</div>
 </div>
 <!-- VIZ 06: Risk x Materiality Matrix -->
@@ -5361,7 +5365,7 @@ h1 {
 <!-- Beat 1 -->
 <div style="padding:8px 11px;border-bottom:0.75px solid #d6e8ec;background:#ffffff;">
 <div style="font-size:7px;font-weight:500;letter-spacing:0.1em;color:#155e75;margin-bottom:2px;">Beat 1 · Action headline first</div>
-<div style="font-size:9.3px;font-weight:500;line-height:1.32;color:#0f172a;">Your 2025 bill rose €25,200 on higher US dividends — contributing €12,000 to your PRSA before 19 Nov cuts €4,800 off immediately.</div>
+<div style="font-size:9.3px;font-weight:500;line-height:1.32;color:#0f172a;">Your 2025 bill rose €25,200 on higher US dividends — contributing €12,000 to your PRSA before 18 Nov cuts €4,800 off immediately.</div>
 </div>
 <!-- Beat 2 -->
 <div style="padding:7px 11px;border-bottom:0.75px solid #d6e8ec;background:#faf9f7;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;font-size:8px;">
@@ -5513,7 +5517,7 @@ h1 {
 <rect fill="#0f172a" height="15" rx="2" width="70" x="752" y="43"></rect><text fill="#34d5d0" font-family="SF Mono, monospace" font-size="7.2" font-weight="500" text-anchor="middle" x="787" y="53.5">0:48 – 1:00</text>
 <text fill="#b82568" font-size="7.2" font-weight="500" text-anchor="end" x="960" y="53.5">Beat 4 · Action</text>
 <rect fill="#ffffff" height="76" rx="10" stroke="#0f172a" width="204" x="754" y="68"></rect>
-<text fill="#b82568" font-size="7.8" font-weight="500" x="764" y="85">Deadline: 19 Nov (ROS)</text>
+<text fill="#b82568" font-size="7.8" font-weight="500" x="764" y="85">Deadline: 18 Nov (ROS)</text>
 <text fill="#0f172a" font-size="7.5" x="764" y="100">1. Reply "APPROVE €12k AVC"</text>
 <text fill="#0f172a" font-size="7.5" x="764" y="114">2. Pay revised €34,600 via ROS</text>
 <rect fill="#d2f4f2" height="15" rx="2" width="184" x="764" y="122"></rect>
@@ -5843,7 +5847,7 @@ h1 {
 <!-- ZONE 1: FIXED TOP HEADLINE BAR (15%) -->
 <rect fill="#0f172a" height="40" rx="8" width="486" x="16" y="16"></rect>
 <text fill="#34d5d0" font-size="8" font-weight="500" letter-spacing="0.2" x="28" y="34">Fixed top 15% · Action headline (never jumps between cuts)</text>
-<text fill="#ffffff" font-family="Canela Text, Georgia, serif" font-size="11" font-weight="500" x="28" y="48">Contributing €12,000 PRSA Before 19 Nov Cuts Your Tax by €4,800</text>
+<text fill="#ffffff" font-family="Canela Text, Georgia, serif" font-size="11" font-weight="500" x="28" y="48">Contributing €12,000 PRSA Before 18 Nov Cuts Your Tax by €4,800</text>
 <!-- ZONE 2: MAIN VISUAL CANVAS (LEFT 68%) -->
 <rect fill="#ffffff" height="162" rx="10" stroke="#155e75" stroke-width="1.4" width="332" x="26" y="66"></rect>
 <text fill="#155e75" font-size="7.6" font-weight="500" letter-spacing="0.2" x="36" y="81">Main stage · 150% browser zoom (iphone-readable!)</text>
@@ -5862,7 +5866,7 @@ h1 {
 <text fill="#155e75" font-size="7.1" font-weight="500" x="377" y="96">✓ ROS XML Locked</text>
 <text fill="#334155" font-size="7.1" x="377" y="109">✓ 40% Marginal Band</text>
 <text fill="#334155" font-size="7.1" x="377" y="122">✓ €115k Age Cap OK</text>
-<text fill="#b82568" font-size="6.8" font-weight="500" x="377" y="138">Cutoff: 19 Nov</text>
+<text fill="#b82568" font-size="6.8" font-weight="500" x="377" y="138">Cutoff: 18 Nov</text>
 <!-- Optional Face Bubble -->
 <circle cx="452" cy="192" fill="#0f172a" r="34" stroke="#155e75" stroke-width="2.2"></circle>
 <text fill="#34d5d0" font-size="7.4" font-weight="500" text-anchor="middle" x="452" y="189">Adviser</text>
@@ -5871,7 +5875,7 @@ h1 {
 <text fill="#475569" font-size="6.8" font-weight="500" x="368" y="200">dense tables</text>
 <!-- ZONE 4: BURNED-IN SUBTITLE RAIL (BOTTOM 14%) -->
 <rect fill="#0f172a" height="36" opacity="0.93" rx="10" width="466" x="26" y="238"></rect>
-<text fill="#ffffff" font-size="8.6" font-weight="500" text-anchor="middle" x="259" y="254">"If you top up your PRSA by €12,000 before 19 November, Revenue</text>
+<text fill="#ffffff" font-size="8.6" font-weight="500" text-anchor="middle" x="259" y="254">"If you top up your PRSA by €12,000 before 18 November, Revenue</text>
 <text fill="#34d5d0" font-size="8.6" font-weight="500" text-anchor="middle" x="259" y="267">gives you €4,800 back immediately — cutting your bill to €34,600."</text>
 <!-- 4 RECORDING PRO-TRICKS CHIPS BELOW FRAME -->
 <rect fill="#ffffff" height="48" rx="10" stroke="#155e75" width="118" x="8" y="302"></rect>
@@ -5904,7 +5908,7 @@ h1 {
 <div style="margin-bottom:5px;"><strong style="color:#fca5a5;">[0:00 hook]:</strong> "Hi [Name] — here's a 60-second walkthrough of your 2025 Irish Form 11. Your tax payable is <strong>€39,400</strong>, up €25,200 on last year."</div>
 <div style="margin-bottom:5px;"><strong style="color:#34d5d0;">[0:10 drivers]:</strong> "Two items drove 100% of that move: higher US dividends (+€16.8k) and your new Case V rental profit (+€8.4k)."</div>
 <div style="margin-bottom:5px;"><strong style="color:#34d5d0;">[0:30 lever]:</strong> "Good news — watching the slider here, topping up your PRSA by <strong>€12,000</strong> cuts <strong>€4,800</strong> off immediately, dropping ROS payable to <strong>€34,600</strong>."</div>
-<div><strong style="color:#fcd34d;">[0:48 action]:</strong> "Reply <em>Approved</em> before <strong>19 November</strong> and we'll file the locked ROS XML. Full PDF breakdown is attached."</div>
+<div><strong style="color:#fcd34d;">[0:48 action]:</strong> "Reply <em>Approved</em> before <strong>18 November</strong> and we'll file the locked ROS XML. Full PDF breakdown is attached."</div>
 </div>
 </div>
 <!-- Red / Amber / Green Video Privacy Gate -->
@@ -5942,26 +5946,26 @@ h1 {
 <div class="kicker">Diagnostic Field Guide · Why Polished AI Prose Fails Irish Tax</div>
 <h1>The Irish Tax AI Hallucination Hall of Fame</h1>
 </div>
-<p class="deck">AI rarely crashes loudly in tax — it sounds fluent while quietly importing UK rules, expired Irish rates, or invented statutory clauses. Train your eye on these six live traps.</p>
+<p class="deck">AI rarely crashes loudly in tax — it sounds fluent while quietly importing foreign-jurisdiction rules, expired Irish rates, or invented statutory clauses. Train your eye on these six live traps.</p>
 </div>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:11px;flex:1;min-height:0;">
 <!-- TRAP 01 -->
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-top:2.5px solid #b82568;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;">
 <div style="display:flex;justify-content:space-between;align-items:center;">
-<strong style="font-size:9.8px;color:#0f172a;">01 · UK HMRC &amp; 20% VAT Bleed</strong>
+<strong style="font-size:9.8px;color:#0f172a;">01 · Foreign-Jurisdiction Rate &amp; Manual Bleed</strong>
 <span class="tag t-miss">Jurisdiction</span>
 </div>
 <div style="background:#fff2f7;border-left:2.5px solid #b82568;padding:6.5px 8.5px;font-family:'Roboto',sans-serif;font-style:italic;font-size:8.7px;line-height:1.4;color:#0f172a;">
-        "Apply 20% standard VAT and cite HMRC Manual VIT43600 to recover input VAT on staff hospitality."
+        "Apply a 19% standard VAT rate and cite a foreign revenue manual to recover input VAT on client hospitality."
       </div>
 <div style="font-size:8.3px;line-height:1.44;color:#1e293b;">
-<strong style="color:#9d1c58;">✕ Why it breaks:</strong> Irish standard VAT is <strong>23%</strong>, governed by <strong>VATCA 2010 s.60(2)(a)(i)/(iii)</strong>. UK HMRC manuals carry zero authority in Ireland.
+<strong style="color:#9d1c58;">✕ Why it breaks:</strong> Irish standard VAT is <strong>23%</strong> (VATCA 2010 s.46(1)(a)), and hospitality/entertainment input VAT is blocked under <strong>s.60(2)(a)(i)/(iii)</strong>. Foreign revenue manuals carry zero authority in Ireland.
       </div>
 <div style="background:#f2f8fa;border-radius:3px;padding:5px 7.5px;font-size:7.8px;line-height:1.38;color:#475569;">
 <strong style="color:#0f172a;">Live Consequence:</strong> Wrong VAT3 T2 claim + immediate embarrassment if sent to a client or Revenue.
       </div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:6px;font-size:8.1px;line-height:1.38;color:#155e75;">
-<strong>✓ 10-Sec Catch:</strong> Scan every draft for <code>HMRC, 20%, UTR, P60, Self-Assessment</code> (M2 Gate, p. 04).
+<strong>✓ 10-Sec Catch:</strong> Run the M2 Irish Statutory &amp; Terminology Gate (p. 04): verify <code>TCA 1997 / VATCA 2010 / TDM</code> cites, <code>PPSN/EDS/ROS</code> forms &amp; <code>23%/13.5%/9%/0%</code> Irish VAT rates.
       </div>
 </div>
 <!-- TRAP 02 -->
@@ -5974,7 +5978,7 @@ h1 {
         "Calculate 9% hospitality VAT on the €14,200 October 2023 Dublin hotel &amp; catering invoice."
       </div>
 <div style="font-size:8.3px;line-height:1.44;color:#1e293b;">
-<strong style="color:#9d1c58;">✕ Why it breaks:</strong> Irish hospitality reverted from <strong>9% → 13.5%</strong> on <strong>1 Sept 2023</strong> — and hotel/food VAT is blocked under <code>s.60(2)(a)(i)</code> unless qualifying conference.
+<strong style="color:#9d1c58;">✕ Why it breaks:</strong> Irish hospitality reverted <strong>9% → 13.5%</strong> on <strong>1 Sept 2023</strong> (from <strong>1 Jul 2026</strong>: 9% catering vs 13.5% hotels) — and hotel/food VAT is blocked under <code>s.60(2)(a)(i)</code> unless qualifying conference.
       </div>
 <div style="background:#f2f8fa;border-radius:3px;padding:5px 7.5px;font-size:7.8px;line-height:1.38;color:#475569;">
 <strong style="color:#0f172a;">Live Consequence:</strong> Double error — wrong rate band on Annual RTD and disallowed input recovery.
@@ -6012,7 +6016,7 @@ h1 {
         "Claim the 25% R&amp;D tax credit in the 2025 CT1 — or amend the return anytime within 4 years."
       </div>
 <div style="font-size:8.3px;line-height:1.44;color:#1e293b;">
-<strong style="color:#9d1c58;">✕ Why it breaks:</strong> <strong>s.766C</strong> lifted the credit to <strong>30%</strong> (periods ≥ 1 Jan 2024; check latest Finance Act), and R&amp;D carries a <strong>hard 12-month cliff</strong> from AP end — not the 4-yr <code>s.865</code> window.
+<strong style="color:#9d1c58;">✕ Why it breaks:</strong> <strong>s.766C</strong> lifted the credit to <strong>30%</strong> (APs ≥ 1 Jan 2024) and <strong>35%</strong> under Finance Act 2025 (return date ≥ 23 Sept 2027), and R&amp;D carries a <strong>hard 12-month cliff</strong> from AP end — not the 4-yr <code>s.865</code> window.
       </div>
 <div style="background:#f2f8fa;border-radius:3px;padding:5px 7.5px;font-size:7.8px;line-height:1.38;color:#475569;">
 <strong style="color:#0f172a;">Live Consequence:</strong> Missing 31 Dec cliff permanently forfeits 100% of the R&amp;D cash refund.
@@ -6024,20 +6028,20 @@ h1 {
 <!-- TRAP 05 -->
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-top:2.5px solid #0f172a;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;">
 <div style="display:flex;justify-content:space-between;align-items:center;">
-<strong style="font-size:9.8px;color:#0f172a;">05 · Silent US MM/DD/YYYY Flip</strong>
+<strong style="font-size:9.8px;color:#0f172a;">05 · Silent MM/DD/YYYY Locale Flip</strong>
 <span class="tag t-ink">Locale bug</span>
 </div>
 <div style="background:#fff2f7;border-left:2.5px solid #b82568;padding:6.5px 8.5px;font-family:'Roboto',sans-serif;font-style:italic;font-size:8.7px;line-height:1.4;color:#0f172a;">
         "Invoice #4418 dated 04/05/2025 falls inside VAT Period 2 (Mar–Apr 2025) — accrued in P2 VAT3."
       </div>
 <div style="font-size:8.3px;line-height:1.44;color:#1e293b;">
-<strong style="color:#9d1c58;">✕ Why it breaks:</strong> In Ireland <code>04/05/2025</code> is <strong>4 May 2025 (P3 May–Jun)</strong>! US-default AI &amp; CSV parsers silently shift invoices across VAT periods and year-ends.
+<strong style="color:#9d1c58;">✕ Why it breaks:</strong> In Ireland <code>04/05/2025</code> is <strong>4 May 2025 (P3 May–Jun)</strong>! MM/DD/YYYY-default AI &amp; CSV parsers silently shift invoices across VAT periods and year-ends.
       </div>
 <div style="background:#f2f8fa;border-radius:3px;padding:5px 7.5px;font-size:7.8px;line-height:1.38;color:#475569;">
 <strong style="color:#0f172a;">Live Consequence:</strong> Distorted VAT3 cutoffs &amp; unexplained GL tie-out breaks across two periods.
       </div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:6px;font-size:8.1px;line-height:1.38;color:#155e75;">
-<strong>✓ 10-Sec Catch:</strong> Lock Power Query to <strong>English (Ireland)</strong> &amp; export ISO <code>YYYY-MM-DD</code> (Pattern 03, p. 09).
+<strong>✓ 10-Sec Catch:</strong> Lock Power Query to <strong>en-IE (Ireland)</strong> &amp; export ISO <code>YYYY-MM-DD</code> (Pattern 03, p. 09).
       </div>
 </div>
 <!-- TRAP 06 -->
@@ -6050,7 +6054,7 @@ h1 {
         "Under TCA 1997 s.840(4)(b), mixed client-and-staff business dinners qualify for a 50% CT deduction."
       </div>
 <div style="font-size:8.3px;line-height:1.44;color:#1e293b;">
-<strong style="color:#9d1c58;">✕ Why it breaks:</strong> <strong><code>s.840(4)(b)</code> does not exist</strong> — <code>s.840</code> imposes a strict blanket disallowance on business entertainment with zero 50% split.
+<strong style="color:#9d1c58;">✕ Why it breaks:</strong> <strong><code>s.840(4)(b)</code> does not exist</strong> — <code>s.840(2) &amp; (4)</code> impose a strict blanket disallowance on business entertainment (incl. staff-defrayed costs) with zero 50% split.
       </div>
 <div style="background:#f2f8fa;border-radius:3px;padding:5px 7.5px;font-size:7.8px;line-height:1.38;color:#475569;">
 <strong style="color:#0f172a;">Live Consequence:</strong> Citing phantom legislation in a Revenue reply or client memo destroys credibility.
@@ -6077,7 +6081,7 @@ h1 {
 <div class="kicker">Prompt Craft · Side-by-Side Redline Autopsy</div>
 <h1>Prompt Forensics: Broken vs. Surgical</h1>
 </div>
-<p class="deck">Bad AI tax outputs almost always start with a four-line prompt that leaks PII, invites UK law, and asks a language model to do arithmetic. Fix the five defects once.</p>
+<p class="deck">Bad AI tax outputs almost always start with a four-line prompt that leaks PII, invites foreign-jurisdiction drift, and asks a language model to do arithmetic. Fix the five defects once.</p>
 </div>
 <div style="display:grid;grid-template-columns:0.94fr 1.06fr;gap:18px;flex:1;min-height:0;">
 <!-- LEFT: BROKEN PROMPT -->
@@ -6107,7 +6111,7 @@ h1 {
 <div class="ui-row" style="grid-template-columns:26px 0.85fr 1.65fr;font-size:8.2px;padding:8px 10px;">
 <span style="font-weight:500;color:#9d1c58;">[2]</span>
 <span><strong>No Irish Lock</strong></span>
-<span>Model defaults to UK 20% VAT / HMRC guidance instead of VATCA 2010 s.60.</span>
+<span>Model defaults to generic foreign VAT rates &amp; guidance instead of Irish VATCA 2010 s.60.</span>
 </div>
 <div class="ui-row" style="grid-template-columns:26px 0.85fr 1.65fr;font-size:8.2px;padding:8px 10px;">
 <span style="font-weight:500;color:#9d1c58;">[3]</span>
@@ -6127,7 +6131,7 @@ h1 {
 </div>
 <div class="cardlet" style="margin-top:auto;border-left:2.5px solid #b82568;font-size:8.1px;line-height:1.42;">
 <div class="cardlet-hdr" style="color:#9d1c58;"><span>Typical cost of a sloppy prompt</span><span>45+ mins lost</span></div>
-        Partner spots <code>20% VAT</code> on page 1, loses trust in the entire schedule, and manually re-keys all 12 invoices in Excel — erasing every minute AI was supposed to save.
+        Partner spots a non-Irish VAT rate or foreign cite on page 1, loses trust in the entire schedule, and manually re-keys all 12 invoices in Excel — erasing every minute AI was supposed to save.
       </div>
 </div>
 <!-- RIGHT: SURGICAL PROMPT -->
@@ -6137,7 +6141,7 @@ h1 {
 <span class="sec-metric teal">5 built-in guardrails</span>
 </div>
 <div style="background:#0f172a;color:#e7e5e4;border-radius:16px;padding:10px 12px;font-family:'Roboto Mono',monospace;font-size:8px;line-height:1.6;">
-<span style="color:#34d5d0;font-weight:500;">[1] jurisdiction:</span> Act as an Irish VAT reviewer applying <strong>VATCA 2010 &amp; Revenue TDMs ONLY</strong>. Never quote UK HMRC or 20% VAT.<br/>
+<span style="color:#34d5d0;font-weight:500;">[1] jurisdiction:</span> Act as an Irish VAT reviewer applying <strong>VATCA 2010 &amp; Irish Revenue TDMs ONLY</strong>. Reject any non-Irish tax rates, forms, or foreign guidance.<br/>
 <span style="color:#34d5d0;font-weight:500;">[2] scrubbed input:</span> Review <code>CLIENT_001</code> lines <code>INV_01..INV_12</code> (zero real names/PPSNs).<br/>
 <span style="color:#34d5d0;font-weight:500;">[3] zero math:</span> Classify each line as <code>RECOVERABLE</code>, <code>BLOCKED_S60</code>, <code>PARTIAL_MOTOR</code>, or <code>UNKNOWN</code>. <strong>Compute NO sums</strong> — Excel calculates all totals.<br/>
 <span style="color:#34d5d0;font-weight:500;">[4] abstain:</span> If invoice date, scan, or conference eligibility is unclear, output <code>UNKNOWN</code> + <code>conf &lt; 0.90</code>. Never guess.<br/>
@@ -6146,7 +6150,7 @@ h1 {
 <div class="ui-win">
 <div class="ui-chrome">
 <div><span class="dots"><i></i><i></i><i></i></span><span class="ui-title">Resulting Output — Ready for 30-Second M2 Review</span></div>
-<span class="tag t-ok">0 UK Terms · 0 Math</span>
+<span class="tag t-ok">100% Irish Law · 0 Math</span>
 </div>
 <div class="ui-row hdr" style="grid-template-columns:56px 96px 104px 42px 1fr;">
 <span>Inv_ID</span><span>Tag</span><span>Irish Section</span><span>Conf</span><span>1-Line Reason</span>
@@ -6174,10 +6178,10 @@ h1 {
 </div>
 <div class="ui-row" style="grid-template-columns:56px 96px 104px 42px 1fr;font-size:8px;padding:7px 10px;">
 <span class="mono">INV_11</span>
-<span><span class="tag t-ink">PARTIAL_20%</span></span>
-<span class="mono">s.60(2)(a)(iv)</span>
+<span><span class="tag t-ink">PARTIAL_MOTOR</span></span>
+<span class="mono">s.59(2)(d)/(iv)</span>
 <span class="mono">0.94</span>
-<span>EV car lease — confirm Cat A/B/C &amp; ≥60% biz.</span>
+<span>Qualifying car lease (20% cap) — confirm Cat A/B &lt;140g/km WLTP, ≥60% biz &amp; 2-yr s.62 hold.</span>
 </div>
 <div style="padding:6px 10px;background:#f2f8fa;font-size:7.9px;color:#475569;border-top:0.75px solid #d6e8ec;">
 <strong style="color:#155e75;">Next step:</strong> Paste table back into Excel → <code>SUMIFS()</code> computes exact VAT3 T2 → escalate <strong>only INV_07</strong> to Manager.
@@ -6191,7 +6195,7 @@ h1 {
 </div>
 <!-- Footer: 5-Clause Irish Tax Prompt Formula -->
 <div style="margin-top:11px;border-top:1.75px solid #0f172a;padding-top:8px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;font-size:7.9px;">
-<div><strong style="color:#155e75;">1 · Irish statute lock</strong><br/><span style="color:#334155;">Name TCA 1997 / VATCA 2010 &amp; ban UK HMRC.</span></div>
+<div><strong style="color:#155e75;">1 · Irish statute lock</strong><br/><span style="color:#334155;">Pin TCA 1997 / VATCA 2010 / Revenue TDMs exclusively.</span></div>
 <div><strong style="color:#155e75;">2 · M1 scrubbed tokens</strong><br/><span style="color:#334155;">Use <code>CLIENT_001</code> &amp; <code>INV_01</code> — zero PPSNs.</span></div>
 <div><strong style="color:#155e75;">3 · Classify, zero math</strong><br/><span style="color:#334155;">AI tags &amp; drafts; Excel/Python sums every €.</span></div>
 <div><strong style="color:#b82568;">4 · Force abstention</strong><br/><span style="color:#334155;">Demand <code>UNKNOWN</code> + score <code>&lt;0.90</code> on gaps.</span></div>
@@ -6242,7 +6246,7 @@ h1 {
 </div>
 <div style="padding:8.5px 12px;border-right:0.75px solid #d2e7ec;">
 <div style="font-family:'DM Sans','Roboto',sans-serif;font-size:8.4px;font-weight:500;color:#0f172a;letter-spacing:0.01em;">05 · Preparer verification</div>
-<div style="font-size:8.8px;font-weight:500;color:#0f172a;margin:2px 0;">3/3 € Pins Checked · 0 UK Terms ✓</div>
+<div style="font-size:8.8px;font-weight:500;color:#0f172a;margin:2px 0;">3/3 € Pins Checked · Irish Statute Verified ✓</div>
 <div style="font-size:7.8px;color:#475569;">Material figures pinned to PDF pages; statutory cites verified in Irish TDMs.</div>
 </div>
 <div style="padding:8.5px 12px;background:#fff2f7;">
@@ -6267,7 +6271,7 @@ h1 {
 </div>
 <div style="display:grid;grid-template-columns:22px 1fr;gap:6px;border-bottom:0.75px solid #d6e8ec;padding-bottom:5.5px;">
 <span style="font-family:'DM Sans','Roboto',sans-serif;font-size:11.5px;font-weight:500;color:#155e75;">02</span>
-<div><strong>Never hand up raw AI output:</strong> Run the UK-term check, pin 3 material € figures to source PDFs, and reconcile every total before requesting review.</div>
+<div><strong>Never hand up raw AI output:</strong> Run the Irish Statutory &amp; Terminology Gate, pin 3 material € figures to source PDFs, and reconcile every total before requesting review.</div>
 </div>
 <div style="display:grid;grid-template-columns:22px 1fr;gap:6px;border-bottom:0.75px solid #d6e8ec;padding-bottom:5.5px;">
 <span style="font-family:'DM Sans','Roboto',sans-serif;font-size:11.5px;font-weight:500;color:#155e75;">03</span>
@@ -6358,7 +6362,7 @@ h1 {
 <rect fill="#155e75" height="22" rx="8" width="138" x="566" y="6"></rect>
 <text fill="#ffffff" font-size="8" font-weight="500" letter-spacing="0.2" text-anchor="middle" x="635" y="20.5">Build 2 · Jul–Aug</text>
 <rect fill="#b82568" height="22" rx="8" width="146" x="769" y="6"></rect>
-<text fill="#ffffff" font-size="7.7" font-weight="500" letter-spacing="0.2" text-anchor="middle" x="842" y="20.5">Freeze · 15 Oct–19 Nov</text>
+<text fill="#ffffff" font-size="7.7" font-weight="500" letter-spacing="0.2" text-anchor="middle" x="842" y="20.5">Freeze · 15 Oct–Mid-Nov</text>
 <!-- Month Header Row -->
 <rect fill="#0f172a" height="28" width="980" x="0" y="34"></rect>
 <text fill="#34d5d0" font-size="8.8" font-weight="500" letter-spacing="0.2" x="12" y="51.5">Irish tax swimlane</text>
@@ -6395,16 +6399,16 @@ h1 {
 <!-- LANE 2: FORM CT1 & PRELIM CT (y: 131..200) -->
 <text fill="#0f172a" font-size="10.2" font-weight="500" x="12" y="161">02 · Form CT1 &amp; Prelim</text>
 <text fill="#475569" font-size="8" x="12" y="177">31 Dec YE companies</text>
-<rect fill="#0f172a" height="38" rx="8" width="60" x="502" y="146"></rect><text fill="#34d5d0" font-size="8.2" font-weight="500" text-anchor="middle" x="532" y="162">23 JUN</text><text fill="#f8fbfc" font-size="7.2" text-anchor="middle" x="532" y="175">Large 45%</text>
+<rect fill="#0f172a" height="38" rx="8" width="60" x="502" y="146"></rect><text fill="#34d5d0" font-size="8.2" font-weight="500" text-anchor="middle" x="532" y="162">23/30 JUN</text><text fill="#f8fbfc" font-size="6.8" text-anchor="middle" x="532" y="175">45% · s.440</text>
 <rect fill="#b82568" height="42" rx="8" width="62" x="708" y="144"></rect><text fill="#fff" font-size="8.4" font-weight="500" text-anchor="middle" x="739" y="162">23 SEP</text><text fill="#ffe4ef" font-size="7.3" text-anchor="middle" x="739" y="176">CT1 peak!</text>
 <rect fill="#0f172a" height="38" rx="8" width="58" x="848" y="146"></rect><text fill="#34d5d0" font-size="8.2" font-weight="500" text-anchor="middle" x="877" y="162">23 NOV</text><text fill="#f8fbfc" font-size="7.2" text-anchor="middle" x="877" y="175">90% Prelim</text>
-<rect fill="#b82568" height="42" rx="8" width="61" x="915" y="144"></rect><text fill="#fff" font-size="8.2" font-weight="500" text-anchor="middle" x="945.5" y="162">31 DEC</text><text fill="#ffe4ef" font-size="7" text-anchor="middle" x="945.5" y="176">R&amp;D / s.440</text>
+<rect fill="#b82568" height="42" rx="8" width="61" x="915" y="144"></rect><text fill="#fff" font-size="8.2" font-weight="500" text-anchor="middle" x="945.5" y="162">31 DEC</text><text fill="#ffe4ef" font-size="7" text-anchor="middle" x="945.5" y="176">s.766C R&amp;D</text>
 <!-- LANE 3: FORM 11, CGT & BUDGET (y: 200..269) -->
 <text fill="#0f172a" font-size="10.2" font-weight="500" x="12" y="230">03 · Form 11 &amp; Budget</text>
 <text fill="#475569" font-size="8" x="12" y="246">Income Tax, CGT &amp; Finance Act</text>
 <rect fill="#ffffff" height="32" rx="8" stroke="#64748b" stroke-dasharray="3,2" width="126" x="296" y="218"></rect><text fill="#475569" font-size="8" font-weight="500" text-anchor="middle" x="359" y="237.5">PY Form 11 Diff &amp; Early Chase</text>
 <rect fill="#9a5b04" height="38" rx="8" width="59" x="777" y="215"></rect><text fill="#fff" font-size="8" font-weight="500" text-anchor="middle" x="806.5" y="231">Budget</text><text fill="#fef3c7" font-size="7.1" text-anchor="middle" x="806.5" y="244">Rate Diffs</text>
-<rect fill="#b82568" height="42" rx="8" width="68" x="840" y="213"></rect><text fill="#fff" font-size="8.2" font-weight="500" text-anchor="middle" x="874" y="231">19 Nov ROS</text><text fill="#ffe4ef" font-size="7.2" text-anchor="middle" x="874" y="245">Pay &amp; file!</text>
+<rect fill="#b82568" height="42" rx="8" width="68" x="840" y="213"></rect><text fill="#fff" font-size="8.2" font-weight="500" text-anchor="middle" x="874" y="231">18 Nov ROS</text><text fill="#ffe4ef" font-size="7.2" text-anchor="middle" x="874" y="245">Pay &amp; file!</text>
 <rect fill="#0f172a" height="34" rx="8" width="61" x="915" y="217"></rect><text fill="#34d5d0" font-size="7.9" font-weight="500" text-anchor="middle" x="945.5" y="231">15 DEC</text><text fill="#f8fbfc" font-size="7" text-anchor="middle" x="945.5" y="243">CGT Jan–Nov</text>
 <!-- LANE 4: TAX TECH BUILD RHYTHM (y: 269..338) -->
 <text fill="#155e75" font-size="10.2" font-weight="500" x="12" y="299">04 · Tax tech rhythm</text>
@@ -6430,7 +6434,7 @@ h1 {
 </div>
 <div style="border-left:0.75px solid #d2e7ec;padding-left:14px;">
 <div style="font-size:8.4px;font-weight:500;letter-spacing:0.01em;color:#b82568;margin-bottom:3px;">02 · The 48-hour budget rule (Oct)</div>
-<p style="font-size:8.3px;line-height:1.44;color:#1e293b;">During the <strong>15 Oct – 19 Nov Code Freeze</strong>, ship zero UI overhauls. The only permitted update is a tested <strong>Pattern 07 Effective-Date Rule Pack</strong> (Budget Day bands, USC, R&amp;D, CGT, VAT) within 48 hours.</p>
+<p style="font-size:8.3px;line-height:1.44;color:#1e293b;">During the <strong>15 Oct – Mid-Nov ROS Code Freeze</strong>, ship zero UI overhauls. The only permitted update is a tested <strong>Pattern 07 Effective-Date Rule Pack</strong> (Budget Day bands, USC, R&amp;D, CGT, VAT) within 48 hours.</p>
 </div>
 <div style="border-left:0.75px solid #d2e7ec;padding-left:14px;">
 <div style="font-size:8.4px;font-weight:500;letter-spacing:0.01em;color:#0f172a;margin-bottom:3px;">03 · Harvest peak pain for february</div>
@@ -6485,7 +6489,7 @@ h1 {
 <strong>Looks like:</strong> Re-keying bank PDFs, hardcoded cells, <code>v7_FINAL_NEW.xlsx</code>, pasting raw PPSNs into AI.
       </div>
 <div style="font-size:8px;line-height:1.42;color:#475569;">
-<strong>Irish Risk:</strong> Silent US date flips, overwritten formulas, GDPR leaks, 100% manual re-work every period.
+<strong>Irish Risk:</strong> Silent MM/DD/YYYY date flips, overwritten formulas, GDPR leaks, 100% manual re-work every period.
       </div>
 <div style="background:#ffffff;border:0.75px solid #ff7eb6;border-radius:3px;padding:6px 7.5px;font-size:7.6px;line-height:1.4;color:#334155;">
 <strong style="color:#9d1c58;">Who Owns It:</strong> Nobody — kill on sight.<br/>
@@ -6522,7 +6526,7 @@ h1 {
 <span class="tag t-ok" style="font-size:6.5px;">1 hour</span>
 </div>
 <div style="font-size:8.2px;line-height:1.44;color:#0f172a;">
-<strong>Looks like:</strong> Power Query folder drop, <strong>English (Ireland)</strong> <code>DD/MM/YYYY</code> locale lock, 1-click Refresh All.
+<strong>Looks like:</strong> Power Query folder drop, <strong>en-IE (Ireland)</strong> <code>DD/MM/YYYY</code> locale lock, 1-click Refresh All.
       </div>
 <div style="font-size:8px;line-height:1.42;color:#475569;">
 <strong>Irish Tax Fit:</strong> Multi-ERP Sage/Xero exports, VAT3 / RTD rate-band grouping, GL-to-VAT tie-outs.
@@ -6545,7 +6549,7 @@ h1 {
 <strong>Looks like:</strong> Power Automate Outlook attachment router, SharePoint deadline radar, M1-scrubbed Harvey prompts.
       </div>
 <div style="font-size:8px;line-height:1.42;color:#475569;">
-<strong>Irish Tax Fit:</strong> Form 11 chase packs, Revenue Aspect Query chronologies, 90/60/30d cliff alerts.
+<strong>Irish Tax Fit:</strong> Form 11 chase packs, Revenue Level 2 Risk Review chronologies, 90/60/30d cliff alerts.
       </div>
 <div style="background:#f8fbfc;border:0.75px solid #d6e8ec;border-radius:3px;padding:6px 7.5px;font-size:7.6px;line-height:1.4;color:#334155;">
 <strong style="color:#155e75;">Stack:</strong> M365 + Harvey / Enterprise AI.<br/>
@@ -6724,8 +6728,8 @@ h1 {
 <div class="hero" style="grid-template-columns:54px 1.32fr 1fr;margin-bottom:8px;">
 <div class="pat-num" style="color:#b82568;">X7</div>
 <div>
-<div class="kicker">End-to-End Handoff Swimlane · s.959Z / s.108 / Level 2 Risk Review</div>
-<h1>21-Day Revenue Aspect Query Swimlane</h1>
+<div class="kicker">End-to-End Handoff Swimlane · TCA s.959Z / VATCA s.108 / Level 2 Risk Review</div>
+<h1>21/28-Day Revenue Level 2 Risk Review Swimlane</h1>
 </div>
 <p class="deck">Revenue queries fail when teams panic-email on Day 1 and scramble on Day 20. Run this four-lane choreography so every reply lands cleanly on Day 18.</p>
 </div>
@@ -6782,7 +6786,7 @@ h1 {
 <!-- LANE 1 BOXES (Client) -->
 <rect fill="#fff2f7" height="48" rx="10" stroke="#b82568" stroke-width="1.4" width="144" x="152" y="48"></rect>
 <text fill="#9d1c58" font-size="8.2" font-weight="500" text-anchor="middle" x="224" y="66">ROS Notice Lands</text>
-<text fill="#0f172a" font-size="7.3" text-anchor="middle" x="224" y="80">s.959Z / s.108 + 37 ugly files</text>
+<text fill="#0f172a" font-size="7.3" text-anchor="middle" x="224" y="80">TCA s.959Z / VATCA s.108 + 37 files</text>
 <rect fill="#ffffff" height="48" rx="10" stroke="#64748b" width="144" x="320" y="48"></rect>
 <text fill="#0f172a" font-size="8.2" font-weight="500" text-anchor="middle" x="392" y="66">1 Batched Ask Only</text>
 <text fill="#475569" font-size="7.3" text-anchor="middle" x="392" y="80">Sends missing P2 VAT + AIB PDF</text>
@@ -6804,8 +6808,8 @@ h1 {
 <text fill="#34d5d0" font-size="8.2" font-weight="500" text-anchor="middle" x="224" y="224">Auto-Chronology Tree</text>
 <text fill="#d6d3cb" font-size="7.3" text-anchor="middle" x="224" y="238">YYYY-MM-DD + Gap Detector</text>
 <rect fill="#0f172a" height="48" rx="10" width="144" x="488" y="206"></rect>
-<text fill="#34d5d0" font-size="8.2" font-weight="500" text-anchor="middle" x="560" y="224">PQ Tie-Out &amp; UK Scan</text>
-<text fill="#d6d3cb" font-size="7.3" text-anchor="middle" x="560" y="238">Gross break = €0 · 0 UK terms</text>
+<text fill="#34d5d0" font-size="8.2" font-weight="500" text-anchor="middle" x="560" y="224">PQ Tie-Out &amp; IE Cite Gate</text>
+<text fill="#d6d3cb" font-size="7.3" text-anchor="middle" x="560" y="238">Gross break = €0 · Irish cites ✓</text>
 <rect fill="#d2f4f2" height="48" rx="10" stroke="#155e75" stroke-width="1.4" width="144" x="824" y="206"></rect>
 <text fill="#155e75" font-size="8.2" font-weight="500" text-anchor="middle" x="896" y="224">Indexed Upload ZIP</text>
 <text fill="#0f172a" font-size="7.3" text-anchor="middle" x="896" y="238">01_..14_ exact cite match</text>
@@ -6941,7 +6945,7 @@ h1 {
 <svg fill="none" style="width:100%;height:108px;" viewbox="0 0 280 86" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#d2f4f2" height="32" rx="8" stroke="#155e75" width="132" x="6" y="8"></rect>
 <text fill="#155e75" font-size="7.1" font-weight="500" text-anchor="middle" x="72" y="21">Top of prompt: 3 examples</text>
-<text fill="#0f172a" font-size="6.4" text-anchor="middle" x="72" y="33">Dinner→Blk · Conf→Chk · EV→20%</text>
+<text fill="#0f172a" font-size="6.4" text-anchor="middle" x="72" y="33">Dinner→Blk · Conf→Chk · EV→20% cap</text>
 <text fill="#0f172a" font-size="8.5" font-weight="500" text-anchor="middle" x="72" y="51">+</text>
 <rect fill="#ffffff" height="24" rx="8" stroke="#64748b" width="132" x="6" y="56"></rect>
 <text fill="#0f172a" font-size="7.1" font-weight="500" text-anchor="middle" x="72" y="71">40-Row Client Expense CSV</text>
@@ -7088,7 +7092,7 @@ h1 {
 <!-- Mini Stamp -->
 <rect fill="#edf6f7" height="62" rx="8" stroke="#0f172a" width="154" x="28" y="82"></rect>
 <text fill="#0f172a" font-size="7.3" font-weight="500" x="35" y="96">X3 workpaper stamp</text>
-<text fill="#155e75" font-size="6.9" x="35" y="109">✓ M1 Scrub · 0 UK Terms</text>
+<text fill="#155e75" font-size="6.9" x="35" y="109">✓ M1 Scrub · IE Cites ✓</text>
 <text fill="#155e75" font-size="6.9" x="35" y="121">✓ 0% LLM Math · 3 Pins</text>
 <text fill="#b82568" font-size="6.9" x="35" y="133">! 2 Items on Tab 04</text>
 <!-- Dual Tie-Out Banner -->
@@ -7133,7 +7137,7 @@ h1 {
 <text fill="#155e75" font-size="7.3" font-weight="500" x="420" y="98">Locale IE date lock</text>
 <text fill="#0f172a" font-family="SF Mono, monospace" font-size="6.8" x="420" y="112">"en-IE" → YYYY-MM-DD</text>
 <text fill="#0f172a" font-size="7" x="420" y="125">04/05/2025 stays 4 May!</text>
-<text fill="#155e75" font-size="6.8" font-weight="500" x="420" y="138">Stops silent US date flips</text>
+<text fill="#155e75" font-size="6.8" font-weight="500" x="420" y="138">Stops MM/DD/YYYY date flips</text>
 <rect fill="#f8fbfc" height="110" rx="8" stroke="#d2e7ec" width="154" x="412" y="158"></rect>
 <text fill="#0f172a" font-size="7.3" font-weight="500" x="420" y="173">STRUCTURED TABLE (Ctrl+T)</text>
 <text fill="#155e75" font-family="SF Mono, monospace" font-size="6.8" x="420" y="187">tbl_VAT_Master</text>
@@ -7159,7 +7163,7 @@ h1 {
 <text fill="#155e75" font-size="7.3" font-weight="500" x="612" y="173">Irish VAT3 / RTD summary</text>
 <line stroke="#0f172a" stroke-width="0.8" x1="612" x2="750" y1="180" y2="180"></line>
 <text fill="#0f172a" font-family="SF Mono, monospace" font-size="7" x="612" y="194">T1 Sales VAT   €42,810</text>
-<text fill="#0f172a" font-family="SF Mono, monospace" font-size="7" x="612" y="208">T2 Input VAT   €19,440</text>
+<text fill="#0f172a" font-family="SF Mono, monospace" font-size="7" x="612" y="208">T2 Deductible  €17,260</text>
 <text fill="#b82568" font-family="SF Mono, monospace" font-size="7" x="612" y="222">s.60 Blocked   -€2,180</text>
 <line stroke="#d2e7ec" x1="612" x2="750" y1="230" y2="230"></line>
 <text fill="#155e75" font-family="SF Mono, monospace" font-size="7.4" font-weight="500" x="612" y="244">T3 Payable     €25,550</text>
@@ -7196,7 +7200,7 @@ h1 {
 </div>
 <!-- 2x4 Numbered Trick Key -->
 <div style="margin-top:9px;border-top:2px solid #0f172a;padding-top:7.5px;display:grid;grid-template-columns:repeat(4,1fr);gap:7px 14px;font-size:7.6px;line-height:1.38;color:#1e293b;">
-<div><strong style="color:#b82568;">① Locale IE Lock:</strong> In Power Query, Right-click Date → <em>Using Locale → English (Ireland)</em> so <code>04/05</code> never flips.</div>
+<div><strong style="color:#b82568;">① Locale IE Lock:</strong> In Power Query, Right-click Date → <em>Using Locale → en-IE (Ireland)</em> so <code>04/05</code> never flips.</div>
 <div><strong style="color:#b82568;">② Dual Tie-Out Bar:</strong> Always show <code>SUM(Diff)</code> AND <code>SUM(ABS(Diff))</code> — net zero can hide +€50k / -€50k breaks.</div>
 <div><strong style="color:#155e75;">③ Folder Drop:</strong> <code>Data → From Folder</code> auto-appends every new period CSV on <code>Ctrl+Alt+F5</code>.</div>
 <div><strong style="color:#0f172a;">④ Zero Merged Cells:</strong> Wrap clean tables with <code>Ctrl+T</code> so formulas, filters &amp; Python never break.</div>
@@ -7262,7 +7266,7 @@ h1 {
 <text fill="#334155" font-size="6.9" x="366" y="76">Cuts query triage 6 hrs → 20 mins</text>
 <circle cx="394" cy="114" fill="#0f172a" opacity="0.85" r="15"></circle>
 <text fill="#0f172a" font-size="8" font-weight="500" x="414" y="111">ROS XML Pre-Flight</text>
-<text fill="#334155" font-size="6.9" x="414" y="122">Kills 19 Nov upload rejects</text>
+<text fill="#334155" font-size="6.9" x="414" y="122">Kills mid-Nov ROS upload rejects</text>
 <circle cx="332" cy="152" fill="#0f172a" opacity="0.78" r="13"></circle>
 <text fill="#0f172a" font-size="7.9" font-weight="500" x="350" y="150">8-Yr W&amp;T &amp; Team 06 Sandbox</text>
 <text fill="#334155" font-size="6.8" x="350" y="160">Interactive advisory sliders</text>
@@ -7361,15 +7365,15 @@ h1 {
 <polygon fill="#b82568" points="154,51 160,54 154,57"></polygon>
 <rect fill="#fff2f7" height="54" rx="10" stroke="#b82568" stroke-width="1.4" width="112" x="162" y="22"></rect>
 <text fill="#9d1c58" font-size="7.4" font-weight="500" text-anchor="middle" x="218" y="40">Hidden inside:</text>
-<text fill="#0f172a" font-family="SF Mono, monospace" font-size="7.2" font-weight="500" text-anchor="middle" x="218" y="53">20% UK VAT · s.840(4)</text>
+<text fill="#0f172a" font-family="SF Mono, monospace" font-size="7.2" font-weight="500" text-anchor="middle" x="218" y="53">Foreign VAT · s.840(4)(b)</text>
 <text fill="#9d1c58" font-size="6.6" text-anchor="middle" x="218" y="66">Confidence ≠ Correctness</text>
 </svg>
 </div>
 <div style="font-size:7.9px;line-height:1.4;color:#1e293b;">
-<strong>The Trap:</strong> In human teams, eloquent writing correlates with seniority. LLMs break that shortcut — fluent phrasing masks UK law drift and phantom clauses.
+<strong>The Trap:</strong> In human teams, eloquent writing correlates with seniority. LLMs break that shortcut — fluent phrasing masks foreign-law drift and phantom clauses.
       </div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:4.5px;font-size:7.4px;color:#155e75;font-weight:500;">
-        Antidote: Force monospace tables (X2) &amp; run M2's UK-term scan.
+        Antidote: Force monospace tables (X2) &amp; run M2's Irish Statutory Gate.
       </div>
 </div>
 <!-- TRAP 02: AUTOMATION COMPLACENCY -->
@@ -7587,10 +7591,10 @@ h1 {
         Explains Pattern 13 (HITL Inbox) &amp; Pattern 14 (Radar) instantly.
       </div>
 </div>
-<!-- METAPHOR 3: BRILLIANT UK GRADUATE -->
+<!-- METAPHOR 3: BRILLIANT NEW GRADUATE -->
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-top:2.5px solid #b82568;border-radius:14px;padding:10px 11px;display:flex;flex-direction:column;gap:6px;">
 <div style="display:flex;justify-content:space-between;align-items:center;">
-<strong style="font-size:9.5px;color:#0f172a;">03 · The Brilliant UK Grad on Day 1</strong>
+<strong style="font-size:9.5px;color:#0f172a;">03 · The Brilliant New Grad on Day 1</strong>
 <span class="tag t-miss">Irish law</span>
 </div>
 <div style="background:#f8fbfc;border-radius:14px;padding:6px;">
@@ -7598,7 +7602,7 @@ h1 {
 <rect fill="#fff2f7" height="56" rx="10" stroke="#b82568" width="108" x="12" y="14"></rect>
 <text fill="#9d1c58" font-size="7.6" font-weight="500" text-anchor="middle" x="66" y="32">Default LLM</text>
 <text fill="#0f172a" font-size="6.8" text-anchor="middle" x="66" y="46">Fast, confident reader —</text>
-<text fill="#9d1c58" font-size="6.8" font-weight="500" text-anchor="middle" x="66" y="58">quotes HMRC &amp; 20% VAT!</text>
+<text fill="#9d1c58" font-size="6.8" font-weight="500" text-anchor="middle" x="66" y="58">guesses foreign tax rules!</text>
 <line stroke="#155e75" stroke-width="1.6" x1="122" x2="146" y1="42" y2="42"></line>
 <polygon fill="#155e75" points="144,39 150,42 144,45"></polygon>
 <rect fill="#d2f4f2" height="56" rx="10" stroke="#155e75" stroke-width="1.4" width="106" x="152" y="14"></rect>
@@ -7608,7 +7612,7 @@ h1 {
 </svg>
 </div>
 <div style="font-size:8px;line-height:1.42;color:#1e293b;">
-<strong>Say this in meetings:</strong> <em>"Treat AI like a super-bright graduate who flew in from London this morning: incredible speed, zero instinct for Irish tax unless you hand them the TDM."</em>
+<strong>Say this in meetings:</strong> <em>"Treat AI like a super-bright graduate on Day 1 trained on generic international textbooks: incredible speed, zero instinct for Irish tax unless you hand them the Revenue TDM."</em>
 </div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:4.5px;font-size:7.4px;color:#155e75;font-weight:500;">
         Makes X1 (Hallucinations) &amp; Pattern 11 (Irish RAG) unforgettable.
@@ -7717,7 +7721,7 @@ h1 {
 <text fill="#b82568" font-size="6.4" font-weight="500" text-anchor="middle" x="72" y="11">Work backwards</text>
 </svg>
 <div><strong style="font-size:9.2px;color:#0f172a;">01 · Inversion</strong><br/><span style="font-size:7.6px;color:#64748b;"><em>Default:</em> "How do I automate Form CT1?"</span></div>
-<div style="font-size:8px;line-height:1.38;color:#0f172a;"><strong>Tax Tech Lens:</strong> Ask <em>"What 5 ugly inputs will ruin Friday at 4pm?"</em> Build guards for those 5 first (Year-8 W&amp;T, US dates, UK terms).</div>
+<div style="font-size:8px;line-height:1.38;color:#0f172a;"><strong>Tax Tech Lens:</strong> Ask <em>"What 5 ugly inputs will ruin Friday at 4pm?"</em> Build guards for those 5 first (Year-8 W&amp;T, MM/DD dates, foreign-law drift).</div>
 <div style="font-size:7.7px;color:#155e75;border-left:0.75px solid #d6e8ec;padding-left:10px;"><strong>Monday Win:</strong> Write your 5-case Golden Ugly Pack before writing 1 line of logic.</div>
 </div>
 <!-- MODEL 2: 80/20 BARBELL -->
@@ -7813,7 +7817,7 @@ h1 {
 <circle cx="325" cy="186" fill="#b82568" r="6.5"></circle>
 <rect fill="#fff2f7" height="52" rx="10" stroke="#b82568" stroke-width="1.4" width="190" x="230" y="100"></rect>
 <text fill="#9d1c58" font-size="7.6" font-weight="500" x="239" y="116">Why Teams crash here:</text>
-<text fill="#0f172a" font-size="7" x="239" y="129">Unscrubbed prompt returns 20% UK VAT →</text>
+<text fill="#0f172a" font-size="7" x="239" y="129">Unscrubbed prompt hallucinates foreign VAT →</text>
 <text fill="#9d1c58" font-size="7" font-weight="500" x="239" y="141">Partner declares: "AI isn't ready for tax!"</text>
 <line stroke="#b82568" stroke-dasharray="2,2" stroke-width="1.3" x1="325" x2="325" y1="152" y2="179"></line>
 <!-- Node 3: Rescue Inflection -->
@@ -7841,7 +7845,7 @@ h1 {
 <div style="display:flex;flex-direction:column;flex:1;min-height:0;">
 <div class="sec-head" style="margin-bottom:6px;">
 <span class="sec-label teal">Four psychological levers that beat top-down rollout mandates</span>
-<span class="sec-metric">Proven in big 4 tax Teams</span>
+<span class="sec-metric">Proven in Irish tax teams</span>
 </div>
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:11px;flex:1;min-height:0;">
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-top:2.5px solid #155e75;border-radius:14px;padding:10px 10.5px;display:flex;flex-direction:column;gap:7px;">
@@ -7948,7 +7952,7 @@ h1 {
 </svg>
 </div>
 <div style="font-size:7.9px;line-height:1.4;color:#1e293b;">
-<strong>What it kills:</strong> A 21-day Revenue <code>s.959Z</code> or Level 2 Aspect Query sitting unread in a busy inbox for 9 days before anyone spots the clock.
+<strong>What it kills:</strong> A 21/28-day Revenue <code>s.959Z</code> or Level 2 Risk Review notice sitting unread in a busy inbox for 9 days before anyone spots the clock.
       </div>
 <div style="margin-top:auto;border-top:0.75px solid #e2eff2;padding-top:4.5px;font-size:7.3px;color:#155e75;font-weight:500;">
         Pairs with X7 21-Day Swimlane (p. 52) &amp; Z2 Query Log (p. 61).
@@ -8082,7 +8086,7 @@ h1 {
 <div class="ui-row warn" style="grid-template-columns:1.1fr 0.72fr 1.15fr 0.65fr 0.55fr 0.72fr 0.95fr;font-size:8px;padding:6.5px 10px;">
 <span><strong>Ballymore Prop DAC</strong></span>
 <span><span class="tag t-warn">VAT3 / L2</span></span>
-<span>Revenue s.108 Query (Day 18 Buf)</span>
+<span>VATCA s.108 / L2 Risk Review (Day 18 Buf)</span>
 <span class="mono">2025-11-14</span>
 <span class="mono" style="color:#9a5b04;font-weight:500;">6d</span>
 <span><span class="tag t-warn">M2 review</span></span>
@@ -8122,7 +8126,7 @@ h1 {
 <strong style="font-size:9.4px;color:#9d1c58;">01 · Hard Statutory Cliff Radar</strong>
 <div style="font-size:7.9px;line-height:1.48;color:#0f172a;">
           • <code>Client_Code</code> (Text)<br/>
-          • <code>Cliff_Type</code> (Choice: R&amp;D 12m, Close Co 18m, s.615, VAT Cap)<br/>
+          • <code>Cliff_Type</code> (Choice: R&amp;D 12m, Close Co 18m, s.623/s.79, VAT Cap)<br/>
           • <code>Hard_Due_Date</code> (Date IE)<br/>
           • <code>Owner</code> (Person) · <code>Ping_Stage</code> (90/60/30d)
         </div>
@@ -8271,7 +8275,7 @@ h1 {
 <div style="font-size:8.2px;font-weight:500;letter-spacing:0.01em;color:#b82568;margin-bottom:6px;">Five Power Automate gotchas every Irish tax user hits (and the 1-line fix)</div>
 <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;font-size:7.6px;line-height:1.38;color:#1e293b;">
 <div><strong style="color:#0f172a;">1 · Signature PNGs:</strong> Add condition <code>isInline = false</code> &amp; <code>size &gt; 15000</code> so LinkedIn icons stop flooding client folders.</div>
-<div style="border-left:0.75px solid #d2e7ec;padding-left:9px;"><strong style="color:#0f172a;">2 · Irish Timezone:</strong> Power Automate runs on UTC — wrap deadlines in <code>convertFromUtc(..., 'GMT Standard Time')</code>.</div>
+<div style="border-left:0.75px solid #d2e7ec;padding-left:9px;"><strong style="color:#0f172a;">2 · Irish Timezone:</strong> Power Automate runs on UTC — wrap deadlines in <code>convertFromUtc(..., 'GMT Standard Time')</code> (Windows ID for Dublin/IST).</div>
 <div style="border-left:0.75px solid #d2e7ec;padding-left:9px;"><strong style="color:#0f172a;">3 · Infinite Loops:</strong> Triggering on <em>"Item Modified"</em> and updating the same item loops forever — add a <code>Ping_Sent = No</code> guard!</div>
 <div style="border-left:0.75px solid #d2e7ec;padding-left:9px;"><strong style="color:#0f172a;">4 · Bus Factor = 1:</strong> If a team flow sits only under your login, it dies if you rotate. Add a <strong>co-owner</strong> or shared team service account.</div>
 <div style="border-left:0.75px solid #d2e7ec;padding-left:9px;"><strong style="color:#0f172a;">5 · Export Backup:</strong> Once a flow passes the Theft Test, click <strong>Export → Package (.zip)</strong> into SharePoint so teammates can import in 30 secs.</div>
@@ -8314,7 +8318,7 @@ h1 {
         "02 · AI hallucinates tax law — I'm never signing my name to an AI-computed return."
       </div>
 <div style="font-size:8.3px;line-height:1.45;color:#0f172a;">
-<strong style="color:#155e75;">20-Sec Reply:</strong> "Nor should you. Our #1 rule is <em>Concrete Floor vs. Paint</em>: AI never sums euros, calculates pools, or writes ROS XML — Excel and Python do 100% of math. AI only triages messy text, and every pack passes our 90-second UK-term &amp; 3-pin M2 Gate."
+<strong style="color:#155e75;">20-Sec Reply:</strong> "Nor should you. Our #1 rule is <em>Concrete Floor vs. Paint</em>: AI never sums euros, calculates pools, or writes ROS XML — Excel and Python do 100% of math. AI only triages messy text, and every pack passes our 90-second Irish Statutory &amp; 3-pin M2 Gate."
       </div>
 <div style="background:#f2f8fa;border-radius:3px;padding:5px 7.5px;font-size:7.5px;color:#475569;">
 <strong style="color:#9d1c58;">✕ Never say:</strong> "The latest model is 99% accurate now."
@@ -8420,7 +8424,7 @@ h1 {
 <div style="border-top:2.5px solid #0f172a;padding-top:8px;display:flex;flex-direction:column;gap:5px;">
 <div style="font-family:'DM Sans','Roboto',sans-serif;font-size:11.5px;font-weight:500;color:#0f172a;">02 · M2 90-second review gate</div>
 <div style="font-size:8.9px;line-height:1.58;color:#0f172a;">
-          • <strong>0:00–0:20 UK Scan:</strong> <code>0</code> hits for <code>HMRC, 20%, UTR, P60</code>.<br/>
+          • <strong>0:00–0:20 Irish Law Gate:</strong> 100% <code>TCA 1997 / VATCA 2010 / TDM</code> cites &amp; <code>EDS/ROS</code> terms.<br/>
           • <strong>0:20–0:40 Math Wall:</strong> <code>0</code> LLM sums; check Net &amp; Abs diff.<br/>
           • <strong>0:40–1:10 3 € Pins:</strong> Verify 3 big € figures to source PDF.<br/>
           • <strong>1:10–1:30 Escalate:</strong> Review <code>conf &lt; 0.90</code> or <code>&gt;€1k/€2.5k</code>.<br/>
@@ -8431,7 +8435,7 @@ h1 {
 <div style="border-top:2.5px solid #155e75;padding-top:8px;display:flex;flex-direction:column;gap:5px;">
 <div style="font-family:'DM Sans','Roboto',sans-serif;font-size:11.5px;font-weight:500;color:#155e75;">03 · X2 surgical prompt formula</div>
 <div style="font-size:8.9px;line-height:1.58;color:#0f172a;">
-<strong>1. Irish Lock:</strong> <em>"VATCA 2010 / TCA 1997 / TDMs only. no UK."</em><br/>
+<strong>1. Irish Lock:</strong> <em>"TCA 1997 / VATCA 2010 / Revenue TDMs only — zero foreign law."</em><br/>
 <strong>2. Scrubbed Input:</strong> Use <code>CLIENT_001</code> &amp; <code>INV_01..12</code>.<br/>
 <strong>3. Zero Math:</strong> <em>"Classify ONLY — compute NO sums."</em><br/>
 <strong>4. Force Abstention:</strong> <em>"Output UNKNOWN + conf &lt; 0.90 on gaps."</em><br/>
@@ -8453,11 +8457,11 @@ h1 {
 <div style="border-top:2.5px solid #b82568;padding-top:8px;display:flex;flex-direction:column;gap:5px;">
 <div style="font-family:'DM Sans','Roboto',sans-serif;font-size:11.5px;font-weight:500;color:#b82568;">05 · Irish tax sanity checks</div>
 <div style="font-size:8.9px;line-height:1.58;color:#0f172a;">
-          • <strong>VAT Rates:</strong> <code>23% · 13.5% · 9% · 4.8% · 0%</code> (<em>never 20%!</em>).<br/>
+          • <strong>VAT Rates:</strong> <code>23% · 13.5% · 9% · 4.8% · 0% · Exempt</code> (VATCA 2010).<br/>
           • <strong>VAT Thresholds:</strong> <code>€42.5k</code> services / <code>€85k</code> goods.<br/>
-          • <strong>CT / R&amp;D:</strong> <code>12.5%</code> trade / <code>25%</code> passive · <code>s.766C</code> <strong>12m cliff!</strong><br/>
+          • <strong>CT / R&amp;D:</strong> <code>12.5%</code> trade / <code>25%</code> passive · <code>s.766C</code> (30%/35%) <strong>12m cliff!</strong><br/>
           • <strong>Groups &amp; W&amp;T:</strong> <code>s.411</code> 75% (ord+prof+assets) · W&amp;T <strong>8yr cap</strong>.<br/>
-          • <strong>Form 11 / CGT:</strong> <code>33%</code> CGT (<code>€1,270</code>) · <code>19 Nov</code> ROS cutoff.
+          • <strong>Form 11 / CGT:</strong> <code>33%</code> CGT (<code>€1,270</code>) · <code>18 Nov 2026</code> (mid-Nov ROS).
         </div>
 </div>
 <!-- BLOCK 6: TOP 6 POWER SHORTCUTS -->
@@ -8465,7 +8469,7 @@ h1 {
 <div style="font-family:'DM Sans','Roboto',sans-serif;font-size:11.5px;font-weight:500;color:#0f172a;">06 · Six daily desk lifesavers</div>
 <div style="font-size:8.9px;line-height:1.58;color:#0f172a;">
           • <strong>Excel:</strong> <code>Ctrl+T</code> (Table) · <code>Ctrl+Alt+F5</code> (PQ Refresh All).<br/>
-          • <strong>Dates:</strong> Power Query → <em>Using Locale → English (Ireland)</em>.<br/>
+          • <strong>Dates:</strong> Power Query → <em>Using Locale → en-IE (Ireland)</em>.<br/>
           • <strong>Tie-Out:</strong> Always check <code>SUM(Diff)</code> AND <code>SUM(ABS(Diff))</code>.<br/>
           • <strong>AI Paste:</strong> Ask for <strong>TSV</strong> (tabs) so <code>€1,420</code> never splits.<br/>
           • <strong>AI Pass 2:</strong> <em>"Attack this as an Irish Revenue Inspector."</em><br/>
@@ -8560,9 +8564,9 @@ h1 {
         </div>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-left:3px solid #155e75;border-radius:14px;padding:7px 10px;">
-<div style="font-size:7.5px;font-weight:500;color:#155e75;margin-bottom:3px;">5 · Effective-date hospitality VAT lookup (1 sept 2023 cliff)</div>
+<div style="font-size:7.5px;font-weight:500;color:#155e75;margin-bottom:3px;">5 · Effective-date catering VAT lookup (1 Sept 2023 &amp; 1 Jul 2026; hotels 13.5%)</div>
 <div style="font-family:'Roboto Mono',monospace;font-size:7px;background:#edf9f8;padding:4.5px 7px;border-radius:3px;color:#0f172a;line-height:1.4;">
-          =IF(Doc_Date &lt; DATE(2023, 9, 1), 0.09, 0.135)
+          =IF(OR(Doc_Date&lt;DATE(2023,9,1), Doc_Date&gt;=DATE(2026,7,1)), 0.09, 0.135)
         </div>
 </div>
 </div>
@@ -8677,7 +8681,7 @@ h1 {
 <strong>36 (A1)</strong> Team 01 Irish PLCs &amp; Team 02 Private Business<br/>
 <strong>37 (A2)</strong> Team 03 Private Client &amp; Team 04 Deals/M&amp;A<br/>
 <strong>38 (A3)</strong> Team 05 Real Estate &amp; Team 06 Pensions<br/>
-<strong>39–40 (U1–U2)</strong> 6 Big 4 Tools &amp; 4-Week Learning Path
+<strong>39–40 (U1–U2)</strong> 6 Modern Tax Tech Tools &amp; 4-Week Path
         </div>
 </div>
 <div style="background:#ffffff;border:0.75px solid #d2e7ec;border-top:2.5px solid #b82568;border-radius:14px;padding:9px 11px;flex:1;">
@@ -8708,7 +8712,7 @@ h1 {
 <strong>49 (X4)</strong> 12-Month Irish Tax Season Build Map<br/>
 <strong>50 (X5)</strong> "Don't Leave Excel Yet" 5-Level Ladder<br/>
 <strong>51 (X6)</strong> 15-Sec Tool Decision Flowchart<br/>
-<strong>52 (X7)</strong> 21-Day Revenue Aspect Query Swimlane<br/>
+<strong>52 (X7)</strong> 21/28-Day Revenue Level 2 Risk Review Swimlane<br/>
 <strong>53 (X8)</strong> Six Clever AI Tricks (Red-Team / TSV)<br/>
 <strong>54 (X9)</strong> X-Ray of an Unbreakable Tax Workbook<br/>
 <strong>55 (X10)</strong> Automation ROI Quadrant &amp; Friction Audit
@@ -8792,7 +8796,7 @@ h1 {
 <td style="padding:7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#1e293b;">Pre-filled PY Form 11 XML diff checklist &amp; Decision Inbox surfacing material YoY swings.</td>
 </tr>
 <tr>
-<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;"><strong>37-File Revenue Queries</strong><br/><span style="font-size:7.2px;color:#475569;">s.959Z / s.108 / s.900 dumps, missing dates &amp; gaps.</span></td>
+<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;"><strong>37-File Revenue Queries</strong><br/><span style="font-size:7.2px;color:#475569;">TCA s.959Z / VATCA s.108 / s.900 dumps, missing dates &amp; gaps.</span></td>
 <td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;">
 <span class="tag t-ok" style="margin:0 2px 2px 0;font-size:7px;">02 Triage</span><span class="tag" style="background:#edf6f7;color:#0f172a;margin:0 2px 2px 0;font-size:7px;">03 Canon</span><span class="tag" style="background:#edf6f7;color:#0f172a;font-size:7px;">12 Pins</span>
 </td>
@@ -8808,11 +8812,11 @@ h1 {
 <td style="padding:7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#1e293b;">Gross/net VAT3 tie-out, deterministic s.60/s.840 add-backs &amp; Year-8 W&amp;T hard stop.</td>
 </tr>
 <tr>
-<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;"><strong>Irish Research &amp; Groups</strong><br/><span style="font-size:7.2px;color:#475569;">UK-law AI drift, 75% s.411 &amp; Close Co checks.</span></td>
+<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;"><strong>Irish Research &amp; Groups</strong><br/><span style="font-size:7.2px;color:#475569;">Foreign-law AI drift, 75% s.411 &amp; Close Co checks.</span></td>
 <td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;">
 <span class="tag t-ok" style="margin:0 2px 2px 0;font-size:7px;">11 RAG</span><span class="tag" style="background:#edf6f7;color:#0f172a;margin:0 2px 2px 0;font-size:7px;">09 Graph</span><span class="tag" style="background:#edf6f7;color:#0f172a;font-size:7px;">07 Dates</span>
 </td>
-<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#155e75;"><strong>Prompt 04 (p. 34) + Tab 6:</strong> TDM-locked lookup (0 UK terms) + Excel <code>MIN()</code> group check.</td>
+<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#155e75;"><strong>Prompt 04 (p. 34) + Tab 6:</strong> TDM-locked lookup (Irish cites only) + Excel <code>MIN()</code> group check.</td>
 <td style="padding:7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#1e293b;">Section-chunked Irish RAG with forced abstention + live s.411/s.15/s.626B graph.</td>
 </tr>
 <tr>
@@ -8820,7 +8824,7 @@ h1 {
 <td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;">
 <span class="tag t-ok" style="margin:0 2px 2px 0;font-size:7px;">15 ROS</span><span class="tag" style="background:#edf6f7;color:#0f172a;margin:0 2px 2px 0;font-size:7px;">16 Packs</span><span class="tag" style="background:#edf6f7;color:#0f172a;font-size:7px;">13 HITL</span>
 </td>
-<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#155e75;"><strong>M2 90-Sec Gate (p. 04):</strong> Word Mail Merge + Ctrl+F Zero-Bleed &amp; UK-term scan.</td>
+<td style="padding:7.5px 8px 7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#155e75;"><strong>M2 90-Sec Gate (p. 04):</strong> Word Mail Merge + Ctrl+F Zero-Bleed &amp; Irish Statutory Gate.</td>
 <td style="padding:7.5px 0;border-bottom:0.75px solid #d6e8ec;vertical-align:top;color:#1e293b;">Local XSD pre-flight compiler + PPSN-locked <code>docxtpl</code> letter assembly.</td>
 </tr>
 <tr>
@@ -8923,7 +8927,7 @@ h1 {
       <text x="563" y="28" font-size="10.4" font-weight="600" fill="#0f172a">LPP, scrub &amp; Bates Bible</text>
       <text x="563" y="42" font-size="8.3" fill="#475569">Slip-sheets + true PDF burn</text>
       <rect x="522" y="55" width="206" height="14" rx="6" fill="#ffe4ef"/>
-      <text x="625" y="64.5" text-anchor="middle" font-size="7.7" font-weight="500" fill="#6b123b">Revenue s.900 / s.908A privilege safe</text>
+      <text x="625" y="64.5" text-anchor="middle" font-size="7.7" font-weight="500" fill="#6b123b">Revenue s.900 / s.902 privilege safe</text>
 
       <!-- Step 4 -->
       <rect x="764" y="6" width="248" height="70" rx="13" fill="#0f172a"/>
@@ -9048,7 +9052,7 @@ h1 {
           <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#0f172a;">Legal pattern:</span> Withholds privileged files behind Bates placeholder slip-sheets, outputs metadata-only Privilege Logs, and scrubs hidden layers before production.
         </div>
         <div style="font-size:8.4px;line-height:1.42;color:#0f172a;">
-          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#155e75;">Tax practice:</span> Enforce Irish LPP on Revenue s.900 / s.908A notices (Smurfit Paribas Bank Ltd v AAB Export Finance Ltd [1990] 1 IR 469): non-lawyer compliance work is producible; protect solicitor/counsel advice &amp; Part 40A TAC litigation files.
+          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#155e75;">Tax practice:</span> Enforce Irish LPP on Revenue s.900 / s.902 notices (Smurfit Paribas Bank Ltd v AAB Export Finance Ltd [1990] 1 IR 469): non-lawyer compliance work is producible; protect solicitor/counsel advice &amp; Part 40A TAC litigation files.
         </div>
         <div style="background:#f8fafc;border-left:2.5px solid #ff7eb6;border-radius:0 8px 8px 0;padding:4.5px 7.5px;font-size:7.9px;line-height:1.38;color:#334155;">
           <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#0f172a;">Monday move:</span> Pair Bates slip-sheets with PyMuPDF apply_redactions() + doc.scrub() so zero PPSNs or hidden comments ever leak.
@@ -9258,7 +9262,7 @@ Final Revenue PDF / clean filing:
         <div style="font-family:'DM Sans',sans-serif;font-size:10.8px;font-weight:600;color:#0f172a;line-height:1.22;">Bates slip-sheets &amp; non-waiving log</div>
         <div style="font-size:8.3px;line-height:1.42;color:#475569;">Deleting a privileged solicitor email breaks Bates numbering; over-describing it waives LPP. Insert a slip-sheet and log metadata only.</div>
         <div style="background:#f8fafc;border-left:2.5px solid #ff7eb6;border-radius:0 7px 7px 0;padding:3.5px 7px;font-size:7.6px;color:#334155;line-height:1.34;">
-          <strong style="color:#0f172a;">Best for:</strong> Revenue s.900 / s.908A &amp; Part 40A TAC appeals
+          <strong style="color:#0f172a;">Best for:</strong> Revenue s.900 / s.902 &amp; Part 40A TAC appeals
         </div>
       </div>
       <div class="copy-snippet" data-copy="REV_000042 — Withheld: Legal Advice Privilege (Confidential solicitor/counsel communication re statutory interpretation).
@@ -9370,7 +9374,7 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
       <!-- Lane C: Revenue Level 2 / 3 Intervention -->
       <rect x="2" y="110" width="164" height="34" rx="10" fill="#ffe4ef" stroke="#ff7eb6" stroke-width="1"/>
       <text x="12" y="125" font-size="9.2" font-weight="600" fill="#6b123b">C · Revenue Level 2 / 3</text>
-      <text x="12" y="137.5" font-size="7.6" fill="#9d1c58">Code of Practice · s.900 / s.908A</text>
+      <text x="12" y="137.5" font-size="7.6" fill="#9d1c58">Code of Practice · s.900 / s.902</text>
       <rect x="176" y="110" width="198" height="34" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="186" y="125" font-size="8.4" font-weight="600" fill="#0f172a">Day 1–3 Bates chronology</text>
       <text x="186" y="137" font-size="7.4" fill="#475569">L1-01 + H4 · Quantify ahead of Day 21</text>
@@ -9402,7 +9406,7 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
           <strong style="color:#155e75;">Irish stakes:</strong> Buyer inherits open 4-year Revenue windows (TCA 1997 s.959AA), historic CT1/VAT3/PAYE liabilities &amp; 1% Share Stamp Duty.
         </div>
         <div style="font-size:8.4px;line-height:1.46;color:#334155;display:flex;flex-direction:column;gap:5.5px;">
-          <div><strong style="color:#155e75;">✓</strong> Load 4 yrs CT1, VAT3, PAYE &amp; s.766 R&amp;D files into Vault Review Table (<code>L1-01</code>).</div>
+          <div><strong style="color:#155e75;">✓</strong> Load 4 yrs CT1, VAT3, PAYE &amp; s.766/s.766C R&amp;D files into Vault Review Table (<code>L1-01</code>).</div>
           <div><strong style="color:#155e75;">✓</strong> Score Seller Tax Deed vs. 3-tier Buyer playbook (<code>L1-02</code> + <code>H5</code>) for 5-yr s.959AA claim window &amp; dispute conduct.</div>
           <div><strong style="color:#155e75;">✓</strong> Run v5-vs-v1 blackline (<code>H1</code>), wildcard defined-term audit (<code>H2</code>) &amp; lock Track Changes outbound (<code>H6</code>).</div>
           <div><strong style="color:#155e75;">✓</strong> Extract Completion Date (DD/MM/YYYY) claim notice cut-offs into SharePoint alerts (<code>H8</code>).</div>
@@ -9426,7 +9430,7 @@ Log: Bates | Date (DD/MM/YYYY) | From Role |
         </div>
         <div style="font-size:8.4px;line-height:1.46;color:#334155;display:flex;flex-direction:column;gap:5.5px;">
           <div><strong style="color:#0f172a;">✓</strong> Diff Asset Transfer Deed, Share-for-Share &amp; Board Minutes vs. Step Plan (<code>L1-03</code>) — zero accidental cash boot.</div>
-          <div><strong style="color:#0f172a;">✓</strong> Verify TCA s.586/s.615/s.626B, SDCA s.79/80, VATCA TOGC (s.20(2)(c)) &amp; Revenue TDMs (<code>L1-06</code>).</div>
+          <div><strong style="color:#0f172a;">✓</strong> Verify TCA s.586/s.615/s.626B, SDCA s.79/80, VATCA TOGC (s.20(2)(c) &amp; s.26(2)) &amp; Revenue TDMs (<code>L1-06</code>).</div>
           <div><strong style="color:#0f172a;">✓</strong> Compile metadata-scrubbed, Bates-stamped Defence E-Bible (<code>REORG_000001</code>) with CRO &amp; ROS certs (<code>L1-04</code>).</div>
           <div><strong style="color:#0f172a;">✓</strong> Wire 2-yr Stamp Duty, 12-mo s.626B &amp; 10-yr s.623 de-grouping guardrails (<code>H8</code>).</div>
         </div>

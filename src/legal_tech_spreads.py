@@ -86,7 +86,7 @@ def _spread_l1(total_pages: int = 70) -> str:
             "title": "LPP logs & forensic PDF scrub",
             "origin": "Relativity · Purview",
             "legal": "Withholds privileged files behind Bates placeholder slip-sheets, outputs metadata-only Privilege Logs, and scrubs hidden layers before production.",
-            "irish": "Enforce Irish LPP on Revenue s.900 / s.908A notices (Smurfit Paribas Bank Ltd v AAB Export Finance Ltd [1990] 1 IR 469): non-lawyer compliance work is producible; protect solicitor/counsel advice & Part 40A TAC litigation files.",
+            "irish": "Enforce Irish LPP on Revenue s.900 / s.902 notices (Smurfit Paribas Bank Ltd v AAB Export Finance Ltd [1990] 1 IR 469): non-lawyer compliance work is producible; protect solicitor/counsel advice & Part 40A TAC litigation files.",
             "move": "Pair Bates slip-sheets with PyMuPDF apply_redactions() + doc.scrub() so zero PPSNs or hidden comments ever leak.",
             "stack": "Purview · PyMuPDF scrub()",
             "pairs": "M1 Airlock",
@@ -188,7 +188,7 @@ def _spread_l1(total_pages: int = 70) -> str:
       <text x="563" y="28" font-size="10.4" font-weight="600" fill="#0f172a">LPP, scrub &amp; Bates Bible</text>
       <text x="563" y="42" font-size="8.3" fill="#475569">Slip-sheets + true PDF burn</text>
       <rect x="522" y="55" width="206" height="14" rx="6" fill="#ffe4ef"/>
-      <text x="625" y="64.5" text-anchor="middle" font-size="7.7" font-weight="500" fill="#6b123b">Revenue s.900 / s.908A privilege safe</text>
+      <text x="625" y="64.5" text-anchor="middle" font-size="7.7" font-weight="500" fill="#6b123b">Revenue s.900 / s.902 privilege safe</text>
 
       <!-- Step 4 -->
       <rect x="764" y="6" width="248" height="70" rx="13" fill="#0f172a"/>
@@ -283,7 +283,7 @@ def _spread_l2(total_pages: int = 70) -> str:
             "tag": "LPP · eDiscovery",
             "title": "Bates slip-sheets & non-waiving log",
             "why": "Deleting a privileged solicitor email breaks Bates numbering; over-describing it waives LPP. Insert a slip-sheet and log metadata only.",
-            "use_case": "Revenue s.900 / s.908A & Part 40A TAC appeals",
+            "use_case": "Revenue s.900 / s.902 & Part 40A TAC appeals",
             "label": "Slip-sheet & log schema (click to copy)",
             "snippet": "REV_000042 — Withheld: Legal Advice Privilege (Confidential solicitor/counsel communication re statutory interpretation).\n\nLog: Bates | Date (DD/MM/YYYY) | From Role |\n  To Role | Basis (LAP/Litigation) | Safe Desc",
             "dark": True,
@@ -434,7 +434,7 @@ def _spread_l3(total_pages: int = 70) -> str:
       <!-- Lane C: Revenue Level 2 / 3 Intervention -->
       <rect x="2" y="110" width="164" height="34" rx="10" fill="#ffe4ef" stroke="#ff7eb6" stroke-width="1"/>
       <text x="12" y="125" font-size="9.2" font-weight="600" fill="#6b123b">C · Revenue Level 2 / 3</text>
-      <text x="12" y="137.5" font-size="7.6" fill="#9d1c58">Code of Practice · s.900 / s.908A</text>
+      <text x="12" y="137.5" font-size="7.6" fill="#9d1c58">Code of Practice · s.900 / s.902</text>
       <rect x="176" y="110" width="198" height="34" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="186" y="125" font-size="8.4" font-weight="600" fill="#0f172a">Day 1–3 Bates chronology</text>
       <text x="186" y="137" font-size="7.4" fill="#475569">L1-01 + H4 · Quantify ahead of Day 21</text>
@@ -466,7 +466,7 @@ def _spread_l3(total_pages: int = 70) -> str:
           <strong style="color:#155e75;">Irish stakes:</strong> Buyer inherits open 4-year Revenue windows (TCA 1997 s.959AA), historic CT1/VAT3/PAYE liabilities &amp; 1% Share Stamp Duty.
         </div>
         <div style="font-size:8.4px;line-height:1.46;color:#334155;display:flex;flex-direction:column;gap:5.5px;">
-          <div><strong style="color:#155e75;">✓</strong> Load 4 yrs CT1, VAT3, PAYE &amp; s.766 R&amp;D files into Vault Review Table (<code>L1-01</code>).</div>
+          <div><strong style="color:#155e75;">✓</strong> Load 4 yrs CT1, VAT3, PAYE &amp; s.766/s.766C R&amp;D files into Vault Review Table (<code>L1-01</code>).</div>
           <div><strong style="color:#155e75;">✓</strong> Score Seller Tax Deed vs. 3-tier Buyer playbook (<code>L1-02</code> + <code>H5</code>) for 5-yr s.959AA claim window &amp; dispute conduct.</div>
           <div><strong style="color:#155e75;">✓</strong> Run v5-vs-v1 blackline (<code>H1</code>), wildcard defined-term audit (<code>H2</code>) &amp; lock Track Changes outbound (<code>H6</code>).</div>
           <div><strong style="color:#155e75;">✓</strong> Extract Completion Date (DD/MM/YYYY) claim notice cut-offs into SharePoint alerts (<code>H8</code>).</div>
@@ -490,7 +490,7 @@ def _spread_l3(total_pages: int = 70) -> str:
         </div>
         <div style="font-size:8.4px;line-height:1.46;color:#334155;display:flex;flex-direction:column;gap:5.5px;">
           <div><strong style="color:#0f172a;">✓</strong> Diff Asset Transfer Deed, Share-for-Share &amp; Board Minutes vs. Step Plan (<code>L1-03</code>) — zero accidental cash boot.</div>
-          <div><strong style="color:#0f172a;">✓</strong> Verify TCA s.586/s.615/s.626B, SDCA s.79/80, VATCA TOGC (s.20(2)(c)) &amp; Revenue TDMs (<code>L1-06</code>).</div>
+          <div><strong style="color:#0f172a;">✓</strong> Verify TCA s.586/s.615/s.626B, SDCA s.79/80, VATCA TOGC (s.20(2)(c) &amp; s.26(2)) &amp; Revenue TDMs (<code>L1-06</code>).</div>
           <div><strong style="color:#0f172a;">✓</strong> Compile metadata-scrubbed, Bates-stamped Defence E-Bible (<code>REORG_000001</code>) with CRO &amp; ROS certs (<code>L1-04</code>).</div>
           <div><strong style="color:#0f172a;">✓</strong> Wire 2-yr Stamp Duty, 12-mo s.626B &amp; 10-yr s.623 de-grouping guardrails (<code>H8</code>).</div>
         </div>
