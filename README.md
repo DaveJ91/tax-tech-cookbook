@@ -18,9 +18,9 @@
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Practitioner Field Guide, v4.7) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v4.8 · C05 Flat Tonal M3 Slab) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
 
-Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** tonal Bento & refined glassmorphism visual system (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush on crisp `#f8fafc` slate-white spreads), every spread fits cleanly on a single A4 landscape page—equally readable in the browser, in print, or pinned beside a desk monitor.
+Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** palette (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush) and **C05 Flat Tonal M3 Slabs** (`6px` tight radius, zero outline borders, zero drop-shadow clutter, pure flat tonal surface stepping on crisp `#ffffff` paper), every spread fits cleanly on a single A4 landscape page—equally razor-sharp in the browser, in the pure-vector PDF, or pinned beside a desk monitor.
 
 Technical recipes use verified **Irish statutory examples**—including Revenue Commissioners Level 2/3 compliance interventions, ROS XML schemas, TCA 1997, VATCA 2010, SDCA 1999, Form 11, CT1, VAT3/RTD, and `DD/MM/YYYY` date conventions.
 
@@ -44,7 +44,7 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ## Interactive Web App Features
 
-- **Editorial Craft & Material Design 3 Chrome:** Every spread uses one of 5 original non-SaaS editorial compositions (open hairline columns, full-bleed Midnight Navy splits, frameless Tufte blueprints, oversized poster-stat spreads, and zero-insert sculptural Bento—zero consecutive repeats), framed inside frosted translucent chrome (`1024px`, `1280px`, `1440px+`).
+- **C05 Flat Tonal M3 Slab & Editorial Craft:** Every spread uses tight `6px` flat tonal Material 3 slabs (zero borders, zero drop-shadow clutter, zero nested inserts) across 5 original non-repeating editorial compositions (open hairline columns, full-bleed Midnight Navy splits, frameless Tufte blueprints, oversized poster-stat spreads, and sculptural tonal Bento), harmonized with crisp `6px–8px` web app chrome (`1024px`, `1280px`, `1440px+`).
 - **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 71 spreads.
 - **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 71*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
 - **Cinematic Page-Turn Transitions & Animated SVGs:** Choose between **3D Folio** (perspective book-page turn with moving fold-shadow, specular light sweep & arrow-hover edge peek), **Editorial Wipe** (glowing Aqua curtain reveal), and **Depth Deck** (card-stack peel), with touch/trackpad swipe, 83 animated inline SVG diagrams, a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
@@ -57,9 +57,10 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ```text
 .
-├── index.html                 # Standalone interactive Material 3 web app (71 spreads)
-├── tax-tech-cookbook-m3.pdf   # Full 71-page A4 landscape print & offline PDF
+├── index.html                 # Standalone interactive Material 3 web app (71 spreads, v4.8 C05)
+├── tax-tech-cookbook-m3.pdf   # Full 71-page A4 landscape pure-vector print & offline PDF
 ├── print-edition.html         # Print-ready A4 landscape HTML source
+├── variants.html              # Interactive 20-variant Card & Border-Radius Lab (C01–C20)
 ├── src/
 │   └── legal_tech_spreads.py  # Appendix H (L1–L3 & PY) spread definitions
 ├── .nojekyll                  # Serves static assets cleanly on GitHub Pages
