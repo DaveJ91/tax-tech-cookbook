@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Appendix H — Legal Tech Cross-Over, Micro-Tricks & Why Python (Spreads L1, L2, L3, PY · Pages 68–71)
-The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · C05 Flat Tonal M3 Slab Edition (v4.8)
+The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · C05 Flat Tonal M3 Slab Edition (v5.0)
 
 Author: David O'Meara — Tax Tech Solution Designer
 Palette:
@@ -526,15 +526,15 @@ def _spread_l3(total_pages: int = 70) -> str:
       <rect x="176" y="30" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="186" y="45" font-size="8.4" font-weight="600" fill="#0f172a">Vault CT1 / VAT3 / R&amp;D matrix</text>
       <text x="186" y="57" font-size="7.4" fill="#475569">L1-01 · Loss pools (s.396A/B)</text>
-      <path d="M374 47 L386 47" stroke="#155e75" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:60ms;" d="M374 47 L386 47" stroke="#155e75" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="386" y="30" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="396" y="45" font-size="8.4" font-weight="600" fill="#0f172a">3-tier Buyer playbook + H5</text>
       <text x="396" y="57" font-size="7.4" fill="#475569">L1-02 · Caps, basket &amp; 5-yr window</text>
-      <path d="M584 47 L596 47" stroke="#155e75" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:150ms;" d="M584 47 L596 47" stroke="#155e75" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="596" y="30" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="606" y="45" font-size="8.4" font-weight="600" fill="#0f172a">v5 vs. v1 blackline + H6 lock</text>
       <text x="606" y="57" font-size="7.4" fill="#475569">L1-03 + H1/H2 · Defined terms</text>
-      <path d="M794 47 L806 47" stroke="#155e75" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:240ms;" d="M794 47 L806 47" stroke="#155e75" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="806" y="30" width="206" height="34" rx="5" fill="#e2f4f3"/>
       <text x="816" y="45" font-size="8.4" font-weight="600" fill="#155e75">Post-closing claim radar (H8)</text>
       <text x="816" y="57" font-size="7.4" fill="#334155">L1-06 · 60/30d notice alerts</text>
@@ -546,15 +546,15 @@ def _spread_l3(total_pages: int = 70) -> str:
       <rect x="176" y="70" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="186" y="85" font-size="8.4" font-weight="600" fill="#0f172a">Step-plan vs. draft deeds diff</text>
       <text x="186" y="97" font-size="7.4" fill="#475569">L1-03 · Sequence, cash boot, dates</text>
-      <path d="M374 87 L386 87" stroke="#0f172a" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:110ms;" d="M374 87 L386 87" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="386" y="70" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="396" y="85" font-size="8.4" font-weight="600" fill="#0f172a">TDM &amp; bona fide cite audit</text>
       <text x="396" y="97" font-size="7.4" fill="#475569">L1-06 · VATCA TOGC &amp; clearances</text>
-      <path d="M584 87 L596 87" stroke="#0f172a" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:200ms;" d="M584 87 L596 87" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="596" y="70" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="606" y="85" font-size="8.4" font-weight="600" fill="#0f172a">Bates closing defence E-Bible</text>
       <text x="606" y="97" font-size="7.4" fill="#475569">L1-04 · REORG_000001 + CRO/ROS</text>
-      <path d="M794 87 L806 87" stroke="#0f172a" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:290ms;" d="M794 87 L806 87" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="806" y="70" width="206" height="34" rx="5" fill="#eef3f8"/>
       <text x="816" y="85" font-size="8.4" font-weight="600" fill="#0f172a">Clawback guardrail locks (H8)</text>
       <text x="816" y="97" font-size="7.4" fill="#475569">2-yr s.79/80 · 12-mo s.626B · 10-yr s.623</text>
@@ -566,15 +566,15 @@ def _spread_l3(total_pages: int = 70) -> str:
       <rect x="176" y="110" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="186" y="125" font-size="8.4" font-weight="600" fill="#0f172a">Day 1–3 Bates chronology</text>
       <text x="186" y="137" font-size="7.4" fill="#475569">L1-01 + H4 · Quantify ahead of Day 21</text>
-      <path d="M374 127 L386 127" stroke="#b82568" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:160ms;" d="M374 127 L386 127" stroke="#b82568" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="386" y="110" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="396" y="125" font-size="8.4" font-weight="600" fill="#0f172a">LPP slip-sheets &amp; safe log</text>
       <text x="396" y="137" font-size="7.4" fill="#475569">L1-05 + H7 · Separate TAC appeal files</text>
-      <path d="M584 127 L596 127" stroke="#b82568" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:250ms;" d="M584 127 L596 127" stroke="#b82568" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="596" y="110" width="198" height="34" rx="5" fill="#ffffff"/>
       <text x="606" y="125" font-size="8.4" font-weight="600" fill="#0f172a">True PDF burn + metadata scrub</text>
       <text x="606" y="137" font-size="7.4" fill="#475569">H3 + H6 · Zero fake redactions / PPSNs</text>
-      <path d="M794 127 L806 127" stroke="#b82568" stroke-width="1.6"/>
+      <path class="ink-draw" pathLength="1" style="--ink-d:340ms;" d="M794 127 L806 127" stroke="#b82568" stroke-width="1.8" stroke-linecap="round"/>
       <rect x="806" y="110" width="206" height="34" rx="5" fill="#fcebf3"/>
       <text x="816" y="125" font-size="8.4" font-weight="600" fill="#9d1c58">Day 21/28 disclosure binder</text>
       <text x="816" y="137" font-size="7.4" fill="#6b123b">L1-04/06 · ROS / MyEnquiries pack</text>
@@ -661,27 +661,27 @@ def _spread_l3(total_pages: int = 70) -> str:
     </div>
     <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;">
       <div class="l3-clock-bento" style="padding:2px 10px 2px 0;border-right:1px solid rgba(255,255,255,0.14);">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#ff7eb6;">21 / 28 days</div>
+        <div style="display:flex;align-items:center;gap:5px;font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#ff7eb6;"><span class="l3-clock-dot" style="background:#ff7eb6;--clk-d:0s;"></span>21 / 28 days</div>
         <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">Revenue Level 2</div>
         <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">Notice of Intention (+60d) &amp; Prompted Disclosure</div>
       </div>
       <div class="l3-clock-bento" style="padding:2px 10px;border-right:1px solid rgba(255,255,255,0.14);">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;">12 months</div>
+        <div style="display:flex;align-items:center;gap:5px;font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;"><span class="l3-clock-dot" style="background:#34d5d0;--clk-d:0.55s;"></span>12 months</div>
         <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.626B</div>
         <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">≥5% holding &amp; trading test before exit</div>
       </div>
       <div class="l3-clock-bento" style="padding:2px 10px;border-right:1px solid rgba(255,255,255,0.14);">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;">2 years</div>
+        <div style="display:flex;align-items:center;gap:5px;font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;"><span class="l3-clock-dot" style="background:#34d5d0;--clk-d:1.1s;"></span>2 years</div>
         <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">SDCA 1999 s.79/80</div>
         <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">Stamp Duty association clawback guardrail</div>
       </div>
       <div class="l3-clock-bento" style="padding:2px 10px;border-right:1px solid rgba(255,255,255,0.14);">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#ff7eb6;">4 yrs (+1 yr)</div>
+        <div style="display:flex;align-items:center;gap:5px;font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#ff7eb6;"><span class="l3-clock-dot" style="background:#ff7eb6;--clk-d:1.65s;"></span>4 yrs (+1 yr)</div>
         <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.959AA</div>
         <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">Set SPA Tax Deed claim period to 5 years</div>
       </div>
       <div class="l3-clock-bento" style="padding:2px 0 2px 10px;">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;">10 years</div>
+        <div style="display:flex;align-items:center;gap:5px;font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;"><span class="l3-clock-dot" style="background:#34d5d0;--clk-d:2.2s;"></span>10 years</div>
         <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.623</div>
         <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">CGT de-grouping exit lock on asset sub</div>
       </div>

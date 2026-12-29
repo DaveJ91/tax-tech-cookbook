@@ -18,7 +18,7 @@
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Practitioner Field Guide, v4.8 · C05 Flat Tonal M3 Slab) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v5.0 · C05 Flat Tonal M3 Slab) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
 
 Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** palette (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush) and **C05 Flat Tonal M3 Slabs** (`6px` tight radius, zero outline borders, zero drop-shadow clutter, pure flat tonal surface stepping on crisp `#ffffff` paper), every spread fits cleanly on a single A4 landscape page—equally razor-sharp in the browser, in the pure-vector PDF, or pinned beside a desk monitor.
 
@@ -46,8 +46,11 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 - **C05 Flat Tonal M3 Slab & Editorial Craft:** Every spread uses tight `6px` flat tonal Material 3 slabs (zero borders, zero drop-shadow clutter, zero nested inserts) across 5 original non-repeating editorial compositions (open hairline columns, full-bleed Midnight Navy splits, frameless Tufte blueprints, oversized poster-stat spreads, and sculptural tonal Bento), harmonized with crisp `6px–8px` web app chrome (`1024px`, `1280px`, `1440px+`).
 - **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 71 spreads.
-- **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 71*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
-- **Cinematic Page-Turn Transitions & Animated SVGs:** Choose between **3D Folio** (perspective book-page turn with moving fold-shadow, specular light sweep & arrow-hover edge peek), **Editorial Wipe** (glowing Aqua curtain reveal), and **Depth Deck** (card-stack peel), with touch/trackpad swipe, 83 animated inline SVG diagrams, a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
+- **Command Palette (`Cmd+K` / `Ctrl+K`) & Irish Statute Jump Index:** Instant keyboard-first launcher indexing all 71 spreads, 26 Irish statutory jump anchors (`TCA 1997 s.615`, `s.626B`, `s.766C`, `s.440`, `s.411`, `s.284`, `s.959AA`, `s.900/s.902`, `VATCA 2010 s.60`, `s.59(2)(d)`, `s.97`, `SDCA 1999 s.79/s.80`, `Level 2`, `Smurfit Paribas`, `Harvey Sandbox`, `Alteryx`), and instant actions.
+- **Zero-Chrome Keynote Present Mode (`P`) & Laser Pointer (`L`):** Full-viewport Midnight Navy theater stage with auto-hiding HUD controls and an optional 60fps Aqua/Rose Laser Pointer halo for partner demos and team workshops.
+- **Hover Filmstrip Scrubber & Reading Progress:** Scrub across 9 chapter boundary ticks with a live floating `#0f172a` spread preview card, visited-spread Aqua dots, and persistent `Read: N / 71` progress tracking.
+- **Explorable Interactive Illustrations:** Progressive-enhanced interactive widgets right inside flagship spreads—**Cover** axonometric blueprint + `tabular-nums` odometer KPIs, **`M1`** kinetic Aqua Airlock scanner beam (`Scrub live / Show raw`), **`S4`** draggable Before/After curtain slider, **`X6`** clickable decision-path flowchart highlighter, **`14`** living concentric statutory radar dial + VAT/CT threshold scrubber, and **`L3`** `pathLength="1"` ink-draw swimlanes (all rendering as razor-sharp static vectors in PDF print).
+- **Cinematic Page-Turn Transitions & M3 Expressive Springs:** True CSS `linear()` spring physics powering **3D Folio** (perspective book-page turn with moving fold-shadow, specular light sweep & arrow-hover edge peek), **Editorial Wipe** (glowing Aqua curtain reveal), and **Depth Deck** (card-stack peel), plus touch/trackpad swipe, 83+ animated inline SVGs, a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
 - **Click-to-Copy Snippets:** Click any prompt, formula, Power Query snippet, or Python/Alteryx/Excel `=PY()` code block to copy directly to your clipboard.
 - **Direct PDF Download:** One-click access to the verified 71-page A4 landscape PDF from the Top App Bar.
 
@@ -57,7 +60,7 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ```text
 .
-├── index.html                 # Standalone interactive Material 3 web app (71 spreads, v4.8 C05)
+├── index.html                 # Standalone interactive Material 3 web app (71 spreads, v5.0 C05)
 ├── tax-tech-cookbook-m3.pdf   # Full 71-page A4 landscape pure-vector print & offline PDF
 ├── print-edition.html         # Print-ready A4 landscape HTML source
 ├── variants.html              # Interactive 20-variant Card & Border-Radius Lab (C01–C20)
