@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Appendix H — Legal Tech Cross-Over & Micro-Tricks (Spreads L1, L2, L3 · Pages 68–70)
-The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · Tonal Bento Glass Edition (v4.4)
+Appendix H — Legal Tech Cross-Over, Micro-Tricks & Why Python (Spreads L1, L2, L3, PY · Pages 68–71)
+The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · Tonal Bento Glass Edition (v4.5)
 
 Author: David O'Meara — Tax Tech Solution Designer
 Palette:
@@ -709,12 +709,248 @@ def _spread_l3(total_pages: int = 70) -> str:
 """
 
 
-def build_legal_tech_spreads(total_pages: int = 70) -> str:
-    """Return HTML for Appendix H spreads L1 (p.68), L2 (p.69), and L3 (p.70)."""
+def _spread_py(total_pages: int = 71) -> str:
+    runtimes = [
+        {
+            "num": "01",
+            "tone": "teal",
+            "title": "Harvey (Built-in Python Sandbox)",
+            "badge": "Zero IT install",
+            "desc": "Harvey includes a secure Python sandbox that executes code directly on uploaded scrubbed CSVs, ledgers & PDFs — combining LLM legal/tax reasoning with deterministic Python math.",
+            "label": "Harvey sandbox prompt (click to copy)",
+            "snippet": "Run Python in your sandbox on this scrubbed VAT ledger: group by VATCA 2010 rate (23%/13.5%/9%/0%), isolate s.60 blocked hospitality, tie out T1/T2/T3 to €0.00, export Excel.",
+        },
+        {
+            "num": "02",
+            "tone": "glass",
+            "title": "Microsoft Excel (=PY() in M365)",
+            "badge": "Native .xlsx",
+            "desc": "Run native Python (pandas, numpy, matplotlib) directly inside Excel cells with zero local install — your workpaper stays 100% inside the team's workbook for partner review.",
+            "label": "Excel =PY() cell formula (click to copy)",
+            "snippet": 'df = xl("tbl_VAT[#All]", headers=True)\ndf.groupby("Rate")["VAT_EUR"].sum().round(2)',
+        },
+        {
+            "num": "03",
+            "tone": "blush",
+            "title": "Alteryx Designer (Python Tool)",
+            "badge": "Canvas node",
+            "desc": "Drop the native Python Tool into an Alteryx workflow whenever standard tools hit a ceiling — PDF Bates parsing, Irish Mod-23 PPSN validation, or custom ROS XML schema checks.",
+            "label": "Alteryx Python node (click to copy)",
+            "snippet": 'df = Alteryx.read("#1")\ndf["PPSN_OK"] = df["PPSN"].map(ppsn_mod23_ok)\nAlteryx.write(df, 1)',
+        },
+        {
+            "num": "04",
+            "tone": "slate",
+            "title": "Local / Cloud Python (Batch & CI)",
+            "badge": "Full scale",
+            "desc": "Graduate repeatable monthly builds to local or cloud Python for 100+ PDF Bates closing E-Bibles (PyMuPDF), true redaction doc.scrub() burns, and automated pytest regression packs.",
+            "label": "Batch & Golden Test CLI (click to copy)",
+            "snippet": "pytest tests/golden_ugly_pack.py -v\npython3 -m tax_starter.bates_bible --scrub --in ./pack/",
+        },
+    ]
+
+    runtime_cards = []
+    for r in runtimes:
+        tone = r["tone"]
+        if tone == "teal":
+            cls = "m3-bento m3-bento-teal"
+            card_st = (
+                "background:linear-gradient(155deg,rgba(210,244,242,0.56) 0%,rgba(255,255,255,0.88) 65%);"
+                "border:1px solid rgba(21,94,117,0.16);"
+                "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(21,94,117,0.16),inset 0 1px 0 rgba(255,255,255,0.92);"
+            )
+            num_st = "background:#155e75;color:#ffffff;"
+            badge_st = "background:rgba(255,255,255,0.82);color:#0b3948;border:1px solid rgba(21,94,117,0.16);"
+            code_st = "background:#0f172a;color:#e2e8f0;border:1px solid #1e293b;"
+            lbl_col = "#34d5d0"
+        elif tone == "blush":
+            cls = "m3-bento m3-bento-blush"
+            card_st = (
+                "background:linear-gradient(155deg,rgba(255,228,239,0.58) 0%,rgba(255,255,255,0.88) 65%);"
+                "border:1px solid rgba(184,37,104,0.18);"
+                "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(184,37,104,0.14),inset 0 1px 0 rgba(255,255,255,0.92);"
+            )
+            num_st = "background:#ffe4ef;color:#6b123b;border:1px solid rgba(184,37,104,0.28);"
+            badge_st = "background:rgba(255,255,255,0.82);color:#6b123b;border:1px solid rgba(184,37,104,0.16);"
+            code_st = "background:#0f172a;color:#e2e8f0;border:1px solid #1e293b;"
+            lbl_col = "#ff7eb6"
+        elif tone == "slate":
+            cls = "m3-bento m3-bento-slate"
+            card_st = (
+                "background:linear-gradient(155deg,rgba(241,245,249,0.92) 0%,rgba(255,255,255,0.86) 100%);"
+                "border:1px solid rgba(15,23,42,0.09);"
+                "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(15,23,42,0.10),inset 0 1px 0 rgba(255,255,255,0.92);"
+            )
+            num_st = "background:#0f172a;color:#34d5d0;"
+            badge_st = "background:rgba(255,255,255,0.86);color:#334155;border:1px solid rgba(15,23,42,0.09);"
+            code_st = "background:rgba(255,255,255,0.88);color:#0f172a;border:1px solid rgba(15,23,42,0.10);"
+            lbl_col = "#155e75"
+        else:
+            cls = "m3-bento m3-bento-glass"
+            card_st = (
+                "background:rgba(255,255,255,0.88);"
+                "border:1px solid rgba(15,23,42,0.09);"
+                "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(15,23,42,0.11),inset 0 1px 0 rgba(255,255,255,0.94);"
+            )
+            num_st = "background:#0f172a;color:#34d5d0;"
+            badge_st = "background:rgba(241,245,249,0.9);color:#334155;border:1px solid rgba(15,23,42,0.08);"
+            code_st = "background:rgba(241,245,249,0.88);color:#0f172a;border:1px solid rgba(15,23,42,0.09);"
+            lbl_col = "#155e75"
+
+        runtime_cards.append(
+            f"""
+    <div class="{cls}" style="{card_st}border-radius:16px;padding:10px 11.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;">
+      <div style="display:flex;flex-direction:column;gap:4.5px;min-width:0;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0;">
+          <div style="display:flex;align-items:center;gap:6.5px;min-width:0;flex:1;">
+            <span style="width:22px;height:22px;border-radius:8px;{num_st}display:inline-flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-size:9.4px;font-weight:600;flex-shrink:0;">{r['num']}</span>
+            <span style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#0f172a;line-height:1.18;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{_esc(r['title'])}</span>
+          </div>
+          <span style="font-family:'DM Sans',sans-serif;font-size:7.2px;font-weight:600;{badge_st}border-radius:7px;padding:1.5px 6px;white-space:nowrap;flex-shrink:0;">{_esc(r['badge'])}</span>
+        </div>
+        <div style="font-size:8.1px;line-height:1.42;color:#334155;">{_esc(r['desc'])}</div>
+      </div>
+      <div class="copy-snippet" data-copy="{_esc(r['snippet'])}" style="{code_st}border-radius:11px;padding:7px 8.5px;display:flex;flex-direction:column;gap:3px;">
+        <div style="font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;color:{lbl_col};">{_esc(r['label'])}</div>
+        <pre style="font-family:'Roboto Mono',monospace;font-size:7.2px;line-height:1.4;white-space:pre-wrap;word-break:break-word;margin:0;color:inherit;">{_esc(r['snippet'])}</pre>
+      </div>
+    </div>"""
+        )
+
+    return f"""
+<div class="page">
+  <div class="top-bar">
+    <span>The Tax Tech Cookbook · Practitioner Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-rev">Reviewer</span><span class="track tr-bld">Builder</span></span></span>
+    <div><span class="ch">Appendix H · Why Python in tax</span><span class="pg">71 / {total_pages}</span></div>
+  </div>
+
+  <div class="hero" style="grid-template-columns:52px 1.38fr 0.94fr;margin-bottom:8px;">
+    <div class="pat-num">PY</div>
+    <div>
+      <div class="kicker">One 20-Line Skill · Runs Natively Inside Harvey Sandbox, Excel =PY(), Alteryx &amp; Local Python</div>
+      <h1>Why Python for Irish Tax: Harvey, Alteryx &amp; Excel</h1>
+    </div>
+    <p class="deck">Advisers don't need to be engineers. LLMs draft the 20-line script, and Python runs Irish VAT3, CT1, and Form 11 math deterministically inside the tools your team already owns.</p>
+  </div>
+
+  <!-- Animated Frosted Glass Hub-and-Spokes SVG: One Python Skill -> 4 Tax Runtimes -->
+  <div class="m3-bento m3-bento-glass" style="background:rgba(255,255,255,0.74);border:1px solid rgba(15,23,42,0.08);box-shadow:0 1px 2px rgba(15,23,42,0.04),0 8px 20px -10px rgba(15,23,42,0.09),inset 0 1px 0 rgba(255,255,255,0.92);border-radius:16px;padding:7px 10px;margin-bottom:9px;">
+    <svg viewBox="0 0 1016 98" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:94px;display:block;font-family:'DM Sans','Roboto',sans-serif;">
+      <!-- Animated Branch Connectors (Hub -> 4 Runtimes) -->
+      <path d="M236 34 C264 34 264 25 296 25" stroke="#155e75" stroke-width="2" stroke-linecap="round"/>
+      <path d="M236 64 C264 64 264 73 296 73" stroke="#b82568" stroke-width="2" stroke-linecap="round"/>
+      <path d="M626 25 L670 25" stroke="#155e75" stroke-width="2" stroke-linecap="round"/>
+      <path d="M626 73 L670 73" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+      <polygon points="296,25 289,21 289,29" fill="#155e75"/>
+      <polygon points="296,73 289,69 289,77" fill="#b82568"/>
+      <polygon points="670,25 663,21 663,29" fill="#155e75"/>
+      <polygon points="670,73 663,69 663,77" fill="#0f172a"/>
+
+      <!-- Central Midnight Navy Python Hub -->
+      <rect x="4" y="8" width="232" height="82" rx="15" fill="#0f172a"/>
+      <rect x="16" y="20" width="36" height="36" rx="11" fill="#1e293b" stroke="#34d5d0" stroke-width="1.2"/>
+      <text x="34" y="42" text-anchor="middle" font-size="11.5" font-weight="600" fill="#34d5d0">PY</text>
+      <text x="62" y="33" font-size="10.8" font-weight="600" fill="#ffffff">One 20-line Python core</text>
+      <text x="62" y="47.5" font-size="8.2" fill="#cbd5e1">pandas · PyMuPDF · pytest</text>
+      <rect x="16" y="65" width="208" height="16" rx="7" fill="#155e75"/>
+      <text x="120" y="75.8" text-anchor="middle" font-size="7.7" font-weight="600" fill="#d2f4f2">Deterministic €0.00 tax math anywhere</text>
+
+      <!-- Runtime 1: Harvey Sandbox -->
+      <rect x="298" y="6" width="328" height="38" rx="12" fill="#ffffff" stroke="#155e75" stroke-width="1.15"/>
+      <rect x="308" y="13" width="24" height="24" rx="8" fill="#155e75"/>
+      <text x="320" y="28.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#ffffff">01</text>
+      <text x="341" y="22.5" font-size="9.6" font-weight="600" fill="#0f172a">Harvey Sandbox</text>
+      <text x="341" y="35" font-size="7.8" fill="#475569">Built-in secure code execution · zero local install</text>
+      <rect x="554" y="16" width="62" height="18" rx="7" fill="#d2f4f2"/>
+      <text x="585" y="27.5" text-anchor="middle" font-size="7.5" font-weight="600" fill="#0b3948">Browser</text>
+
+      <!-- Runtime 2: Excel =PY() -->
+      <rect x="672" y="6" width="340" height="38" rx="12" fill="#ffffff" stroke="#dbe4ee" stroke-width="1.15"/>
+      <rect x="682" y="13" width="24" height="24" rx="8" fill="#0f172a"/>
+      <text x="694" y="28.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#34d5d0">02</text>
+      <text x="715" y="22.5" font-size="9.6" font-weight="600" fill="#0f172a">Microsoft Excel =PY()</text>
+      <text x="715" y="35" font-size="7.8" fill="#475569">Native M365 cells running pandas on live tables</text>
+      <rect x="942" y="16" width="60" height="18" rx="7" fill="#eef2f7"/>
+      <text x="972" y="27.5" text-anchor="middle" font-size="7.5" font-weight="600" fill="#0f172a">.xlsx</text>
+
+      <!-- Runtime 3: Alteryx Python Tool -->
+      <rect x="298" y="54" width="328" height="38" rx="12" fill="#ffffff" stroke="#ff7eb6" stroke-width="1.15"/>
+      <rect x="308" y="61" width="24" height="24" rx="8" fill="#ffe4ef"/>
+      <text x="320" y="76.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#6b123b">03</text>
+      <text x="341" y="70.5" font-size="9.6" font-weight="600" fill="#0f172a">Alteryx Python Tool</text>
+      <text x="341" y="83" font-size="7.8" fill="#475569">Drop-in node inside tax flows · Alteryx.read("#1")</text>
+      <rect x="554" y="64" width="62" height="18" rx="7" fill="#ffe4ef"/>
+      <text x="585" y="75.5" text-anchor="middle" font-size="7.5" font-weight="600" fill="#6b123b">Workflow</text>
+
+      <!-- Runtime 4: Local / Cloud Python -->
+      <rect x="672" y="54" width="340" height="38" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.15"/>
+      <rect x="682" y="61" width="24" height="24" rx="8" fill="#d2f4f2"/>
+      <text x="694" y="76.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#0b3948">04</text>
+      <text x="715" y="70.5" font-size="9.6" font-weight="600" fill="#0f172a">Local / Cloud Python</text>
+      <text x="715" y="83" font-size="7.8" fill="#475569">Batch Bates PDFs, ROS XML pre-flight &amp; pytest</text>
+      <rect x="942" y="64" width="60" height="18" rx="7" fill="#0f172a"/>
+      <text x="972" y="75.5" text-anchor="middle" font-size="7.5" font-weight="600" fill="#34d5d0">Batch</text>
+    </svg>
+  </div>
+
+  <!-- Asymmetric Bento Grid: Left Full-Height Navy Anchor + Right 2x2 Tonal Runtime Cards -->
+  <div style="display:grid;grid-template-columns:minmax(0,0.92fr) minmax(0,1.04fr) minmax(0,1.04fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;flex:1;min-height:0;min-width:0;">
+    <!-- Midnight Navy Anchor Hero Bento (spans 2 rows) -->
+    <div class="m3-bento m3-bento-navy" style="grid-row:span 2;background:linear-gradient(155deg,#0f172a 0%,#16243d 100%);border:1px solid rgba(52,213,208,0.24);box-shadow:0 2px 6px rgba(15,23,42,0.12),0 14px 30px -12px rgba(15,23,42,0.34),inset 0 1px 0 rgba(255,255,255,0.14);border-radius:16px;padding:11px 12px;display:flex;flex-direction:column;justify-content:space-between;gap:7px;color:#f8fafc;min-width:0;min-height:0;">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+          <span style="font-family:'DM Sans',sans-serif;font-size:11.2px;font-weight:600;color:#ffffff;">Why Python beats manual Excel &amp; raw LLMs</span>
+        </div>
+        <div style="font-size:8px;line-height:1.4;color:#cbd5e1;margin-bottom:8px;">Four structural advantages for Irish VAT3, CT1, Form 11 &amp; Revenue compliance work:</div>
+
+        <div style="display:flex;flex-direction:column;gap:6.5px;">
+          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(52,213,208,0.20);border-radius:11px;padding:6.5px 8.5px;">
+            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#34d5d0;margin-bottom:2px;">1 · Zero LLM arithmetic drift</div>
+            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Deterministic <code>ROUND(…,2)</code> math wall for VAT3 T1/T2/T3 tie-outs, s.284 Year-8 W&amp;T stops &amp; s.411 <code>MIN(75%)</code> group relief.</div>
+          </div>
+
+          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:11px;padding:6.5px 8.5px;">
+            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#ff7eb6;margin-bottom:2px;">2 · Breaks the Excel ceiling</div>
+            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Processes 500k+ ERP nominal lines or 300 Revenue PDFs in 2 seconds with zero workbook freezes, broken VLOOKUPs, or date flips.</div>
+          </div>
+
+          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(52,213,208,0.20);border-radius:11px;padding:6.5px 8.5px;">
+            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#34d5d0;margin-bottom:2px;">3 · 100% auditable &amp; repeatable</div>
+            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Plain-text, Git-versioned logic paired with <code>pytest</code> Golden Ugly Packs — zero hidden hardcoded cell overrides at 11pm.</div>
+          </div>
+
+          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:11px;padding:6.5px 8.5px;">
+            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#ff7eb6;margin-bottom:2px;">4 · AI writes it, Python runs it</div>
+            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Tax advisers specify the Irish statute; Harvey or an LLM drafts the 20-line script; Python executes with 100% precision.</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(52,213,208,0.12);border:1px solid rgba(52,213,208,0.26);border-radius:10px;padding:5.5px 8.5px;display:flex;justify-content:space-between;align-items:center;font-size:7.6px;">
+        <span style="color:#d2f4f2;">Pairs with Pattern 06 (AI/Code Wall)</span>
+        <strong style="color:#34d5d0;font-family:'DM Sans',sans-serif;">0% LLM math</strong>
+      </div>
+    </div>
+
+    {"".join(runtime_cards)}
+  </div>
+
+  <!-- Bottom Midnight Navy Rule-of-Thumb Bento Dock -->
+  <div style="margin-top:9px;background:linear-gradient(90deg,#0f172a 0%,#16243d 100%);color:#e2e8f0;border:1px solid rgba(52,213,208,0.22);box-shadow:0 6px 18px -8px rgba(15,23,42,0.28),inset 0 1px 0 rgba(255,255,255,0.12);border-radius:14px;padding:7px 14px;display:flex;justify-content:space-between;align-items:center;font-size:8.1px;">
+    <span><strong style="color:#34d5d0;">No IT ticket needed to start:</strong> Test your first Python script inside <strong style="color:#ffffff;">Harvey's sandbox</strong> or an <strong style="color:#ffffff;">Excel =PY()</strong> cell today — graduate to <strong style="color:#ffffff;">Alteryx</strong> or <strong style="color:#ffffff;">Local Python</strong> once a team runs it every month.</span>
+    <span style="background:#ff7eb6;color:#0f172a;font-family:'DM Sans',sans-serif;font-weight:600;font-size:7.8px;padding:2px 9px;border-radius:999px;white-space:nowrap;">Click any snippet to copy</span>
+  </div>
+</div>
+"""
+
+
+def build_legal_tech_spreads(total_pages: int = 71) -> str:
+    """Return HTML for Appendix H spreads L1 (p.68), L2 (p.69), L3 (p.70), and PY (p.71)."""
     return "\n".join(
         [
             _spread_l1(total_pages=total_pages),
             _spread_l2(total_pages=total_pages),
             _spread_l3(total_pages=total_pages),
+            _spread_py(total_pages=total_pages),
         ]
     )

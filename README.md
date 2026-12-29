@@ -1,36 +1,36 @@
 # The Tax Tech Cookbook
 
-**70-Page Visual Playbook for Tax Automation & Practice Workflows**  
+**71-Page Visual Playbook for Tax Automation — Harvey, LLMs, Python & M365**  
 *By David O'Meara — Tax Tech Solution Designer*
 
 [![Live Interactive Web App](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-0f172a?style=flat-square&logo=github)](https://davej91.github.io/tax-tech-cookbook/)
-[![Download Full PDF](https://img.shields.io/badge/Download%20PDF-70%20Spreads-155e75?style=flat-square&logo=adobeacrobatreader)](https://davej91.github.io/tax-tech-cookbook/tax-tech-cookbook-m3.pdf)
+[![Download Full PDF](https://img.shields.io/badge/Download%20PDF-71%20Spreads-155e75?style=flat-square&logo=adobeacrobatreader)](https://davej91.github.io/tax-tech-cookbook/tax-tech-cookbook-m3.pdf)
 
 ---
 
 ## Quick Access
 
 - **Interactive Material Design 3 Web App:** [https://davej91.github.io/tax-tech-cookbook/](https://davej91.github.io/tax-tech-cookbook/)
-- **Full 70-Page A4 Landscape PDF:** [Download `tax-tech-cookbook-m3.pdf`](https://davej91.github.io/tax-tech-cookbook/tax-tech-cookbook-m3.pdf)
+- **Full 71-Page A4 Landscape PDF:** [Download `tax-tech-cookbook-m3.pdf`](https://davej91.github.io/tax-tech-cookbook/tax-tech-cookbook-m3.pdf)
 - **Print-Ready HTML Edition:** [Open `print-edition.html`](https://davej91.github.io/tax-tech-cookbook/print-edition.html)
 
 ---
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Practitioner Field Guide, v4.4) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working across corporate tax, VAT, income tax, M&A, and compliance workflows.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v4.5) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
 
-Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** visual system (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush on crisp `#f8fafc` slate-white spreads), every spread fits cleanly on a single A4 landscape page—equally readable in the browser, in print, or pinned beside a desk monitor.
+Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** tonal Bento & refined glassmorphism visual system (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush on crisp `#f8fafc` slate-white spreads), every spread fits cleanly on a single A4 landscape page—equally readable in the browser, in print, or pinned beside a desk monitor.
 
-Technical recipes use concrete statutory examples—including Revenue Commissioners interventions, ROS XML schemas, TCA 1997, VATCA 2010, Form 11, CT1, VAT3/RTD, and `DD/MM/YYYY` date conventions.
+Technical recipes use verified **Irish statutory examples**—including Revenue Commissioners Level 2/3 compliance interventions, ROS XML schemas, TCA 1997, VATCA 2010, SDCA 1999, Form 11, CT1, VAT3/RTD, and `DD/MM/YYYY` date conventions.
 
 ---
 
-## Inside the 70 Spreads
+## Inside the 71 Spreads
 
 | Section | Pages | Highlights |
 | --- | --- | --- |
-| **Start Here & Monday Desk** | 1–6 | Cover, Master Index, Safe AI SOP & 60-second Airlock, 90-second Review Gate, and Monday launch playbooks |
+| **Start Here & Monday Desk** | 1–6 | Cover (`Harvey, LLMs & Python`), Master Index, Safe AI SOP & 60-second Airlock, 90-second Review Gate, and Monday launch playbooks |
 | **17 Reusable Tax Patterns** | 7–23 | Modular automation blueprints spanning ingestion, reconciliation, structured extraction, ROS XML checks, and client deliverables |
 | **Build, Craft & Prompts** | 24–35 | Prompt architecture for Enterprise AI / Harvey, validation guardrails, Python & M365 implementation standards |
 | **App. A & B · Teams & Tools** | 36–40 | Tax team automation operating patterns and practical tool selection guides |
@@ -38,18 +38,18 @@ Technical recipes use concrete statutory examples—including Revenue Commission
 | **App. D & E · Flows & Tricks** | 46–55 | 15-second tool selection flowchart, workflow orchestration, and everyday productivity craft |
 | **App. F · Psych & Metaphors** | 56–59 | Change adoption, cognitive load reduction, and framing technical work for tax teams |
 | **App. G · M365 & Tear-Out** | 60–67 | Zero-IT-ticket Power Automate flows, Power Query & Outlook rules, 1-page Desk Cheat Card, and Start Monday Fire Matrix |
-| **App. H · Legal Tech & Hacks** | 68–70 | **L1:** 6 proven Legal Tech solutions tax teams can steal today · **L2:** 8 clever Legal-Ops micro-tricks & everyday hacks · **L3:** Applied blueprint for M&A Tax Deeds, SPAs, s.615/s.626B reorganisations & Revenue Level 2/3 interventions |
+| **App. H · Legal Tech & Python** | 68–71 | **L1:** 6 proven Legal Tech solutions tax teams can steal today · **L2:** 8 clever Legal-Ops micro-tricks & everyday hacks · **L3:** Applied blueprint for M&A Tax Deeds, SPAs, s.615/s.626B reorganisations & Revenue Level 2/3 interventions · **PY:** Why Python for Irish Tax — running one 20-line Python core natively inside **Harvey's Sandbox**, **Excel `=PY()`**, **Alteryx Python Tool**, and **Local / Cloud Python** |
 
 ---
 
 ## Interactive Web App Features
 
 - **Material Design 3 Tonal Bento & Glassmorphism:** Frosted translucent chrome (Top App Bar, adaptive Navigation Drawer / 80px Rail, floating Bottom Control Dock), asymmetric Tonal Bento spread layouts, and a frosted Bento Monday Desk quick-launch dialog across `1024px`, `1280px`, and `1440px+`.
-- **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 70 spreads.
-- **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 70*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
-- **Animated Material Design 3 Motion & Transitions:** Directional Shared-Axis page turns, sliding view-mode pill, Grid wave cascade, spring dialogs/popovers, tactile ink ripples, and 82 animated inline SVG diagrams & Cover Hero motion—with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
-- **Click-to-Copy Snippets:** Click any prompt, formula, Power Query snippet, or code block to copy directly to your clipboard.
-- **Direct PDF Download:** One-click access to the verified 70-page A4 landscape PDF from the Top App Bar.
+- **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 71 spreads.
+- **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 71*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
+- **Animated Material Design 3 Motion & Transitions:** Directional Shared-Axis page turns, sliding view-mode pill, Grid wave cascade, spring dialogs/popovers, tactile ink ripples, and 83 animated inline SVG diagrams & Cover Hero motion—with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
+- **Click-to-Copy Snippets:** Click any prompt, formula, Power Query snippet, or Python/Alteryx/Excel `=PY()` code block to copy directly to your clipboard.
+- **Direct PDF Download:** One-click access to the verified 71-page A4 landscape PDF from the Top App Bar.
 
 ---
 
@@ -57,11 +57,11 @@ Technical recipes use concrete statutory examples—including Revenue Commission
 
 ```text
 .
-├── index.html                 # Standalone interactive Material 3 web app (70 spreads)
-├── tax-tech-cookbook-m3.pdf   # Full 70-page A4 landscape print & offline PDF
+├── index.html                 # Standalone interactive Material 3 web app (71 spreads)
+├── tax-tech-cookbook-m3.pdf   # Full 71-page A4 landscape print & offline PDF
 ├── print-edition.html         # Print-ready A4 landscape HTML source
 ├── src/
-│   └── legal_tech_spreads.py  # Appendix H (L1–L3) spread definitions
+│   └── legal_tech_spreads.py  # Appendix H (L1–L3 & PY) spread definitions
 ├── .nojekyll                  # Serves static assets cleanly on GitHub Pages
 ├── .gitignore
 └── README.md
@@ -70,4 +70,4 @@ Technical recipes use concrete statutory examples—including Revenue Commission
 ---
 
 *Author: **David O'Meara — Tax Tech Solution Designer***  
-*Focus: Tax Automation · Enterprise AI / Harvey · Microsoft 365 · Python*
+*Focus: Tax Automation · Harvey · LLMs · Python · Alteryx · Microsoft 365*
