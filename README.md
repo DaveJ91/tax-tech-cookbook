@@ -44,7 +44,7 @@ Technical recipes use concrete statutory examples—including Revenue Commission
 
 ## Interactive Web App Features
 
-- **Material Design 3 Chrome:** Adaptive Navigation Drawer / 80px Navigation Rail, docked Monday Desk quick-launch dialog, and full-window responsive layout (`1024px`, `1280px`, `1440px+`).
+- **Material Design 3 Tonal Bento & Glassmorphism:** Frosted translucent chrome (Top App Bar, adaptive Navigation Drawer / 80px Rail, floating Bottom Control Dock), asymmetric Tonal Bento spread layouts, and a frosted Bento Monday Desk quick-launch dialog across `1024px`, `1280px`, and `1440px+`.
 - **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 70 spreads.
 - **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 70*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
 - **Animated Material Design 3 Motion & Transitions:** Directional Shared-Axis page turns, sliding view-mode pill, Grid wave cascade, spring dialogs/popovers, tactile ink ripples, and 82 animated inline SVG diagrams & Cover Hero motion—with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
