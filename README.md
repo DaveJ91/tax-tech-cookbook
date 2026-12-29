@@ -1,6 +1,6 @@
 # The Tax Tech Cookbook
 
-**70-Page Visual Playbook for Irish Tax & DIO Automation**  
+**70-Page Visual Playbook for Tax Automation & Practice Workflows**  
 *By David O'Meara — Tax Tech Solution Designer*
 
 [![Live Interactive Web App](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-0f172a?style=flat-square&logo=github)](https://davej91.github.io/tax-tech-cookbook/)
@@ -18,11 +18,11 @@
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Irish Tax & Domestic & International Outbound [DIO] edition, v4.4) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working across Irish corporate tax, VAT, income tax, M&A, and Revenue Commissioners compliance workflows.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v4.4) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working across corporate tax, VAT, income tax, M&A, and compliance workflows.
 
 Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** visual system (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush on crisp `#f8fafc` slate-white spreads), every spread fits cleanly on a single A4 landscape page—equally readable in the browser, in print, or pinned beside a desk monitor.
 
-All examples, workflows, and compliance references are grounded in **Irish tax practice**—including Revenue Commissioners interventions, ROS XML schemas, TCA 1997, VATCA 2010, Form 11, CT1, VAT3/RTD, and `DD/MM/YYYY` date conventions.
+Technical recipes use concrete statutory examples—including Revenue Commissioners interventions, ROS XML schemas, TCA 1997, VATCA 2010, Form 11, CT1, VAT3/RTD, and `DD/MM/YYYY` date conventions.
 
 ---
 
@@ -33,12 +33,12 @@ All examples, workflows, and compliance references are grounded in **Irish tax p
 | **Start Here & Monday Desk** | 1–6 | Cover, Master Index, Safe AI SOP & 60-second Airlock, 90-second Review Gate, and Monday launch playbooks |
 | **17 Reusable Tax Patterns** | 7–23 | Modular automation blueprints spanning ingestion, reconciliation, structured extraction, ROS XML checks, and client deliverables |
 | **Build, Craft & Prompts** | 24–35 | Prompt architecture for Enterprise AI / Harvey, validation guardrails, Python & M365 implementation standards |
-| **App. A & B · DIO & Tools** | 36–40 | Domestic & International Outbound (DIO) operating patterns and practical tool selection guides |
+| **App. A & B · Teams & Tools** | 36–40 | Tax team automation operating patterns and practical tool selection guides |
 | **App. C · Stories & Video** | 41–45 | Executive storytelling patterns and 60-second animated tax explainers |
 | **App. D & E · Flows & Tricks** | 46–55 | 15-second tool selection flowchart, workflow orchestration, and everyday productivity craft |
 | **App. F · Psych & Metaphors** | 56–59 | Change adoption, cognitive load reduction, and framing technical work for tax teams |
 | **App. G · M365 & Tear-Out** | 60–67 | Zero-IT-ticket Power Automate flows, Power Query & Outlook rules, 1-page Desk Cheat Card, and Start Monday Fire Matrix |
-| **App. H · Legal Tech Cross-Over & Micro-Tricks** | 68–70 | **L1:** 6 proven Legal Tech solutions tax teams can steal today · **L2:** 8 clever Legal-Ops micro-tricks & everyday hacks · **L3:** Applied Irish Tax blueprint for M&A Tax Deeds, SPAs, s.615/s.626B reorganisations & Revenue Level 2/3 interventions |
+| **App. H · Legal Tech & Hacks** | 68–70 | **L1:** 6 proven Legal Tech solutions tax teams can steal today · **L2:** 8 clever Legal-Ops micro-tricks & everyday hacks · **L3:** Applied blueprint for M&A Tax Deeds, SPAs, s.615/s.626B reorganisations & Revenue Level 2/3 interventions |
 
 ---
 
@@ -69,4 +69,4 @@ All examples, workflows, and compliance references are grounded in **Irish tax p
 ---
 
 *Author: **David O'Meara — Tax Tech Solution Designer***  
-*Domain Focus: Irish Tax & DIO · Enterprise AI / Harvey · Microsoft 365 · Python*
+*Focus: Tax Automation · Enterprise AI / Harvey · Microsoft 365 · Python*

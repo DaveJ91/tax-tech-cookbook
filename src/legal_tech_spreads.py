@@ -12,7 +12,7 @@ Palette:
   - Cool Slate Canvas:            #f8fafc / #f1f5f9 / #e2e8f0 / #cbd5e1
 
 Typography: DM Sans (600 headings / 500 labels) + Roboto (400 body) + Roboto Mono (code)
-Style: Clean Sentence Case (no ALL-CAPS shouting), 100% Irish Tax & DIO specificity.
+Style: Clean Sentence Case (no ALL-CAPS shouting), 100% Irish tax technical specificity.
 """
 
 from __future__ import annotations
@@ -123,7 +123,7 @@ def _spread_l1(total_pages: int = 70) -> str:
           <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#0f172a;">Legal pattern:</span> {_esc(c['legal'])}
         </div>
         <div style="font-size:8.4px;line-height:1.42;color:#0f172a;">
-          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#155e75;">Irish Tax &amp; DIO:</span> {_esc(c['irish'])}
+          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#155e75;">Tax practice:</span> {_esc(c['irish'])}
         </div>
         <div style="background:#f8fafc;border-left:2.5px solid {c['accent']};border-radius:0 8px 8px 0;padding:4.5px 7.5px;font-size:7.9px;line-height:1.38;color:#334155;">
           <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:#0f172a;">Monday move:</span> {_esc(c['move'])}
@@ -139,7 +139,7 @@ def _spread_l1(total_pages: int = 70) -> str:
     return f"""
 <div class="page">
   <div class="top-bar">
-    <span>The Tax Tech Cookbook · Irish Tax DIO Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-rev">Reviewer</span><span class="track tr-bld">Builder</span></span></span>
+    <span>The Tax Tech Cookbook · Practitioner Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-rev">Reviewer</span><span class="track tr-bld">Builder</span></span></span>
     <div><span class="ch">Appendix H · Legal tech cross-over</span><span class="pg">68 / {total_pages}</span></div>
   </div>
 
@@ -149,7 +149,7 @@ def _spread_l1(total_pages: int = 70) -> str:
       <div class="kicker">Appendix H · Borrowed from Contract Intelligence, Legal Ops &amp; eDiscovery</div>
       <h1>Six Legal Tech Solutions Tax Teams Can Steal</h1>
     </div>
-    <p class="deck">Legal teams solved bulk clause extraction, multi-round redline control, and privilege defence years ago. Adapt these six proven workflows straight to Irish Tax &amp; DIO work.</p>
+    <p class="deck">Legal teams solved bulk clause extraction, multi-round redline control, and privilege defence years ago. Adapt these six proven workflows straight to everyday tax work.</p>
   </div>
 
   <!-- Custom Material 3 SVG Workflow Strip: Legal Tech -> Irish Tax Cross-Over Engine -->
@@ -334,7 +334,7 @@ def _spread_l2(total_pages: int = 70) -> str:
     return f"""
 <div class="page">
   <div class="top-bar">
-    <span>The Tax Tech Cookbook · Irish Tax DIO Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-bld">Builder</span></span></span>
+    <span>The Tax Tech Cookbook · Practitioner Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-bld">Builder</span></span></span>
     <div><span class="ch">Appendix H · Legal-ops micro-tricks &amp; everyday hacks</span><span class="pg">69 / {total_pages}</span></div>
   </div>
 
@@ -365,14 +365,14 @@ def _spread_l3(total_pages: int = 70) -> str:
     return f"""
 <div class="page">
   <div class="top-bar">
-    <span>The Tax Tech Cookbook · Irish Tax DIO Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-rev">Reviewer</span><span class="track tr-bld">Builder</span></span></span>
+    <span>The Tax Tech Cookbook · Practitioner Field Guide<span class="track-group"><span class="track tr-adv">Adviser</span><span class="track tr-rev">Reviewer</span><span class="track tr-bld">Builder</span></span></span>
     <div><span class="ch">Appendix H · Applied Irish tax blueprint</span><span class="pg">70 / {total_pages}</span></div>
   </div>
 
   <div class="hero" style="grid-template-columns:52px 1.38fr 0.94fr;margin-bottom:8px;">
     <div class="pat-num">L3</div>
     <div>
-      <div class="kicker">End-to-End Execution · Snapping L1 Patterns &amp; L2 Hacks Into Live DIO Work</div>
+      <div class="kicker">End-to-End Execution · Snapping L1 Patterns &amp; L2 Hacks Into Live Tax Work</div>
       <h1>Applied Blueprint: Tax Deeds, SPAs &amp; Audits</h1>
     </div>
     <p class="deck">Three production Irish tax workflows — M&amp;A share sales, group reorganisations, and Revenue Level 2/3 interventions — wired to five automated statutory clocks.</p>
