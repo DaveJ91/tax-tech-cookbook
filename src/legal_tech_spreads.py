@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Appendix H — Legal Tech Cross-Over, Micro-Tricks & Why Python (Spreads L1, L2, L3, PY · Pages 68–71)
-The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · Multi-Archetype Bento Glass Edition (v4.6)
+The Tax Tech Cookbook — Material Design 3 V02 Navy Hero Split · Editorial Craft Edition (v4.7)
 
 Author: David O'Meara — Tax Tech Solution Designer
 Palette:
@@ -108,16 +108,16 @@ def _spread_l1(total_pages: int = 70) -> str:
             )
             badge_st = "background:#34d5d0;color:#0f172a;"
             title_col = "#ffffff"
-            origin_st = "color:#d2f4f2;background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.14);"
+            origin_st = "color:#94a3b8;"
             legal_col = "#cbd5e1"
             legal_lbl = "#ffffff"
             irish_col = "#f1f5f9"
             irish_lbl = "#34d5d0"
-            move_st = "background:rgba(255,255,255,0.08);border:1px solid rgba(52,213,208,0.22);border-radius:10px;padding:5px 8px;font-size:7.8px;line-height:1.38;color:#e2e8f0;"
+            move_st = "border-top:1px solid rgba(255,255,255,0.14);padding-top:5.5px;font-size:7.9px;line-height:1.4;color:#e2e8f0;"
             move_lbl = "#34d5d0"
-            foot_st = "background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.10);border-radius:10px;padding:4.5px 8px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
-            stack_col = "#cbd5e1"
-            pairs_st = "color:#0f172a;background:#ff7eb6;"
+            foot_st = "border-top:1px solid rgba(255,255,255,0.12);padding-top:5px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
+            stack_col = "#94a3b8"
+            pairs_st = "color:#ff7eb6;"
         elif tone == "teal":
             cls = "m3-bento m3-bento-teal"
             card_st = (
@@ -128,16 +128,16 @@ def _spread_l1(total_pages: int = 70) -> str:
             )
             badge_st = "background:#155e75;color:#ffffff;"
             title_col = "#0f172a"
-            origin_st = "color:#0b3948;background:rgba(255,255,255,0.78);border:1px solid rgba(21,94,117,0.16);"
+            origin_st = "color:#155e75;"
             legal_col = "#475569"
             legal_lbl = "#0f172a"
             irish_col = "#0f172a"
             irish_lbl = "#155e75"
-            move_st = "background:rgba(255,255,255,0.78);border:1px solid rgba(21,94,117,0.14);border-radius:10px;padding:5px 8px;font-size:7.8px;line-height:1.38;color:#334155;"
+            move_st = "border-top:1px solid rgba(21,94,117,0.15);padding-top:5.5px;font-size:7.9px;line-height:1.4;color:#334155;"
             move_lbl = "#155e75"
-            foot_st = "background:rgba(255,255,255,0.76);border:1px solid rgba(21,94,117,0.12);border-radius:10px;padding:4.5px 8px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
-            stack_col = "#334155"
-            pairs_st = "color:#0b3948;background:#d2f4f2;"
+            foot_st = "border-top:1px solid rgba(21,94,117,0.12);padding-top:5px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
+            stack_col = "#475569"
+            pairs_st = "color:#155e75;"
         elif tone == "blush":
             cls = "m3-bento m3-bento-blush"
             card_st = (
@@ -148,16 +148,16 @@ def _spread_l1(total_pages: int = 70) -> str:
             )
             badge_st = "background:#ffe4ef;color:#6b123b;border:1px solid rgba(184,37,104,0.28);"
             title_col = "#0f172a"
-            origin_st = "color:#6b123b;background:rgba(255,255,255,0.78);border:1px solid rgba(184,37,104,0.16);"
+            origin_st = "color:#9d1c58;"
             legal_col = "#475569"
             legal_lbl = "#0f172a"
             irish_col = "#0f172a"
             irish_lbl = "#b82568"
-            move_st = "background:rgba(255,255,255,0.78);border:1px solid rgba(184,37,104,0.15);border-radius:10px;padding:5px 8px;font-size:7.8px;line-height:1.38;color:#334155;"
+            move_st = "border-top:1px solid rgba(184,37,104,0.15);padding-top:5.5px;font-size:7.9px;line-height:1.4;color:#334155;"
             move_lbl = "#9d1c58"
-            foot_st = "background:rgba(255,255,255,0.76);border:1px solid rgba(184,37,104,0.12);border-radius:10px;padding:4.5px 8px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
-            stack_col = "#334155"
-            pairs_st = "color:#6b123b;background:#ffe4ef;"
+            foot_st = "border-top:1px solid rgba(184,37,104,0.12);padding-top:5px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
+            stack_col = "#475569"
+            pairs_st = "color:#b82568;"
         else:
             cls = "m3-bento m3-bento-glass"
             card_st = (
@@ -168,41 +168,41 @@ def _spread_l1(total_pages: int = 70) -> str:
             )
             badge_st = "background:#0f172a;color:#34d5d0;"
             title_col = "#0f172a"
-            origin_st = "color:#475569;background:rgba(241,245,249,0.9);border:1px solid rgba(15,23,42,0.08);"
+            origin_st = "color:#64748b;"
             legal_col = "#475569"
             legal_lbl = "#0f172a"
             irish_col = "#0f172a"
             irish_lbl = "#155e75"
-            move_st = "background:rgba(241,245,249,0.78);border:1px solid rgba(15,23,42,0.07);border-radius:10px;padding:5px 8px;font-size:7.8px;line-height:1.38;color:#334155;"
+            move_st = "border-top:1px solid rgba(15,23,42,0.10);padding-top:5.5px;font-size:7.9px;line-height:1.4;color:#334155;"
             move_lbl = "#0f172a"
-            foot_st = "background:rgba(241,245,249,0.86);border:1px solid rgba(15,23,42,0.06);border-radius:10px;padding:4.5px 8px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
-            stack_col = "#334155"
-            pairs_st = "color:#0b3948;background:#d2f4f2;"
+            foot_st = "border-top:1px solid rgba(15,23,42,0.09);padding-top:5px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;"
+            stack_col = "#475569"
+            pairs_st = "color:#155e75;"
 
         card_html.append(
             f"""
     <div class="{cls}" style="{card_st}">
-      <div style="min-width:0;display:flex;flex-direction:column;gap:5px;">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0;">
+      <div style="min-width:0;display:flex;flex-direction:column;gap:5.5px;">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:6px;min-width:0;">
           <div style="display:flex;align-items:center;gap:7px;min-width:0;flex:1;">
-            <span style="width:24px;height:24px;border-radius:9px;{badge_st}display:inline-flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;flex-shrink:0;">{c['num']}</span>
-            <span style="font-family:'DM Sans',sans-serif;font-size:10.9px;font-weight:600;color:{title_col};line-height:1.18;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{_esc(c['title'])}</span>
+            <span style="width:22px;height:22px;border-radius:8px;{badge_st}display:inline-flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-size:9.6px;font-weight:600;flex-shrink:0;">{c['num']}</span>
+            <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:{title_col};line-height:1.18;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{_esc(c['title'])}</span>
           </div>
-          <span style="font-family:'DM Sans',sans-serif;font-size:7.1px;font-weight:500;{origin_st}border-radius:8px;padding:2px 6px;white-space:nowrap;flex-shrink:0;">{_esc(c['origin'])}</span>
+          <span style="font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:500;{origin_st}white-space:nowrap;flex-shrink:0;">{_esc(c['origin'])}</span>
         </div>
-        <div style="font-size:8.2px;line-height:1.4;color:{legal_col};">
-          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:{legal_lbl};">Legal pattern:</span> {_esc(c['legal'])}
+        <div style="font-size:8.2px;line-height:1.42;color:{legal_col};">
+          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:{legal_lbl};">Legal pattern —</span> {_esc(c['legal'])}
         </div>
-        <div style="font-size:8.2px;line-height:1.4;color:{irish_col};">
-          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:{irish_lbl};">Tax practice:</span> {_esc(c['irish'])}
+        <div style="font-size:8.2px;line-height:1.42;color:{irish_col};">
+          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:{irish_lbl};">Tax practice —</span> {_esc(c['irish'])}
         </div>
         <div style="{move_st}">
-          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:{move_lbl};">Monday move:</span> {_esc(c['move'])}
+          <span style="font-family:'DM Sans',sans-serif;font-weight:600;color:{move_lbl};">Monday move —</span> {_esc(c['move'])}
         </div>
       </div>
       <div style="{foot_st}">
         <span style="font-family:'Roboto Mono',monospace;font-size:7.2px;color:{stack_col};min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{_esc(c['stack'])}</span>
-        <span style="font-family:'DM Sans',sans-serif;font-size:7.2px;font-weight:600;{pairs_st}border-radius:7px;padding:1.5px 6.5px;white-space:nowrap;flex-shrink:0;">Pairs: {_esc(c['pairs'])}</span>
+        <span style="font-family:'DM Sans',sans-serif;font-size:7.4px;font-weight:600;{pairs_st}white-space:nowrap;flex-shrink:0;">Pairs · {_esc(c['pairs'])}</span>
       </div>
     </div>"""
         )
@@ -383,13 +383,13 @@ def _spread_l2(total_pages: int = 70) -> str:
                 "box-shadow:0 2px 6px rgba(15,23,42,0.12),0 14px 28px -12px rgba(15,23,42,0.34),inset 0 1px 0 rgba(255,255,255,0.14);"
                 "border-radius:16px;padding:9.5px 10.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;color:#f8fafc;"
             )
-            badge_st = "background:#34d5d0;color:#0f172a;"
-            tag_st = "color:#d2f4f2;background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.14);"
+            badge_st = "color:#34d5d0;"
+            tag_st = "color:#94a3b8;"
             title_col = "#ffffff"
             why_col = "#cbd5e1"
-            use_st = "background:rgba(255,255,255,0.08);border:1px solid rgba(52,213,208,0.20);border-radius:8px;padding:3.5px 7px;font-size:7.4px;color:#e2e8f0;line-height:1.34;"
+            use_st = "border-top:1px solid rgba(255,255,255,0.14);padding-top:4px;font-size:7.5px;color:#e2e8f0;line-height:1.35;"
             use_lbl = "#34d5d0"
-            box_style = "background:rgba(255,255,255,0.08);color:#f1f5f9;border:1px solid rgba(255,255,255,0.14);"
+            box_style = "background:rgba(255,255,255,0.08);color:#f1f5f9;border-left:2.5px solid #34d5d0;"
             lbl_color = "#ff7eb6"
         elif tone == "teal":
             cls = "m3-bento m3-bento-teal"
@@ -399,13 +399,13 @@ def _spread_l2(total_pages: int = 70) -> str:
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(21,94,117,0.16),inset 0 1px 0 rgba(255,255,255,0.92);"
                 "border-radius:16px;padding:9.5px 10.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;"
             )
-            badge_st = "background:#155e75;color:#ffffff;"
-            tag_st = "color:#0b3948;background:rgba(255,255,255,0.80);border:1px solid rgba(21,94,117,0.15);"
+            badge_st = "color:#155e75;"
+            tag_st = "color:#155e75;"
             title_col = "#0f172a"
             why_col = "#334155"
-            use_st = "background:rgba(255,255,255,0.78);border:1px solid rgba(21,94,117,0.14);border-radius:8px;padding:3.5px 7px;font-size:7.4px;color:#334155;line-height:1.34;"
+            use_st = "border-top:1px solid rgba(21,94,117,0.15);padding-top:4px;font-size:7.5px;color:#334155;line-height:1.35;"
             use_lbl = "#155e75"
-            box_style = "background:rgba(255,255,255,0.82);color:#0f172a;border:1px solid rgba(21,94,117,0.16);"
+            box_style = "background:rgba(15,23,42,0.04);color:#0f172a;border-left:2.5px solid #155e75;"
             lbl_color = "#155e75"
         elif tone == "blush":
             cls = "m3-bento m3-bento-blush"
@@ -415,13 +415,13 @@ def _spread_l2(total_pages: int = 70) -> str:
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(184,37,104,0.14),inset 0 1px 0 rgba(255,255,255,0.92);"
                 "border-radius:16px;padding:9.5px 10.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;"
             )
-            badge_st = "background:#ffe4ef;color:#6b123b;border:1px solid rgba(184,37,104,0.28);"
-            tag_st = "color:#6b123b;background:rgba(255,255,255,0.80);border:1px solid rgba(184,37,104,0.16);"
+            badge_st = "color:#b82568;"
+            tag_st = "color:#9d1c58;"
             title_col = "#0f172a"
             why_col = "#334155"
-            use_st = "background:rgba(255,255,255,0.78);border:1px solid rgba(184,37,104,0.14);border-radius:8px;padding:3.5px 7px;font-size:7.4px;color:#334155;line-height:1.34;"
+            use_st = "border-top:1px solid rgba(184,37,104,0.15);padding-top:4px;font-size:7.5px;color:#334155;line-height:1.35;"
             use_lbl = "#9d1c58"
-            box_style = "background:#0f172a;color:#e2e8f0;border:1px solid #1e293b;"
+            box_style = "background:#0f172a;color:#e2e8f0;border-left:2.5px solid #ff7eb6;"
             lbl_color = "#ff7eb6"
         elif tone == "slate":
             cls = "m3-bento m3-bento-slate"
@@ -431,13 +431,13 @@ def _spread_l2(total_pages: int = 70) -> str:
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(15,23,42,0.10),inset 0 1px 0 rgba(255,255,255,0.92);"
                 "border-radius:16px;padding:9.5px 10.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;"
             )
-            badge_st = "background:#0f172a;color:#34d5d0;"
-            tag_st = "color:#334155;background:rgba(255,255,255,0.84);border:1px solid rgba(15,23,42,0.08);"
+            badge_st = "color:#0f172a;"
+            tag_st = "color:#64748b;"
             title_col = "#0f172a"
             why_col = "#475569"
-            use_st = "background:rgba(255,255,255,0.82);border:1px solid rgba(15,23,42,0.07);border-radius:8px;padding:3.5px 7px;font-size:7.4px;color:#334155;line-height:1.34;"
+            use_st = "border-top:1px solid rgba(15,23,42,0.10);padding-top:4px;font-size:7.5px;color:#334155;line-height:1.35;"
             use_lbl = "#0f172a"
-            box_style = "background:rgba(255,255,255,0.88);color:#0f172a;border:1px solid rgba(15,23,42,0.10);"
+            box_style = "background:rgba(15,23,42,0.04);color:#0f172a;border-left:2.5px solid #0f172a;"
             lbl_color = "#155e75"
         else:
             cls = "m3-bento m3-bento-glass"
@@ -447,30 +447,30 @@ def _spread_l2(total_pages: int = 70) -> str:
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(15,23,42,0.11),inset 0 1px 0 rgba(255,255,255,0.94);"
                 "border-radius:16px;padding:9.5px 10.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;"
             )
-            badge_st = "background:#0f172a;color:#34d5d0;"
-            tag_st = "color:#475569;background:rgba(241,245,249,0.9);border:1px solid rgba(15,23,42,0.08);"
+            badge_st = "color:#0f172a;"
+            tag_st = "color:#64748b;"
             title_col = "#0f172a"
             why_col = "#475569"
-            use_st = "background:rgba(241,245,249,0.80);border:1px solid rgba(15,23,42,0.07);border-radius:8px;padding:3.5px 7px;font-size:7.4px;color:#334155;line-height:1.34;"
+            use_st = "border-top:1px solid rgba(15,23,42,0.10);padding-top:4px;font-size:7.5px;color:#334155;line-height:1.35;"
             use_lbl = "#0f172a"
-            box_style = "background:#0f172a;color:#e2e8f0;border:1px solid #1e293b;" if h["dark_code"] else "background:rgba(241,245,249,0.86);color:#0f172a;border:1px solid rgba(15,23,42,0.09);"
+            box_style = "background:#0f172a;color:#e2e8f0;border-left:2.5px solid #34d5d0;" if h["dark_code"] else "background:rgba(15,23,42,0.04);color:#0f172a;border-left:2.5px solid #155e75;"
             lbl_color = "#34d5d0" if h["dark_code"] else "#155e75"
 
         cards_html.append(
             f"""
     <div class="{cls}" style="{card_st}">
       <div style="display:flex;flex-direction:column;gap:4.5px;min-width:0;">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:5px;">
-          <span style="{badge_st}font-family:'DM Sans',sans-serif;font-size:9px;font-weight:600;padding:2px 7.5px;border-radius:8px;">{h['code']}</span>
-          <span style="font-family:'DM Sans',sans-serif;font-size:7.4px;font-weight:500;{tag_st}border-radius:7px;padding:1.5px 6px;">{_esc(h['tag'])}</span>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:5px;">
+          <span style="{badge_st}font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:-0.02em;">{h['code']}</span>
+          <span style="font-family:'DM Sans',sans-serif;font-size:7.4px;font-weight:500;{tag_st}">{_esc(h['tag'])}</span>
         </div>
         <div style="font-family:'DM Sans',sans-serif;font-size:10.6px;font-weight:600;color:{title_col};line-height:1.22;">{_esc(h['title'])}</div>
         <div style="font-size:8.1px;line-height:1.4;color:{why_col};">{_esc(h['why'])}</div>
         <div style="{use_st}">
-          <strong style="color:{use_lbl};">Best for:</strong> {_esc(h['use_case'])}
+          <strong style="color:{use_lbl};">Best for —</strong> {_esc(h['use_case'])}
         </div>
       </div>
-      <div class="copy-snippet" data-copy="{_esc(h['snippet'])}" style="{box_style}border-radius:11px;padding:7px 8.5px;display:flex;flex-direction:column;gap:3px;">
+      <div class="copy-snippet" data-copy="{_esc(h['snippet'])}" style="{box_style}border-radius:0 9px 9px 0;padding:6.5px 8.5px;display:flex;flex-direction:column;gap:2.5px;">
         <div style="font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;color:{lbl_color};">{_esc(h['label'])}</div>
         <pre style="font-family:'Roboto Mono',monospace;font-size:7.2px;line-height:1.4;white-space:pre-wrap;word-break:break-word;margin:0;color:inherit;">{_esc(h['snippet'])}</pre>
       </div>
@@ -599,17 +599,17 @@ def _spread_l3(total_pages: int = 70) -> str:
     </svg>
   </div>
 
-  <!-- Asymmetric 3-Column Tonal Bento Execution Track Cards -->
-  <div style="display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.02fr) minmax(0,1.08fr);gap:11px;flex:1;min-height:0;min-width:0;margin-bottom:9px;">
-    <!-- Track A: Teal-Mist Frosted Glass Bento -->
-    <div class="m3-bento m3-bento-teal" style="background:linear-gradient(155deg,rgba(210,244,242,0.56) 0%,rgba(255,255,255,0.88) 65%);border:1px solid rgba(21,94,117,0.16);box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 24px -12px rgba(21,94,117,0.16),inset 0 1px 0 rgba(255,255,255,0.92);border-radius:16px;padding:10px 11.5px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
-      <div style="display:flex;flex-direction:column;gap:5.5px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;">
-          <span style="font-family:'DM Sans',sans-serif;font-size:10.8px;font-weight:600;color:#0f172a;">A · M&amp;A Tax Deed &amp; SPA</span>
-          <span style="background:#155e75;color:#ffffff;font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;padding:2px 7.5px;border-radius:8px;">Share sale</span>
+  <!-- Clean 3-Column Editorial Execution Tracks (Zero nested insert boxes) -->
+  <div style="display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.02fr) minmax(0,1.08fr);gap:14px;flex:1;min-height:0;min-width:0;margin-bottom:9px;">
+    <!-- Track A -->
+    <div class="m3-bento m3-bento-teal" style="background:linear-gradient(155deg,rgba(210,244,242,0.52) 0%,rgba(255,255,255,0.88) 65%);border:1px solid rgba(21,94,117,0.16);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:#0f172a;">A · M&amp;A Tax Deed &amp; SPA</span>
+          <span style="color:#155e75;font-family:'DM Sans',sans-serif;font-size:7.5px;font-weight:600;">Share sale</span>
         </div>
-        <div style="background:rgba(255,255,255,0.80);border:1px solid rgba(21,94,117,0.14);border-radius:10px;padding:5.5px 8px;font-size:7.8px;line-height:1.4;color:#334155;">
-          <strong style="color:#155e75;">Irish stakes:</strong> Buyer inherits open 4-year Revenue windows (TCA 1997 s.959AA), historic CT1/VAT3/PAYE liabilities &amp; 1% Share Stamp Duty.
+        <div style="border-top:1px solid rgba(21,94,117,0.16);padding-top:5px;font-size:7.9px;line-height:1.42;color:#334155;">
+          <strong style="color:#155e75;">Irish stakes —</strong> Buyer inherits open 4-year Revenue windows (TCA 1997 s.959AA), historic CT1/VAT3/PAYE liabilities &amp; 1% Share Stamp Duty.
         </div>
         <div style="font-size:8.3px;line-height:1.44;color:#1e293b;display:flex;flex-direction:column;gap:5px;">
           <div><strong style="color:#155e75;">✓</strong> Load 4 yrs CT1, VAT3, PAYE &amp; s.766/s.766C R&amp;D files into Vault Review Table (<code>L1-01</code>).</div>
@@ -618,21 +618,21 @@ def _spread_l3(total_pages: int = 70) -> str:
           <div><strong style="color:#155e75;">✓</strong> Extract Completion Date (DD/MM/YYYY) claim notice cut-offs into SharePoint alerts (<code>H8</code>).</div>
         </div>
       </div>
-      <div style="background:rgba(255,255,255,0.82);border:1px solid rgba(21,94,117,0.14);border-radius:10px;padding:5.5px 9px;display:flex;justify-content:space-between;align-items:center;font-size:7.9px;">
+      <div style="border-top:1px solid rgba(21,94,117,0.16);padding-top:5.5px;display:flex;justify-content:space-between;align-items:baseline;font-size:8px;">
         <span style="color:#475569;">First-pass Tax Deed review</span>
-        <strong style="color:#155e75;font-family:'DM Sans',sans-serif;">~6 hrs → ~45 mins</strong>
+        <strong style="color:#155e75;font-family:'DM Sans',sans-serif;font-size:9px;">~6 hrs → ~45 mins</strong>
       </div>
     </div>
 
-    <!-- Track B: Frosted Elevated White Bento -->
-    <div class="m3-bento m3-bento-glass" style="background:rgba(255,255,255,0.88);border:1px solid rgba(15,23,42,0.09);box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 24px -12px rgba(15,23,42,0.11),inset 0 1px 0 rgba(255,255,255,0.95);border-radius:16px;padding:10px 11.5px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
-      <div style="display:flex;flex-direction:column;gap:5.5px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;">
-          <span style="font-family:'DM Sans',sans-serif;font-size:10.8px;font-weight:600;color:#0f172a;">B · Group Reorganisation</span>
-          <span style="background:#0f172a;color:#34d5d0;font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;padding:2px 7.5px;border-radius:8px;">s.615 / s.79</span>
+    <!-- Track B -->
+    <div class="m3-bento m3-bento-glass" style="background:rgba(255,255,255,0.88);border:1px solid rgba(15,23,42,0.09);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:#0f172a;">B · Group Reorganisation</span>
+          <span style="color:#475569;font-family:'DM Sans',sans-serif;font-size:7.5px;font-weight:600;">s.615 / s.79</span>
         </div>
-        <div style="background:rgba(241,245,249,0.82);border:1px solid rgba(15,23,42,0.07);border-radius:10px;padding:5.5px 8px;font-size:7.8px;line-height:1.4;color:#334155;">
-          <strong style="color:#0f172a;">Irish stakes:</strong> One drafting slip or early exit triggers 2-yr Stamp Duty clawbacks (1%–7.5%) or 10-yr s.623 CGT de-grouping charges (33%).
+        <div style="border-top:1px solid rgba(15,23,42,0.10);padding-top:5px;font-size:7.9px;line-height:1.42;color:#334155;">
+          <strong style="color:#0f172a;">Irish stakes —</strong> One drafting slip or early exit triggers 2-yr Stamp Duty clawbacks (1%–7.5%) or 10-yr s.623 CGT de-grouping charges (33%).
         </div>
         <div style="font-size:8.3px;line-height:1.44;color:#1e293b;display:flex;flex-direction:column;gap:5px;">
           <div><strong style="color:#0f172a;">✓</strong> Diff Asset Transfer Deed, Share-for-Share &amp; Board Minutes vs. Step Plan (<code>L1-03</code>) — zero accidental cash boot.</div>
@@ -641,21 +641,21 @@ def _spread_l3(total_pages: int = 70) -> str:
           <div><strong style="color:#0f172a;">✓</strong> Wire 2-yr Stamp Duty, 12-mo s.626B &amp; 10-yr s.623 de-grouping guardrails (<code>H8</code>).</div>
         </div>
       </div>
-      <div style="background:rgba(241,245,249,0.88);border:1px solid rgba(15,23,42,0.07);border-radius:10px;padding:5.5px 9px;display:flex;justify-content:space-between;align-items:center;font-size:7.9px;">
+      <div style="border-top:1px solid rgba(15,23,42,0.10);padding-top:5.5px;display:flex;justify-content:space-between;align-items:baseline;font-size:8px;">
         <span style="color:#475569;">Audit-ready defence E-Bible</span>
-        <strong style="color:#0f172a;font-family:'DM Sans',sans-serif;">2 days → 15 mins</strong>
+        <strong style="color:#0f172a;font-family:'DM Sans',sans-serif;font-size:9px;">2 days → 15 mins</strong>
       </div>
     </div>
 
-    <!-- Track C: Rose-Blush Risk Glass Bento -->
-    <div class="m3-bento m3-bento-blush" style="background:linear-gradient(155deg,rgba(255,228,239,0.58) 0%,rgba(255,255,255,0.88) 65%);border:1px solid rgba(184,37,104,0.18);box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 24px -12px rgba(184,37,104,0.14),inset 0 1px 0 rgba(255,255,255,0.92);border-radius:16px;padding:10px 11.5px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
-      <div style="display:flex;flex-direction:column;gap:5.5px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;">
-          <span style="font-family:'DM Sans',sans-serif;font-size:10.8px;font-weight:600;color:#0f172a;">C · Revenue Level 2 / 3 Audit</span>
-          <span style="background:#ffe4ef;color:#6b123b;border:1px solid rgba(184,37,104,0.28);font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;padding:1.5px 7.5px;border-radius:8px;">Intervention</span>
+    <!-- Track C -->
+    <div class="m3-bento m3-bento-blush" style="background:linear-gradient(155deg,rgba(255,228,239,0.54) 0%,rgba(255,255,255,0.88) 65%);border:1px solid rgba(184,37,104,0.18);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:#0f172a;">C · Revenue Level 2 / 3 Audit</span>
+          <span style="color:#b82568;font-family:'DM Sans',sans-serif;font-size:7.5px;font-weight:600;">Intervention</span>
         </div>
-        <div style="background:rgba(255,255,255,0.82);border:1px solid rgba(184,37,104,0.15);border-radius:10px;padding:5.5px 8px;font-size:7.8px;line-height:1.4;color:#6b123b;">
-          <strong style="color:#9d1c58;">Irish stakes:</strong> Level 2 starts a hard 28-day clock (21-day Notice of Intention for +60d) to secure penalty mitigation &amp; non-publication.
+        <div style="border-top:1px solid rgba(184,37,104,0.16);padding-top:5px;font-size:7.9px;line-height:1.42;color:#6b123b;">
+          <strong style="color:#9d1c58;">Irish stakes —</strong> Level 2 starts a hard 28-day clock (21-day Notice of Intention for +60d) to secure penalty mitigation &amp; non-publication.
         </div>
         <div style="font-size:8.3px;line-height:1.44;color:#1e293b;display:flex;flex-direction:column;gap:5px;">
           <div><strong style="color:#b82568;">✓</strong> Build Day 1–3 Vault matrix + clickable Bates chronology (<code>H4</code>) ahead of the Day 21 Notice of Intention.</div>
@@ -664,44 +664,44 @@ def _spread_l3(total_pages: int = 70) -> str:
           <div><strong style="color:#b82568;">✓</strong> Pinpoint-verify every TDM, eBrief &amp; TAC s.949AO cite before Day 28 (or +60d) ROS/MyEnquiries filing.</div>
         </div>
       </div>
-      <div style="background:rgba(255,255,255,0.84);border:1px solid rgba(184,37,104,0.16);border-radius:10px;padding:5.5px 9px;display:flex;justify-content:space-between;align-items:center;font-size:7.9px;">
+      <div style="border-top:1px solid rgba(184,37,104,0.16);padding-top:5.5px;display:flex;justify-content:space-between;align-items:baseline;font-size:8px;">
         <span style="color:#6b123b;">Forensic prep &amp; LPP control</span>
-        <strong style="color:#9d1c58;font-family:'DM Sans',sans-serif;">3 weeks → 5 days</strong>
+        <strong style="color:#9d1c58;font-family:'DM Sans',sans-serif;font-size:9px;">3 weeks → 5 days</strong>
       </div>
     </div>
   </div>
 
-  <!-- Frosted Midnight Navy 5-Clock Bento Dock -->
-  <div style="background:linear-gradient(135deg,#0f172a 0%,#15233c 100%);border:1px solid rgba(52,213,208,0.22);box-shadow:0 8px 24px -10px rgba(15,23,42,0.34),inset 0 1px 0 rgba(255,255,255,0.12);border-radius:16px;padding:8px 12px;color:#f8fafc;">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+  <!-- Continuous Midnight Navy Architectural 5-Clock Timeline Bar (Hairline Dividers, Zero Inner Boxes) -->
+  <div style="background:linear-gradient(135deg,#0f172a 0%,#15233c 100%);border:1px solid rgba(52,213,208,0.22);box-shadow:0 8px 24px -10px rgba(15,23,42,0.34);border-radius:16px;padding:8px 13px;color:#f8fafc;">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;padding-bottom:4px;border-bottom:1px solid rgba(255,255,255,0.12);">
       <span style="font-family:'DM Sans',sans-serif;font-size:9px;font-weight:600;color:#34d5d0;">Five Irish statutory clocks to wire into SharePoint + Power Automate</span>
       <span style="font-size:7.8px;color:#94a3b8;">Extract on Completion / Notification day (DD/MM/YYYY) · Pair with Pattern 14 &amp; Z1</span>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;">
-      <div class="l3-clock-bento" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14);border-radius:11px;padding:5.5px 8px;">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;color:#ff7eb6;">21 / 28 days</div>
-        <div style="font-size:7.5px;font-weight:500;color:#ffffff;margin:1px 0;">Revenue Level 2</div>
-        <div style="font-size:7.1px;line-height:1.3;color:#cbd5e1;">Notice of Intention (+60d) &amp; Prompted Disclosure</div>
+    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;">
+      <div class="l3-clock-bento" style="padding:2px 10px 2px 0;border-right:1px solid rgba(255,255,255,0.14);">
+        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#ff7eb6;">21 / 28 days</div>
+        <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">Revenue Level 2</div>
+        <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">Notice of Intention (+60d) &amp; Prompted Disclosure</div>
       </div>
-      <div class="l3-clock-bento" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14);border-radius:11px;padding:5.5px 8px;">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;color:#34d5d0;">12 months</div>
-        <div style="font-size:7.5px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.626B</div>
-        <div style="font-size:7.1px;line-height:1.3;color:#cbd5e1;">≥5% holding &amp; trading test before exit</div>
+      <div class="l3-clock-bento" style="padding:2px 10px;border-right:1px solid rgba(255,255,255,0.14);">
+        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;">12 months</div>
+        <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.626B</div>
+        <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">≥5% holding &amp; trading test before exit</div>
       </div>
-      <div class="l3-clock-bento" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14);border-radius:11px;padding:5.5px 8px;">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;color:#34d5d0;">2 years</div>
-        <div style="font-size:7.5px;font-weight:500;color:#ffffff;margin:1px 0;">SDCA 1999 s.79/80</div>
-        <div style="font-size:7.1px;line-height:1.3;color:#cbd5e1;">Stamp Duty association clawback guardrail</div>
+      <div class="l3-clock-bento" style="padding:2px 10px;border-right:1px solid rgba(255,255,255,0.14);">
+        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;">2 years</div>
+        <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">SDCA 1999 s.79/80</div>
+        <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">Stamp Duty association clawback guardrail</div>
       </div>
-      <div class="l3-clock-bento" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14);border-radius:11px;padding:5.5px 8px;">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;color:#ff7eb6;">4 yrs (+1 yr)</div>
-        <div style="font-size:7.5px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.959AA</div>
-        <div style="font-size:7.1px;line-height:1.3;color:#cbd5e1;">Set SPA Tax Deed claim period to 5 years</div>
+      <div class="l3-clock-bento" style="padding:2px 10px;border-right:1px solid rgba(255,255,255,0.14);">
+        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#ff7eb6;">4 yrs (+1 yr)</div>
+        <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.959AA</div>
+        <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">Set SPA Tax Deed claim period to 5 years</div>
       </div>
-      <div class="l3-clock-bento" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14);border-radius:11px;padding:5.5px 8px;">
-        <div style="font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;color:#34d5d0;">10 years</div>
-        <div style="font-size:7.5px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.623</div>
-        <div style="font-size:7.1px;line-height:1.3;color:#cbd5e1;">CGT de-grouping exit lock on asset sub</div>
+      <div class="l3-clock-bento" style="padding:2px 0 2px 10px;">
+        <div style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#34d5d0;">10 years</div>
+        <div style="font-size:7.6px;font-weight:500;color:#ffffff;margin:1px 0;">TCA 1997 s.623</div>
+        <div style="font-size:7.1px;line-height:1.32;color:#cbd5e1;">CGT de-grouping exit lock on asset sub</div>
       </div>
     </div>
   </div>
@@ -759,9 +759,9 @@ def _spread_py(total_pages: int = 71) -> str:
                 "border:1px solid rgba(21,94,117,0.16);"
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(21,94,117,0.16),inset 0 1px 0 rgba(255,255,255,0.92);"
             )
-            num_st = "background:#155e75;color:#ffffff;"
-            badge_st = "background:rgba(255,255,255,0.82);color:#0b3948;border:1px solid rgba(21,94,117,0.16);"
-            code_st = "background:#0f172a;color:#e2e8f0;border:1px solid #1e293b;"
+            num_st = "color:#155e75;"
+            badge_st = "color:#155e75;"
+            code_st = "background:#0f172a;color:#e2e8f0;border-left:2.5px solid #34d5d0;"
             lbl_col = "#34d5d0"
         elif tone == "blush":
             cls = "m3-bento m3-bento-blush"
@@ -770,9 +770,9 @@ def _spread_py(total_pages: int = 71) -> str:
                 "border:1px solid rgba(184,37,104,0.18);"
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(184,37,104,0.14),inset 0 1px 0 rgba(255,255,255,0.92);"
             )
-            num_st = "background:#ffe4ef;color:#6b123b;border:1px solid rgba(184,37,104,0.28);"
-            badge_st = "background:rgba(255,255,255,0.82);color:#6b123b;border:1px solid rgba(184,37,104,0.16);"
-            code_st = "background:#0f172a;color:#e2e8f0;border:1px solid #1e293b;"
+            num_st = "color:#b82568;"
+            badge_st = "color:#9d1c58;"
+            code_st = "background:#0f172a;color:#e2e8f0;border-left:2.5px solid #ff7eb6;"
             lbl_col = "#ff7eb6"
         elif tone == "slate":
             cls = "m3-bento m3-bento-slate"
@@ -781,9 +781,9 @@ def _spread_py(total_pages: int = 71) -> str:
                 "border:1px solid rgba(15,23,42,0.09);"
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(15,23,42,0.10),inset 0 1px 0 rgba(255,255,255,0.92);"
             )
-            num_st = "background:#0f172a;color:#34d5d0;"
-            badge_st = "background:rgba(255,255,255,0.86);color:#334155;border:1px solid rgba(15,23,42,0.09);"
-            code_st = "background:rgba(255,255,255,0.88);color:#0f172a;border:1px solid rgba(15,23,42,0.10);"
+            num_st = "color:#0f172a;"
+            badge_st = "color:#64748b;"
+            code_st = "background:rgba(15,23,42,0.04);color:#0f172a;border-left:2.5px solid #0f172a;"
             lbl_col = "#155e75"
         else:
             cls = "m3-bento m3-bento-glass"
@@ -792,25 +792,25 @@ def _spread_py(total_pages: int = 71) -> str:
                 "border:1px solid rgba(15,23,42,0.09);"
                 "box-shadow:0 1px 2px rgba(15,23,42,0.04),0 10px 22px -12px rgba(15,23,42,0.11),inset 0 1px 0 rgba(255,255,255,0.94);"
             )
-            num_st = "background:#0f172a;color:#34d5d0;"
-            badge_st = "background:rgba(241,245,249,0.9);color:#334155;border:1px solid rgba(15,23,42,0.08);"
-            code_st = "background:rgba(241,245,249,0.88);color:#0f172a;border:1px solid rgba(15,23,42,0.09);"
+            num_st = "color:#0f172a;"
+            badge_st = "color:#64748b;"
+            code_st = "background:rgba(15,23,42,0.04);color:#0f172a;border-left:2.5px solid #155e75;"
             lbl_col = "#155e75"
 
         runtime_cards.append(
             f"""
-    <div class="{cls}" style="{card_st}border-radius:16px;padding:10px 11.5px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;">
+    <div class="{cls}" style="{card_st}border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;overflow:hidden;">
       <div style="display:flex;flex-direction:column;gap:4.5px;min-width:0;">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0;">
-          <div style="display:flex;align-items:center;gap:6.5px;min-width:0;flex:1;">
-            <span style="width:22px;height:22px;border-radius:8px;{num_st}display:inline-flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-size:9.4px;font-weight:600;flex-shrink:0;">{r['num']}</span>
-            <span style="font-family:'DM Sans',sans-serif;font-size:10.5px;font-weight:600;color:#0f172a;line-height:1.18;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{_esc(r['title'])}</span>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:5px;min-width:0;">
+          <div style="display:flex;align-items:baseline;gap:6.5px;min-width:0;flex:1;">
+            <span style="{num_st}font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;flex-shrink:0;">{r['num']}</span>
+            <span style="font-family:'DM Sans',sans-serif;font-size:10.6px;font-weight:600;color:#0f172a;line-height:1.18;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{_esc(r['title'])}</span>
           </div>
-          <span style="font-family:'DM Sans',sans-serif;font-size:7.2px;font-weight:600;{badge_st}border-radius:7px;padding:1.5px 6px;white-space:nowrap;flex-shrink:0;">{_esc(r['badge'])}</span>
+          <span style="font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;{badge_st}white-space:nowrap;flex-shrink:0;">{_esc(r['badge'])}</span>
         </div>
         <div style="font-size:8.1px;line-height:1.42;color:#334155;">{_esc(r['desc'])}</div>
       </div>
-      <div class="copy-snippet" data-copy="{_esc(r['snippet'])}" style="{code_st}border-radius:11px;padding:7px 8.5px;display:flex;flex-direction:column;gap:3px;">
+      <div class="copy-snippet" data-copy="{_esc(r['snippet'])}" style="{code_st}border-radius:0 9px 9px 0;padding:6.5px 8.5px;display:flex;flex-direction:column;gap:2.5px;">
         <div style="font-family:'DM Sans',sans-serif;font-size:7.3px;font-weight:600;color:{lbl_col};">{_esc(r['label'])}</div>
         <pre style="font-family:'Roboto Mono',monospace;font-size:7.2px;line-height:1.4;white-space:pre-wrap;word-break:break-word;margin:0;color:inherit;">{_esc(r['snippet'])}</pre>
       </div>
@@ -895,40 +895,50 @@ def _spread_py(total_pages: int = 71) -> str:
 
   <!-- Asymmetric Bento Grid: Left Full-Height Navy Anchor + Right 2x2 Tonal Runtime Cards -->
   <div style="display:grid;grid-template-columns:minmax(0,0.92fr) minmax(0,1.04fr) minmax(0,1.04fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;flex:1;min-height:0;min-width:0;">
-    <!-- Midnight Navy Anchor Hero Bento (spans 2 rows) -->
-    <div class="m3-bento m3-bento-navy" style="grid-row:span 2;background:linear-gradient(155deg,#0f172a 0%,#16243d 100%);border:1px solid rgba(52,213,208,0.24);box-shadow:0 2px 6px rgba(15,23,42,0.12),0 14px 30px -12px rgba(15,23,42,0.34),inset 0 1px 0 rgba(255,255,255,0.14);border-radius:16px;padding:11px 12px;display:flex;flex-direction:column;justify-content:space-between;gap:7px;color:#f8fafc;min-width:0;min-height:0;">
+    <!-- Midnight Navy Anchor Hero Bento (spans 2 rows · Clean Hairline Numbered Rows, Zero Nested Boxes) -->
+    <div class="m3-bento m3-bento-navy" style="grid-row:span 2;background:linear-gradient(155deg,#0f172a 0%,#16243d 100%);border:1px solid rgba(52,213,208,0.24);box-shadow:0 2px 6px rgba(15,23,42,0.12),0 14px 30px -12px rgba(15,23,42,0.34),inset 0 1px 0 rgba(255,255,255,0.14);border-radius:16px;padding:12px 13px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;color:#f8fafc;min-width:0;min-height:0;">
       <div>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
-          <span style="font-family:'DM Sans',sans-serif;font-size:11.2px;font-weight:600;color:#ffffff;">Why Python beats manual Excel &amp; raw LLMs</span>
-        </div>
-        <div style="font-size:8px;line-height:1.4;color:#cbd5e1;margin-bottom:8px;">Four structural advantages for Irish VAT3, CT1, Form 11 &amp; Revenue compliance work:</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:11.6px;font-weight:600;color:#ffffff;margin-bottom:4px;">Why Python beats manual Excel &amp; raw LLMs</div>
+        <div style="font-size:8px;line-height:1.42;color:#94a3b8;margin-bottom:10px;">Four structural advantages for Irish VAT3, CT1, Form 11 &amp; Revenue compliance:</div>
 
-        <div style="display:flex;flex-direction:column;gap:6.5px;">
-          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(52,213,208,0.20);border-radius:11px;padding:6.5px 8.5px;">
-            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#34d5d0;margin-bottom:2px;">1 · Zero LLM arithmetic drift</div>
-            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Deterministic <code>ROUND(…,2)</code> math wall for VAT3 T1/T2/T3 tie-outs, s.284 Year-8 W&amp;T stops &amp; s.411 <code>MIN(75%)</code> group relief.</div>
+        <div style="display:flex;flex-direction:column;">
+          <div style="border-top:1px solid rgba(255,255,255,0.14);padding:7px 0;display:grid;grid-template-columns:22px 1fr;gap:7px;align-items:start;">
+            <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:#34d5d0;line-height:1.2;">01</span>
+            <div>
+              <div style="font-family:'DM Sans',sans-serif;font-size:8.9px;font-weight:600;color:#ffffff;margin-bottom:2px;">Zero LLM arithmetic drift</div>
+              <div style="font-size:7.9px;line-height:1.4;color:#cbd5e1;">Deterministic <code>ROUND(…,2)</code> math wall for VAT3 T1/T2/T3 tie-outs, s.284 Year-8 W&amp;T stops &amp; s.411 <code>MIN(75%)</code> group relief.</div>
+            </div>
           </div>
 
-          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:11px;padding:6.5px 8.5px;">
-            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#ff7eb6;margin-bottom:2px;">2 · Breaks the Excel ceiling</div>
-            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Processes 500k+ ERP nominal lines or 300 Revenue PDFs in 2 seconds with zero workbook freezes, broken VLOOKUPs, or date flips.</div>
+          <div style="border-top:1px solid rgba(255,255,255,0.14);padding:7px 0;display:grid;grid-template-columns:22px 1fr;gap:7px;align-items:start;">
+            <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:#ff7eb6;line-height:1.2;">02</span>
+            <div>
+              <div style="font-family:'DM Sans',sans-serif;font-size:8.9px;font-weight:600;color:#ffffff;margin-bottom:2px;">Breaks the Excel ceiling</div>
+              <div style="font-size:7.9px;line-height:1.4;color:#cbd5e1;">Processes 500k+ ERP nominal lines or 300 Revenue PDFs in 2 seconds with zero workbook freezes, broken VLOOKUPs, or date flips.</div>
+            </div>
           </div>
 
-          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(52,213,208,0.20);border-radius:11px;padding:6.5px 8.5px;">
-            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#34d5d0;margin-bottom:2px;">3 · 100% auditable &amp; repeatable</div>
-            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Plain-text, Git-versioned logic paired with <code>pytest</code> Golden Ugly Packs — zero hidden hardcoded cell overrides at 11pm.</div>
+          <div style="border-top:1px solid rgba(255,255,255,0.14);padding:7px 0;display:grid;grid-template-columns:22px 1fr;gap:7px;align-items:start;">
+            <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:#34d5d0;line-height:1.2;">03</span>
+            <div>
+              <div style="font-family:'DM Sans',sans-serif;font-size:8.9px;font-weight:600;color:#ffffff;margin-bottom:2px;">100% auditable &amp; repeatable</div>
+              <div style="font-size:7.9px;line-height:1.4;color:#cbd5e1;">Plain-text, Git-versioned logic paired with <code>pytest</code> Golden Ugly Packs — zero hidden hardcoded cell overrides at 11pm.</div>
+            </div>
           </div>
 
-          <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:11px;padding:6.5px 8.5px;">
-            <div style="font-family:'DM Sans',sans-serif;font-size:8.8px;font-weight:600;color:#ff7eb6;margin-bottom:2px;">4 · AI writes it, Python runs it</div>
-            <div style="font-size:7.9px;line-height:1.38;color:#e2e8f0;">Tax advisers specify the Irish statute; Harvey or an LLM drafts the 20-line script; Python executes with 100% precision.</div>
+          <div style="border-top:1px solid rgba(255,255,255,0.14);padding:7px 0;display:grid;grid-template-columns:22px 1fr;gap:7px;align-items:start;">
+            <span style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:#ff7eb6;line-height:1.2;">04</span>
+            <div>
+              <div style="font-family:'DM Sans',sans-serif;font-size:8.9px;font-weight:600;color:#ffffff;margin-bottom:2px;">AI writes it, Python runs it</div>
+              <div style="font-size:7.9px;line-height:1.4;color:#cbd5e1;">Tax advisers specify the Irish statute; Harvey or an LLM drafts the 20-line script; Python executes with 100% precision.</div>
+            </div>
           </div>
         </div>
       </div>
 
-      <div style="background:rgba(52,213,208,0.12);border:1px solid rgba(52,213,208,0.26);border-radius:10px;padding:5.5px 8.5px;display:flex;justify-content:space-between;align-items:center;font-size:7.6px;">
-        <span style="color:#d2f4f2;">Pairs with Pattern 06 (AI/Code Wall)</span>
-        <strong style="color:#34d5d0;font-family:'DM Sans',sans-serif;">0% LLM math</strong>
+      <div style="border-top:1px solid rgba(52,213,208,0.28);padding-top:6px;display:flex;justify-content:space-between;align-items:baseline;font-size:7.8px;">
+        <span style="color:#94a3b8;">Pairs with Pattern 06 (AI/Code Wall)</span>
+        <strong style="color:#34d5d0;font-family:'DM Sans',sans-serif;font-size:8.8px;">0% LLM math</strong>
       </div>
     </div>
 

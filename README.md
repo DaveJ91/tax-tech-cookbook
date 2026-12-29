@@ -18,7 +18,7 @@
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Practitioner Field Guide, v4.6) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v4.7) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows.
 
 Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** tonal Bento & refined glassmorphism visual system (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush on crisp `#f8fafc` slate-white spreads), every spread fits cleanly on a single A4 landscape page—equally readable in the browser, in print, or pinned beside a desk monitor.
 
@@ -44,10 +44,10 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ## Interactive Web App Features
 
-- **Material Design 3 Multi-Archetype Tonal Bento & Glassmorphism:** Every spread is individually art-directed across 4 editorial header silhouettes, asymmetric Bento grids & flipped splits, 4 card micro-styles, and 5 subtle canvas moods (zero consecutive repeats), framed inside frosted translucent chrome (`1024px`, `1280px`, `1440px+`).
+- **Editorial Craft & Material Design 3 Chrome:** Every spread uses one of 5 original non-SaaS editorial compositions (open hairline columns, full-bleed Midnight Navy splits, frameless Tufte blueprints, oversized poster-stat spreads, and zero-insert sculptural Bento—zero consecutive repeats), framed inside frosted translucent chrome (`1024px`, `1280px`, `1440px+`).
 - **Three Viewing Modes:** Single-spread **Reader**, continuous **Scroll**, and filterable **Grid** overview across all 71 spreads.
 - **Instant Live Search & Tracks:** Full-text search across spreads with keyboard navigation, plus role-based filter chips (*All 71*, *Adviser*, *Reviewer*, *Builder*, *Saved*).
-- **Animated Material Design 3 Motion & Transitions:** Directional Shared-Axis page turns, sliding view-mode pill, Grid wave cascade, spring dialogs/popovers, tactile ink ripples, and 83 animated inline SVG diagrams & Cover Hero motion—with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
+- **Cinematic Page-Turn Transitions & Animated SVGs:** Choose between **3D Folio** (perspective book-page turn with moving fold-shadow, specular light sweep & arrow-hover edge peek), **Editorial Wipe** (glowing Aqua curtain reveal), and **Depth Deck** (card-stack peel), with touch/trackpad swipe, 83 animated inline SVG diagrams, a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
 - **Click-to-Copy Snippets:** Click any prompt, formula, Power Query snippet, or Python/Alteryx/Excel `=PY()` code block to copy directly to your clipboard.
 - **Direct PDF Download:** One-click access to the verified 71-page A4 landscape PDF from the Top App Bar.
 
