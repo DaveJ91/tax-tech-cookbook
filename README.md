@@ -1,6 +1,6 @@
 # The Tax Tech Cookbook
 
-**80-Page Visual Playbook for Irish Tax Automation — Harvey, LLMs, Python, 40 Cross-Industry Steals & Live Practitioner Labs**  
+**80-Page Visual Playbook & Interactive Workbench for Irish Tax Automation — Harvey, LLMs, Python, 40 Cross-Industry Steals & Live Labs**  
 *By David O'Meara — Tax Tech Solution Designer*
 
 [![Live Interactive Web App](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-0f172a?style=flat-square&logo=github)](https://davej91.github.io/tax-tech-cookbook/)
@@ -19,9 +19,9 @@
 
 ## About This Playbook
 
-**The Tax Tech Cookbook** (Practitioner Field Guide, v6.0 · C05 Flat Tonal M3 Slab) is a practical, pattern-first field manual for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows—combining **17 reusable tax patterns**, **40 cross-industry steals** (Legal Tech, FinTech, Data Science & ML Ops, DevOps / Design-Ops), and **5 interactive practitioner labs & creative concept explainers**.
+**The Tax Tech Cookbook** (Practitioner Field Guide, v7.0 · C05 Flat Tonal M3 Slab) is a practical, pattern-first field manual and zero-upload interactive workbench for tax advisers, reviewers, and solution builders working with **Harvey, LLMs, Python, Alteryx, and Microsoft 365** across Irish corporate tax, VAT, income tax, M&A, and compliance workflows—combining **17 reusable tax patterns**, **40 cross-industry steals** (Legal Tech, FinTech, Data Science & ML Ops, DevOps / Design-Ops), and **5 interactive practitioner labs & creative concept explainers**.
 
-Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** palette (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush) and **C05 Flat Tonal M3 Slabs** (`6px` tight radius, zero outline borders, zero drop-shadow clutter, pure flat tonal surface stepping on crisp `#ffffff` paper), every spread fits cleanly on a single A4 landscape page—equally razor-sharp in the browser, in the pure-vector PDF, or pinned beside a desk monitor.
+Designed with **Google Material Design 3** principles using the **V02 Navy Hero Split** palette (`#0f172a` Midnight Navy, `#155e75` / `#34d5d0` Deep Ocean Teal & Aqua, `#ff7eb6` / `#ffe4ef` Rose & Soft Blush) and **C05 Flat Tonal M3 Slabs** (`6px` tight radius, zero outline borders, zero drop-shadow clutter, pure flat tonal surface stepping on crisp `#ffffff` paper), every spread fits cleanly on a single A4 landscape page—equally razor-sharp on desktop, in the mobile Pocket Field Guide (`< 768px`), in the pure-vector PDF, or pinned beside a desk monitor.
 
 Technical recipes use verified **Irish statutory examples**—including Revenue Commissioners Level 2/3 compliance interventions, ROS XML schemas, TCA 1997, VATCA 2010, SDCA 1999, Form 11, CT1, VAT3/RTD, and `DD/MM/YYYY` date conventions.
 
@@ -44,16 +44,16 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ---
 
-## Interactive Web App Features
+## Interactive Web App & v7.0 Workbench Features
 
-- **C05 Flat Tonal M3 Slab & Editorial Craft:** Every spread uses tight `6px` flat tonal Material 3 slabs (zero borders, zero drop-shadow clutter, zero nested inserts) across 5 original non-repeating editorial compositions (open hairline columns, full-bleed Midnight Navy splits, frameless Tufte blueprints, oversized poster-stat spreads, and sculptural tonal Bento), harmonized with crisp `6px–8px` web app chrome (`1024px`, `1280px`, `1440px+`).
-- **30-Second Bottleneck Diagnoser (`D`) & Shareable Curated Packs:** Press `D` (or launch from `Monday Desk` / `Cmd+K`) to pick your data mess, role, and sensitivity and get a tailored 4-spread Monday Stack + 1-click 5-line Project Brief—or jump straight into 5 shareable 6-spread packs (`?pack=partner|vat3|ma|level2|python`) or share your own bookmarked spreads (`?pack=custom&pages=...`).
-- **Offline Interactive Pocket Labs & Explorable Illustrations:** Play with the live **PPSN Mod-23 / VAT / CRO / Local PII Scrubber (`VL`)**, **Partner ROI & Build-Tier Calculator (`RC`)**, **Agentic Autonomy Dial (`AG`)**, **4-Discipline Convergence Filter (`CS`)**, **`M1`** kinetic Aqua Airlock scanner beam, **`S4`** Before/After curtain slider, **`X6`** clickable decision-path highlighter, and **`14`** living concentric statutory radar dial (all rendering as razor-sharp static vectors in PDF print).
-- **Command Palette (`Cmd+K` / `Ctrl+K`) & Irish Statute Jump Index:** Instant keyboard-first launcher indexing all 80 spreads, 45+ Irish statutory, lab & cross-industry jump anchors (`TCA 1997 s.615`, `s.626B`, `s.766C`, `s.440`, `s.411`, `s.284`, `s.959AA`, `s.980`, `s.900/s.902`, `VATCA 2010 s.37(4)`, `s.60`, `s.59(2)(d)`, `SDCA 1999 s.79/s.80`, `Level 2`, `Smurfit Paribas`, `Harvey Sandbox`, `Alteryx`, `FinTech`, `dbt`, `DuckDB`, `Agentic`, `MCP`, `PPSN Lab`, `ROI Calc`), and instant actions.
-- **Zero-Chrome Keynote Present Mode (`P`) & Laser Pointer (`L`):** Full-viewport Midnight Navy theater stage with auto-hiding HUD controls and an optional 60fps Aqua/Rose Laser Pointer halo for partner demos and team workshops.
-- **Hover Filmstrip Scrubber & Reading Progress:** Scrub across 10 chapter boundary ticks with a live floating `#0f172a` spread preview card, visited-spread Aqua dots, and persistent `Read: N / 80` progress tracking.
-- **Cinematic Page-Turn Transitions & M3 Expressive Springs:** True CSS `linear()` spring physics powering **3D Folio** (perspective book-page turn with moving fold-shadow, specular light sweep & arrow-hover edge peek), **Editorial Wipe** (glowing Aqua curtain reveal), and **Depth Deck** (card-stack peel), plus touch/trackpad swipe, animated inline SVGs, a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and print-safe freeze.
-- **Click-to-Copy Snippets & Direct PDF Download:** Click any prompt, formula, Power Query snippet, or Python/Alteryx/Excel `=PY()` code block to copy directly to your clipboard, or download the verified 80-page A4 landscape pure-vector PDF from the Top App Bar.
+- **Four Viewing Modes (`Reader | Scroll | Grid | Map`):** Includes the deterministic **80-Node Interactive Visual Knowledge Graph (`Map`)** organizing all 80 spreads across 10 chapter clusters with 237 parsed cross-reference threads, focus filters (`All 80 | VAT3 | CT1 | Form 11 | M&A & Level 2 | AI & Python`), hover Aqua link tracing, and click-to-jump navigation.
+- **Zero-Upload Irish VAT3 & Benford CSV Sandbox (`S`):** 100% browser-local CSV workbench—drag-and-drop a ledger or load the 42-row Irish VAT3 sample to compute exact ROS boxes (`T1`, `T2`, `s.60 Blocked`, `T3`), inspect flagged HITL exceptions (`s.60`, `DD/MM` date flips, bad/missing `IE` VAT#s), visualize live Benford's Law 1–9 digit anomalies, download a tie-out CSV, or copy a 6-box workpaper stamp.
+- **Harvey & LLM Prompt Studio (`H`):** Compose audit-ready prompts from 6 Irish tax presets with 5 live guardrail switches (`Irish Statute Lock`, `Verbatim Quote + Page`, `0% LLM Math Wall`, `5-Col Matrix`, `Airlock Token Mode`), live token estimator, and 1-click copy.
+- **Mobile & Tablet Pocket Field Guide (`< 768px`):** Native vertical `C05` Pocket Reader reflow (`390×844` phone & `768×1024` tablet) with compact mobile top bar, thumb-friendly bottom navigation bar, slide-over drawer, swipe gestures, and full mobile usability for all pocket labs and sandboxes.
+- **1-Click Export Curated Pack PDF (`Print Pack` / `Print Saved`):** Export Cover + the exact 6 spreads of any curated pack (`?pack=partner|vat3|ma|level2|python`) or your bookmarked spreads (`?pack=custom&pages=...`) cleanly to PDF.
+- **Hands-Free Audio Executive Briefing (`A`):** Built-in `speechSynthesis` spread narrator with a floating Midnight Navy audio pill (`Play/Pause`, `1.0× / 1.25× / 1.5×` speed, `Auto-Next` following active pack order, and animated Aqua equalizer bars).
+- **30-Second Bottleneck Diagnoser (`D`) & Command Palette (`Cmd+K` / `Ctrl+K`):** Tailor a 4-spread Monday Stack + 5-line project brief in seconds, or jump straight to any of 80 spreads, 45+ Irish statutory anchors, labs, or workbench tools.
+- **Zero-Chrome Keynote Present Mode (`P` + Laser `L`), Hover Filmstrip Scrubber & Cinematic Page Turns:** Full-viewport presentation stage, 10-tick Hover Filmstrip Scrubber with persistent `Read: N / 80` tracking, and M3 Expressive `linear()` spring physics powering **3D Folio**, **Editorial Wipe**, and **Depth Deck** page turns—all with a top-bar **Motion** toggle (`M`), `prefers-reduced-motion` support, and razor-sharp print freeze.
 
 ---
 
@@ -61,13 +61,14 @@ Technical recipes use verified **Irish statutory examples**—including Revenue 
 
 ```text
 .
-├── index.html                           # Standalone interactive Material 3 web app (80 spreads, v6.0 C05)
+├── index.html                           # Standalone interactive Material 3 web app (80 spreads, v7.0 C05)
 ├── tax-tech-cookbook-m3.pdf             # Full 80-page A4 landscape pure-vector print & offline PDF
 ├── print-edition.html                   # Print-ready A4 landscape HTML source
 ├── variants.html                        # Interactive 20-variant Card & Border-Radius Lab (C01–C20)
 ├── src/
 │   ├── legal_tech_spreads.py            # Appendix H (L1–L3, PY, FT, DS, DO & CS) spread definitions
-│   └── creative_explainer_spreads.py    # Appendix I (AG, GY, VL, RC & AN) interactive lab & explainer spreads
+│   ├── creative_explainer_spreads.py    # Appendix I (AG, GY, VL, RC & AN) interactive lab & explainer spreads
+│   └── web_v7_features.py               # v7.0 Map, VAT3/Benford Sandbox, Prompt Studio, Mobile Pocket, Print Pack & Audio modules
 ├── .nojekyll                            # Serves static assets cleanly on GitHub Pages
 ├── .gitignore
 └── README.md
