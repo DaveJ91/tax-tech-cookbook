@@ -586,7 +586,7 @@ V7_MAP_VIEW_HTML = r"""
       <section class="m3w-map-view" id="mapView" aria-label="Interactive Knowledge Graph">
         <div class="m3w-map-toolbar">
           <div class="m3w-map-chips" id="mapFocusChips" role="group" aria-label="Focus knowledge cluster">
-            <button type="button" class="m3w-map-chip active" data-map-focus="all">All 80</button>
+            <button type="button" class="m3w-map-chip active" data-map-focus="all">All 86</button>
             <button type="button" class="m3w-map-chip" data-map-focus="vat3">VAT3</button>
             <button type="button" class="m3w-map-chip" data-map-focus="ct1">CT1</button>
             <button type="button" class="m3w-map-chip" data-map-focus="form11">Form 11</button>
@@ -594,7 +594,7 @@ V7_MAP_VIEW_HTML = r"""
             <button type="button" class="m3w-map-chip" data-map-focus="aipy">AI &amp; Python</button>
           </div>
           <div class="m3w-map-legend">
-            <span id="mapEdgeCount">80 nodes · 10 chapters</span>
+            <span id="mapEdgeCount">86 nodes · 11 chapters</span>
             <span>· Hover node to trace · Click to open</span>
           </div>
         </div>
@@ -764,7 +764,7 @@ def extract_knowledge_edges(meta_list: list[dict]) -> list[list[int]]:
     edges: set[tuple[int, int]] = set()
     # Explicit pattern / code reference extractor
     code_pat = re.compile(
-        r"\b(M[1-4]|B[1-3]|F[12]|T[1-3]|R[13]|C1|D1|A[1-3]|U[12]|S[1-5]|X(?:10|[1-9])|Y[1-4]|Z[1-6]|L[1-3]|PY|FT|DS|DO|CS|AG|GY|VL|RC|AN)\b"
+        r"\b(M[1-4]|B[1-3]|F[12]|T[1-3]|R[13]|C1|D1|A[1-3]|U[12]|S[1-5]|X(?:10|[1-9])|Y[1-4]|Z[1-6]|L[1-3]|PY|FT|DS|DO|CS|AG|GY|VL|RC|AN|GR|WR|RP|SC|CG|EX)\b"
     )
     pair_num_pat = re.compile(r"pairs\s*[:·]\s*([0-9a-zA-Z·\s+\-]+)")
 
@@ -798,6 +798,9 @@ def extract_knowledge_edges(meta_list: list[dict]) -> list[list[int]]:
         (51, 71), (51, 76), (52, 68), (52, 70),
         (68, 72), (72, 73), (73, 74), (74, 75),
         (76, 77), (77, 79), (78, 79), (79, 80),
+        (1, 81), (1, 82), (1, 85), (15, 81), (52, 82), (70, 82),
+        (4, 83), (46, 83), (11, 84), (71, 85), (79, 86),
+        (81, 82), (82, 83), (83, 84), (84, 85), (85, 86),
     ]
     for a, b in hub_links:
         lo, hi = (a, b) if a < b else (b, a)
@@ -814,11 +817,11 @@ V7_JS = r"""
 
   // 1. INTERACTIVE VISUAL KNOWLEDGE GRAPH ('Map' 4th View Mode)
   const MAP_FOCUS_MAP = {
-    vat3: new Set([3, 5, 11, 13, 17, 20, 32, 46, 54, 65, 72, 73, 78]),
-    ct1: new Set([4, 6, 14, 15, 20, 33, 36, 49, 71, 72, 73, 74, 79]),
-    form11: new Set([5, 16, 18, 21, 22, 32, 37, 42, 49, 74, 78]),
-    ma: new Set([10, 15, 37, 52, 68, 69, 70, 72, 75, 78]),
-    aipy: new Set([3, 4, 12, 17, 24, 26, 39, 46, 47, 51, 71, 73, 74, 75, 76, 80]),
+    vat3: new Set([3, 5, 11, 13, 17, 20, 32, 46, 54, 65, 72, 73, 78, 83, 84, 85]),
+    ct1: new Set([4, 6, 14, 15, 20, 33, 36, 49, 71, 72, 73, 74, 79, 81, 83, 85]),
+    form11: new Set([5, 16, 18, 21, 22, 32, 37, 42, 49, 74, 78, 84, 85]),
+    ma: new Set([10, 15, 37, 52, 68, 69, 70, 72, 75, 78, 81, 82, 86]),
+    aipy: new Set([3, 4, 12, 17, 24, 26, 39, 46, 47, 51, 71, 73, 74, 75, 76, 80, 83, 85, 86]),
   };
   let mapFocus = 'all';
   let mapAdj = new Map();
@@ -834,18 +837,19 @@ V7_JS = r"""
     const ns = 'http://www.w3.org/2000/svg';
     svg.innerHTML = '';
 
-    // Deterministic 10-cluster layout (2 rows x 5 columns, zero overlap!)
+    // Deterministic 11-cluster layout (top row 5 clusters, bottom row 6 clusters — zero overlap!)
     const clusterCoords = [
       { x: 14,  y: 14,  w: 218, h: 298, fill: '#eef3f8', accent: '#0f172a' }, // Start (6)
       { x: 244, y: 14,  w: 248, h: 298, fill: '#e2f4f3', accent: '#155e75' }, // Patterns (17)
       { x: 504, y: 14,  w: 228, h: 298, fill: '#f4f7fa', accent: '#0f172a' }, // Build (12)
       { x: 744, y: 14,  w: 202, h: 298, fill: '#fcebf3', accent: '#b82568' }, // Teams (5)
       { x: 958, y: 14,  w: 208, h: 298, fill: '#eef3f8', accent: '#155e75' }, // Video (5)
-      { x: 14,  y: 326, w: 236, h: 318, fill: '#f4f7fa', accent: '#0f172a' }, // Flows (10)
-      { x: 262, y: 326, w: 196, h: 318, fill: '#fcebf3', accent: '#b82568' }, // Psych (4)
-      { x: 470, y: 326, w: 222, h: 318, fill: '#e2f4f3', accent: '#155e75' }, // M365 (8)
-      { x: 704, y: 326, w: 228, h: 318, fill: '#eef3f8', accent: '#0f172a' }, // Steals (8)
-      { x: 944, y: 326, w: 222, h: 318, fill: '#fcebf3', accent: '#b82568' }, // Labs (5)
+      { x: 14,  y: 326, w: 196, h: 318, fill: '#f4f7fa', accent: '#0f172a' }, // Flows (10)
+      { x: 220, y: 326, w: 162, h: 318, fill: '#fcebf3', accent: '#b82568' }, // Psych (4)
+      { x: 392, y: 326, w: 192, h: 318, fill: '#e2f4f3', accent: '#155e75' }, // M365 (8)
+      { x: 594, y: 326, w: 192, h: 318, fill: '#eef3f8', accent: '#0f172a' }, // Steals (8)
+      { x: 796, y: 326, w: 176, h: 318, fill: '#fcebf3', accent: '#b82568' }, // Labs (5)
+      { x: 982, y: 326, w: 184, h: 318, fill: '#e2f4f3', accent: '#155e75' }, // Sims (6)
     ];
 
     const pos = new Map();

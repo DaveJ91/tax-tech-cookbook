@@ -597,7 +597,7 @@ def _spread_rc(total_pages: int = 80) -> str:
 
 
 def _spread_an(total_pages: int = 80) -> str:
-    """Page 80 / 80 (AN) — How AI & Code Actually Work: 6 Visual Analogies for Non-Coders (ed-tufte-margin)."""
+    """Page 80 (AN) — How AI & Code Actually Work: 6 Visual Analogies for Non-Coders (ed-tufte-margin)."""
     return f"""
 <div class="page">
   <div class="top-bar">
@@ -793,7 +793,7 @@ def _spread_an(total_pages: int = 80) -> str:
   <!-- Bottom Midnight Navy Takeaway Strip -->
   <div style="background:#0f172a;color:#e2e8f0;border:none;border-radius:6px;padding:7px 14px;display:flex;justify-content:space-between;align-items:center;font-size:7.9px;">
     <span><strong style="color:#34d5d0;">Teach It in 60 Seconds:</strong> Print or present this spread (<strong style="color:#ffffff;">press P</strong>) at your next team kickoff — once advisers share these six pictures, every Cookbook recipe clicks immediately.</span>
-    <span style="background:#34d5d0;color:#0f172a;font-family:'DM Sans',sans-serif;font-weight:600;font-size:7.5px;padding:2px 8px;border-radius:4px;white-space:nowrap;">80 / 80 · Cookbook Complete</span>
+    <span style="background:#34d5d0;color:#0f172a;font-family:'DM Sans',sans-serif;font-weight:600;font-size:7.5px;padding:2px 8px;border-radius:4px;white-space:nowrap;">80 / {total_pages} · App. I Complete</span>
   </div>
 </div>
 """
